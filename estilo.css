@@ -1,0 +1,54 @@
+/* La página es la chistera: el conejo asoma por el borde y los proyectos están dentro. */
+:root {
+  color-scheme: light dark;
+  --papel: #fff;
+  --texto: #2a2030;
+  --chistera: #431c5d;
+  --java: #431c5d;
+  --cadabra: #d4500f;
+  --enlace: #431c5d;
+  --claro: #f6effa;
+  --naranja: #ffb58c;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --papel: #150d1b; --texto: #e9e0ee; --chistera: #52276f; --java: #cfa8ea; --cadabra: #f5843f; --enlace: #ffb58c; }
+}
+* { box-sizing: border-box; }
+html { background: var(--chistera); }
+body { margin: 0; background: var(--papel); color: var(--texto); font: 1.0625rem/1.6 "Noto Sans", "Open Sans", system-ui, sans-serif; }
+a { color: var(--enlace); text-underline-offset: .2em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--cadabra); outline-offset: 3px; border-radius: 2px; }
+
+header { padding: 1.25rem 1.5rem 0; text-align: center; }
+nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: .25rem 1.5rem; max-width: 60rem; margin: 0 auto 3rem; }
+h1 { margin: 0; font-size: clamp(2.75rem, 11vw, 5.5rem); font-weight: 400; line-height: 1.05; letter-spacing: -.02em; }
+.java { color: var(--java); }
+.cadabra { color: var(--cadabra); }
+.lema { margin: 1rem 0 0; font-size: clamp(1.2rem, 3.5vw, 1.5rem); font-weight: 600; }
+.intro { max-width: 36rem; margin: .75rem auto 0; text-wrap: balance; }
+
+.conejo { display: block; width: min(15rem, 55vw); margin: 2rem auto -.5rem; position: relative; }
+.pelo { fill: #fff; }
+.trazo { fill: var(--chistera); }
+
+main { position: relative; background: var(--chistera); color: var(--claro); padding: 3.5rem 1.5rem 2rem; border-radius: 50% 50% 0 0 / 3rem 3rem 0 0; }
+main a { color: var(--naranja); }
+main :focus-visible { outline-color: var(--naranja); }
+h2 { margin: 0 0 2rem; text-align: center; font-size: 1.75rem; font-weight: 400; }
+.proyectos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: 2.5rem 4rem; max-width: 60rem; margin: 0 auto; }
+article { min-width: 0; }
+h3 { margin: 0; font-size: 1.375rem; }
+article p { margin: .75rem 0; }
+pre { margin: 1rem 0; padding: .75rem 1rem; overflow-x: auto; background: #2b103d; border-radius: 4px; font-size: .9rem; }
+code { font-family: ui-monospace, "Noto Sans Mono", monospace; }
+.enlaces { display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; }
+footer { max-width: 60rem; margin: 3.5rem auto 0; text-align: center; font-size: .95rem; }
+
+.perdida h1 { margin-top: 3rem; font-size: clamp(2rem, 7vw, 3.5rem); color: var(--java); }
+.perdida main { min-height: 30vh; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .conejo { animation: asomar .7s cubic-bezier(.2, .9, .3, 1.15) both; }
+  @keyframes asomar { from { transform: translateY(60%); } }
+}
