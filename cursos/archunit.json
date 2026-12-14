@@ -1,0 +1,30 @@
+{
+  "titulo": "Tutorial de ArchUnit",
+  "tema": "ArchUnit",
+  "descripcion": "Aprende a proteger la arquitectura de una aplicación Java con tests, desde la primera regla hasta un proyecto real.",
+  "presentacion": "Un curso práctico de **ArchUnit 1.5.1**, escrito a partir de su [guía oficial](https://www.archunit.org/userguide/html/000_Index.html). Cada capítulo explica un tema, propone una práctica con su solución y termina con preguntas de repaso.\n\nLas prácticas se hacen sobre `clinica-veterinaria`: una aplicación pequeña de Spring Boot con arquitectura hexagonal y unos cuantos fallos de arquitectura puestos a propósito, que irás descubriendo con tus reglas.\n\nLos capítulos se publican poco a poco. Lo que se ve en los que ya están se recoge en la [chuleta](/cursos/archunit/chuleta/).",
+  "correccion": "Compara tu regla con la solución. Que salga en verde no basta: tiene que haber fallado en el paso anterior.",
+  "cambios": {
+    "01": [
+      [
+        "Abre `~/Proyectos/clinica-veterinaria` y cambia",
+        "Abre el proyecto `clinica-veterinaria` y cambia"
+      ]
+    ]
+  },
+  "cambios_svg": [
+    [
+      ">ACTUALIZAR<",
+      ">CURSO<"
+    ],
+    [
+      "Aquí solo sale lo estudiado: las tarjetas con candado se abren al estudiar su capítulo.",
+      "Las tarjetas con candado se abren al publicarse su capítulo."
+    ],
+    [
+      "estudio: estudiado → python3 -I herramientas/tutorial.py archunit",
+      "java-cadabra.github.io/cursos/archunit"
+    ]
+  ],
+  "licencia": "Este curso adapta la [guía oficial de ArchUnit](https://www.archunit.org/userguide/html/000_Index.html), con su [licencia Apache 2.0](/licencias/archunit.txt). No es un curso oficial ni tiene relación con el proyecto ArchUnit."
+}

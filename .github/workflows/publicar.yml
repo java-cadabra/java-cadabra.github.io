@@ -64,7 +64,7 @@ jobs:
       # La guía de meta-harness-factory vive en otro repositorio del mismo dominio: debe seguir respondiendo.
       - name: Comprobar la web publicada
         run: |
-          for ruta in / /en/ /es/ /cursos/ /cursos/likec4/ /blog/ /rss.xml /meta-harness-factory/; do
+          for ruta in / /en/ /es/ /cursos/ /cursos/likec4/ /cursos/archunit/ /blog/ /rss.xml /meta-harness-factory/; do
             curl -fsS --retry 6 --retry-delay 10 --retry-all-errors -o /dev/null "https://java-cadabra.github.io$ruta"
             echo "✔ $ruta"
           done

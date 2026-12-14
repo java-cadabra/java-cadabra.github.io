@@ -415,7 +415,7 @@ def ordenar_imagenes(aplicar, carpeta=None):
 
 # ── Cursos ───────────────────────────────────────────────────────────────────
 
-def capitulo(cuerpo, regla, nombre):
+def capitulo(cuerpo, regla, nombre, correccion):
     """Adapta un capítulo para quien lo lee en la web. Cada cambio tiene que encontrarse: si no, se para."""
     for antes, despues in regla:
         if antes not in cuerpo:
@@ -425,7 +425,7 @@ def capitulo(cuerpo, regla, nombre):
     cuerpo = re.sub(r"\n---\n\n\[Índice del tutorial\].*\Z", "\n", cuerpo, flags=re.S)
     cuerpo, n = re.subn(
         r"^- \[[ x]\] Corrige la práctica.*?(?=^- \[|^>|^#)",
-        "- [ ] Desde `arquitectura/`, valida el modelo con `npx likec4 validate` y compáralo con la solución.\n",
+        lambda _: f"- [ ] {correccion}\n",
         cuerpo, flags=re.S | re.M)
     if n != 1:
         raise ErrorExportacion(f"{nombre}: no encuentro el paso «Corrige la práctica»")
@@ -470,7 +470,7 @@ def curso(nombre):
             "title": props["title"], "description": props["description"],
             "sidebar": {"order": n, "label": f"{n:02d} · {props['title']}"},
             "lastUpdated": props.get("updated") or None,
-        }).replace("lastUpdated: null\n", "") + convertir(pagina, capitulo(cuerpo, conf["cambios"].get(f"{n:02d}", []), pagina))
+        }).replace("lastUpdated: null\n", "") + convertir(pagina, capitulo(cuerpo, conf["cambios"].get(f"{n:02d}", []), pagina, conf["correccion"]))
 
     # Portada: la tabla de capítulos sale del índice del original, sin lo interno
     _, indice = leer_nota(origen / "index.md")

@@ -27,8 +27,12 @@ export default defineConfig({
         Footer: "./src/componentes/Pie.astro",
         Sidebar: "./src/componentes/Barra.astro",
       },
-      expressiveCode: { shiki: { langs: [{ ...likec4, name: "likec4" }] } },
-      sidebar: [{ label: "LikeC4", items: [{ autogenerate: { directory: "cursos/likec4" } }] }],
+      // Los mensajes de error (bloques text) son líneas largas: se parten para leerlos enteros.
+      expressiveCode: { defaultProps: { overridesByLang: { text: { wrap: true } } }, shiki: { langs: [{ ...likec4, name: "likec4" }] } },
+      sidebar: [
+        { label: "LikeC4", items: [{ autogenerate: { directory: "cursos/likec4" } }] },
+        { label: "ArchUnit", items: [{ autogenerate: { directory: "cursos/archunit" } }] },
+      ],
       head: [{ tag: "link", attrs: { rel: "alternate", type: "application/rss+xml", title: "Blog de JavaCadabra", href: "/rss.xml" } }],
     }),
   ],

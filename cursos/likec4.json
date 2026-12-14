@@ -3,6 +3,7 @@
   "tema": "LikeC4",
   "descripcion": "Aprende a describir la arquitectura como código con LikeC4, modelando paso a paso un sistema real de microservicios.",
   "presentacion": "Un curso práctico de **LikeC4 1.61.1**, escrito a partir de su [documentación oficial](https://likec4.dev/). Cada capítulo explica un tema, propone una práctica con su solución y termina con preguntas de repaso.\n\nLas prácticas modelan [sistema-reservas-viaje](https://github.com/java-cadabra/sistema-reservas-viaje): seis microservicios Spring Boot orquestados por Camunda 8. Cada una parte de la anterior, así que al terminar tendrás el modelo completo. Para hacerlas, clona el repositorio y trabaja en una rama propia.\n\nLos capítulos se publican poco a poco. La sintaxis de los que ya están se recoge en la [chuleta](/cursos/likec4/chuleta/).",
+  "correccion": "Desde `arquitectura/`, valida el modelo con `npx likec4 validate` y compáralo con la solución.",
   "cambios": {
     "01": [
       [
