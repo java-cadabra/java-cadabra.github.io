@@ -6,4 +6,6 @@ HTML y CSS a mano, sin dependencias, JavaScript ni recursos de terceros. GitHub 
 
 Las rutas con el nombre de otro repositorio de la organización, como `/meta-harness-factory/`, pertenecen a la web de ese repositorio: aquí no se crean.
 
+El nombre del logo usa la letra Chilanka convertida en trazos (SIL OFL 1.1, ver `chilanka-OFL.txt`).
+
 La web de 2021 está en la etiqueta [`v2021`](https://github.com/java-cadabra/java-cadabra.github.io/tree/v2021).
