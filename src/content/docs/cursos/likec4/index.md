@@ -1,7 +1,7 @@
 ---
 title: "Tutorial de LikeC4"
 description: "Aprende a describir la arquitectura como código con LikeC4, modelando paso a paso un sistema real de microservicios."
-sidebar: {"order": 0, "label": "Presentación"}
+sidebar: {"order": 0, "label": "Presentación", "attrs": {"class": "icono icono-presentacion"}}
 ---
 
 Un curso práctico de **LikeC4 1.61.1**, escrito a partir de su [documentación oficial](https://likec4.dev/). Cada capítulo explica un tema, propone una práctica con su solución y termina con preguntas de repaso.

@@ -488,13 +488,13 @@ def curso(nombre):
     cuerpo += ["## Licencia", "", conf["licencia"]]
     paginas[f"{docs}/index.md"] = frontmatter({
         "title": conf["titulo"], "description": conf["descripcion"],
-        "sidebar": {"order": 0, "label": "Presentación"}}) + "\n".join(cuerpo)
+        "sidebar": {"order": 0, "label": "Presentación", "attrs": {"class": "icono icono-presentacion"}}}) + "\n".join(cuerpo)
 
     _, chuleta = leer_nota(origen / "chuleta.md")
     chuleta = re.sub(r"^(?:# |Generada por |Capítulos estudiados: |La hoja \d).*\n", "", chuleta, flags=re.M)
     paginas[f"{docs}/chuleta.md"] = frontmatter({
         "title": f"Chuleta de {conf['tema']}", "description": f"La sintaxis de {conf['tema']} vista hasta ahora en el curso.",
-        "sidebar": {"order": 99, "label": "Chuleta"}}) + convertir(
+        "sidebar": {"order": 99, "label": "Chuleta", "attrs": {"class": "icono icono-chuleta"}}}) + convertir(
             "chuleta", "La sintaxis de los capítulos publicados. Crece con cada capítulo nuevo.\n\n" + chuleta)
 
     listas, destinos = preparar(paginas, imagenes)

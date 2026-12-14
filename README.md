@@ -75,4 +75,4 @@ El exportador se para sin escribir nada si encuentra una nota incrustada, un blo
 
 ## Terceros
 
-`src/gramaticas/likec4.tmLanguage.json` es de [LikeC4](https://github.com/likec4/likec4) v1.61.1 (MIT). Los logos salen de [Simple Icons](https://simpleicons.org) (CC0) y de cada proyecto; las marcas son de sus dueños. La letra Chilanka lleva su licencia OFL en `public/fuentes/`.
+`src/gramaticas/likec4.tmLanguage.json` es de [LikeC4](https://github.com/likec4/likec4) v1.61.1 (MIT). Los iconos de la barra lateral son de [Lucide](https://lucide.dev) (ISC). Los logos salen de [Simple Icons](https://simpleicons.org) (CC0) y de cada proyecto; las marcas son de sus dueños. La letra Chilanka lleva su licencia OFL en `public/fuentes/`.

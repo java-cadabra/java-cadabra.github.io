@@ -1,7 +1,7 @@
 ---
 title: "Chuleta de LikeC4"
 description: "La sintaxis de LikeC4 vista hasta ahora en el curso."
-sidebar: {"order": 99, "label": "Chuleta"}
+sidebar: {"order": 99, "label": "Chuleta", "attrs": {"class": "icono icono-chuleta"}}
 ---
 
 La sintaxis de los capítulos publicados. Crece con cada capítulo nuevo.
