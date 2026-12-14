@@ -18,7 +18,9 @@
 <meta property="og:image:alt" content="JavaCadabra">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/chilanka.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/estilo.css">
+<script src="/guion.js" defer></script>
 </head>
 <body>
 <header>
@@ -35,32 +37,49 @@
 <main>
   <h2>De la chistera</h2>
   <h3>Herramientas para agentes</h3>
-  <div class="proyectos">
-    <article>
+  <article class="ancho destacado">
+    <div>
       <h4><a href="https://github.com/java-cadabra/forja">forja</a></h4>
-      <p>Agent Skills que cubren la letra pequeña de un framework: lo que los agentes de programación suelen hacer mal. Cada una es para una versión concreta, se contrasta con su documentación oficial y se mide con evaluaciones a ciegas antes de publicarse.</p>
-      <p class="dato">En evaluaciones a ciegas, <code>lombok-forja</code> sube la nota del 89,0 % al 97,3 %.</p>
-      <pre tabindex="0"><code>npx skills add java-cadabra/forja --list</code></pre>
+      <p>Agent Skills con la letra pequeña de un framework: lo que los agentes de programación suelen hacer mal. Cada una es para una versión concreta y se mide a ciegas antes de publicarse.</p>
+      <div class="orden"><pre tabindex="0"><code>npx skills add java-cadabra/forja --list</code></pre><button type="button" data-hecho="Copiado" hidden>Copiar</button></div>
       <p class="enlaces"><a href="https://github.com/java-cadabra/forja/blob/main/docs/es/README.md">Skills y resultados</a></p>
       <ul class="tec"><li>Agent Skills</li><li>Claude Code</li><li>Cursor</li><li>Codex</li></ul>
-    </article>
-    <article>
+    </div>
+    <div>
+      <table class="notas">
+        <caption>Nota en evaluaciones a ciegas</caption>
+        <thead class="oculto"><tr><th scope="col">Skill</th><th scope="col">Sin la skill</th><th scope="col">Con la skill</th></tr></thead>
+        <tbody>
+          <tr style="--antes:36.8%;--despues:100%"><th scope="row">LikeC4</th><td>36,8 %</td><td>100 %</td></tr>
+          <tr style="--antes:71.4%;--despues:94.3%"><th scope="row">Camunda</th><td>71,4 %</td><td>94,3 %</td></tr>
+          <tr style="--antes:81.6%;--despues:93%"><th scope="row">ArchUnit</th><td>81,6 %</td><td>93,0 %</td></tr>
+          <tr style="--antes:89%;--despues:97.3%"><th scope="row">Lombok</th><td>89,0 %</td><td>97,3 %</td></tr>
+        </tbody>
+      </table>
+      <p class="leyenda"><span class="antes">Sin la skill</span> <span class="despues">Con la skill</span></p>
+      <p class="aclaracion">En LikeC4, el punto de partida es su skill oficial. En Camunda, uno de los cinco casos empeora con la skill.</p>
+    </div>
+  </article>
+  <article class="ancho">
+    <div>
       <h4><a href="https://github.com/java-cadabra/meta-harness-factory">meta-harness-factory</a></h4>
-      <p>Una software factory para Claude Code. Monta en cada proyecto una memoria versionada en Obsidian, carriles de trabajo según el riesgo del cambio, hooks que hacen cumplir las reglas y revisiones con subagentes de contexto limpio.</p>
+      <p>Una software factory para Claude Code. Da a cada proyecto una memoria versionada en Obsidian y ajusta las revisiones al riesgo de cada cambio.</p>
+    </div>
+    <div>
       <p class="enlaces"><a href="https://java-cadabra.github.io/meta-harness-factory/">Guía</a> <a href="https://github.com/java-cadabra/meta-harness-petclinic">Proyecto de pruebas</a></p>
       <ul class="tec"><li>Claude Code</li><li>Node.js</li><li>Python</li><li>Obsidian</li></ul>
-    </article>
-  </div>
+    </div>
+  </article>
   <h3>Proyectos de referencia en Java</h3>
   <div class="proyectos">
     <article>
       <h4><a href="https://github.com/java-cadabra/arquitectura-microservicios">arquitectura-microservicios</a></h4>
-      <p>De cero a pro en microservicios con Spring Boot: una tienda online construida capítulo a capítulo, con una rama de Git por capítulo. DDD hexagonal, Neo4j y PostgreSQL, RabbitMQ y Kafka, outbox transaccional y sagas.</p>
+      <p>Una tienda online con Spring Boot, construida capítulo a capítulo: cada rama de Git es un paso, desde el primer servicio hasta los eventos y las sagas.</p>
       <ul class="tec"><li>Java 25</li><li>Spring Boot 4.1</li><li>Kafka</li><li>Neo4j</li></ul>
     </article>
     <article>
       <h4><a href="https://github.com/java-cadabra/sistema-reservas-viaje">sistema-reservas-viaje</a></h4>
-      <p>Reservas de vuelo, hotel y coche orquestadas con Camunda 8: seis microservicios con DDD hexagonal, reservas en paralelo y compensaciones con el patrón Saga. Un proyecto de aprendizaje en marcha, todavía sin tests automáticos.</p>
+      <p>Reservas de vuelo, hotel y coche orquestadas con Camunda 8, con compensaciones si algo falla. Un proyecto de aprendizaje en marcha, todavía sin tests automáticos.</p>
       <ul class="tec"><li>Java 25</li><li>Spring Boot 4.1</li><li>Camunda 8.9</li></ul>
     </article>
   </div>
