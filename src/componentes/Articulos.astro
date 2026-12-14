@@ -1,0 +1,23 @@
+---
+import type { CollectionEntry } from "astro:content";
+import { fechaLarga } from "../fechas";
+import { principal } from "../tecnologias";
+import Logo from "./Logo.astro";
+interface Props { articulos: CollectionEntry<"blog">[] }
+---
+
+<ul class="articulos not-content">
+  {Astro.props.articulos.map(({ id, data }) => {
+    const tecnologia = principal(data.etiquetas);
+    return (
+      <li>
+        <div class="articulo-logo">{tecnologia && <Logo tecnologia={tecnologia} lado={36} />}</div>
+        <div>
+          <time datetime={data.fecha.toISOString().slice(0, 10)}>{fechaLarga(data.fecha)}</time>
+          <h3><a href={`/blog/${id}/`}>{data.titulo}</a>{data.borrador && <span class="borrador">Borrador</span>}</h3>
+          <p>{data.descripcion}</p>
+        </div>
+      </li>
+    );
+  })}
+</ul>

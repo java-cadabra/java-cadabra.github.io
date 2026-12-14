@@ -1,0 +1,23 @@
+---
+import Footer from "@astrojs/starlight/components/Footer.astro";
+---
+
+<Footer><slot /></Footer>
+<script>
+  // Los esquemas Mermaid se dibujan en el navegador y solo se carga la biblioteca si la página tiene alguno.
+  const esquemas = [...document.querySelectorAll<HTMLElement>("pre.mermaid")];
+  if (esquemas.length) {
+    const { default: mermaid } = await import("mermaid");
+    const fuentes = esquemas.map((e) => e.textContent ?? "");
+    const dibujar = async () => {
+      mermaid.initialize({ startOnLoad: false, theme: document.documentElement.dataset.theme === "light" ? "neutral" : "dark" });
+      esquemas.forEach((e, i) => {
+        e.removeAttribute("data-processed");
+        e.textContent = fuentes[i]!;
+      });
+      await mermaid.run({ nodes: esquemas });
+    };
+    await dibujar();
+    new MutationObserver(dibujar).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+  }
+</script>

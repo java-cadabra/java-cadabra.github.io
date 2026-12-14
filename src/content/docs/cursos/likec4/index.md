@@ -1,0 +1,52 @@
+---
+title: "Tutorial de LikeC4"
+description: "Aprende a describir la arquitectura como código con LikeC4, modelando paso a paso un sistema real de microservicios."
+sidebar: {"order": 0, "label": "Presentación"}
+---
+
+Un curso práctico de **LikeC4 1.61.1**, escrito a partir de su [documentación oficial](https://likec4.dev/). Cada capítulo explica un tema, propone una práctica con su solución y termina con preguntas de repaso.
+
+Las prácticas modelan [sistema-reservas-viaje](https://github.com/java-cadabra/sistema-reservas-viaje): seis microservicios Spring Boot orquestados por Camunda 8. Cada una parte de la anterior, así que al terminar tendrás el modelo completo. Para hacerlas, clona el repositorio y trabaja en una rama propia.
+
+Los capítulos se publican poco a poco. La sintaxis de los que ya están se recoge en la [chuleta](/cursos/likec4/chuleta/).
+
+## Parte 1 · El modelo
+
+| N.º | Capítulo | Qué se aprende |
+|---|---|---|
+| 01 | [Primeros pasos](/cursos/likec4/01-primeros-pasos/) | qué es la arquitectura como código, el editor (VS Code o IntelliJ), el primer modelo y verlo con `likec4 start` |
+| 02 | [La especificación](/cursos/likec4/02-especificacion/) | tipos de elemento y de relación, tags y colores propios |
+| 03 | El modelo <small>próximamente</small> | elementos, jerarquía, propiedades y metadatos |
+| 04 | Relaciones <small>próximamente</small> | relaciones con tipo, título y tecnología; relaciones dentro de la jerarquía |
+| 05 | Nombres y varios archivos <small>próximamente</small> | ámbito, nombres ambiguos, nombres completos y `extend` |
+
+## Parte 2 · Las vistas
+
+| N.º | Capítulo | Qué se aprende |
+|---|---|---|
+| 06 | Vistas y predicados <small>próximamente</small> | vistas de elemento, `include` y `exclude`, `*`, `.*`, `.**` y `where` |
+| 07 | Estilos, notaciones y Markdown <small>próximamente</small> | estilos del modelo y de las vistas, iconos, notaciones, descripciones y enlaces |
+| 08 | Layout y organización <small>próximamente</small> | layout automático y manual, grupos y organizar las vistas |
+| 09 | Vistas dinámicas <small>próximamente</small> | pasos, respuestas, `parallel`, notas y la variante de secuencia |
+| 10 | Despliegue <small>próximamente</small> | nodos, instancias, relaciones físicas y vistas de despliegue |
+
+## Parte 3 · El proyecto y las herramientas
+
+| N.º | Capítulo | Qué se aprende |
+|---|---|---|
+| 11 | Configuración y proyectos <small>próximamente</small> | archivos de configuración, `include` y `exclude`, varios proyectos e `import` |
+| 12 | La CLI <small>próximamente</small> | `validate`, `format`, `export` (PNG, JSON, draw.io) y Docker |
+| 13 | Publicar y CI <small>próximamente</small> | `build`, la ruta base, GitHub Pages y la acción de GitHub |
+| 14 | Planificar cambios con diffs <small>próximamente</small> | `diff`, añadir y quitar, y aplicar los cambios |
+
+## Parte 4 · Avanzado (opcional)
+
+| N.º | Capítulo | Qué se aprende |
+|---|---|---|
+| 15 | Incrustar diagramas en una aplicación <small>próximamente</small> | Vite, React, web components, configuración de la aplicación y personalización |
+| 16 | El modelo en código <small>próximamente</small> | Model API, builder, edición y generación de código |
+| 17 | IA y MCP <small>próximamente</small> | el servidor MCP, las skills de agentes y `likec4-forja` |
+
+## Licencia
+
+Este curso adapta la [documentación oficial de LikeC4](https://likec4.dev/) y usa algunas de sus imágenes, con su [licencia MIT](/licencias/likec4.txt): Copyright (c) 2023-2026 Denis Davydkov. No es un curso oficial ni tiene relación con el proyecto LikeC4.

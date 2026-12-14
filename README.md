@@ -1,15 +1,78 @@
 # java-cadabra.github.io
 
-Portada de [JavaCadabra](https://github.com/java-cadabra): https://java-cadabra.github.io (inglés) · https://java-cadabra.github.io/es/ (español).
+La web de [JavaCadabra](https://github.com/java-cadabra): https://java-cadabra.github.io. Cursos, blog y portada, hechos con [Astro](https://astro.build/) y [Starlight](https://starlight.astro.build/).
 
-HTML y CSS a mano, sin dependencias ni recursos de terceros. `guion.js` solo añade el botón de copiar y el conejo en pantallas táctiles: sin él, la página funciona igual. GitHub Pages la publica en cada push a `master`. Para verla en local: `python3 -m http.server`.
+Cada cambio en `master` se compila y se publica con GitHub Actions (`.github/workflows/publicar.yml`); en una pull request solo se prueba. Las rutas con el nombre de otro repositorio de la organización, como `/meta-harness-factory/`, son de la web de ese repositorio: aquí no se crean. La web de 2021 está en la etiqueta `v2021` y la portada de una sola página, en `v2026.12`.
 
-Las rutas con el nombre de otro repositorio de la organización, como `/meta-harness-factory/`, pertenecen a la web de ese repositorio: aquí no se crean.
+## Uso
 
-El nombre del logo usa la letra Chilanka convertida en trazos, y los títulos la cargan de `chilanka.woff2`, recortada a los caracteres latinos (SIL OFL 1.1, ver `chilanka-OFL.txt`).
+```bash
+npm install
+npm run borradores   # exporta artículos (también los borradores) y cursos, para verlos en local
+npm run dev          # http://localhost:4321
+npm run exportar     # exporta solo lo publicado: siempre antes de publicar la web
+npm run build
+npm test             # pruebas del exportador
+```
 
-Los logos de `logos/` son de sus proyectos (LikeC4, Camunda, ArchUnit y Lombok) y solo sirven para identificarlos.
+Antes de hacer un commit, `npm run exportar`: los borradores no deben entrar en el historial. Lo comprueba `.githooks/pre-commit` (en un clon nuevo se activa con `git config core.hooksPath .githooks`).
 
-Las notas del gráfico de `forja` salen de la tabla de su README: si cambian allí, hay que cambiarlas en las dos portadas.
+## De dónde sale cada cosa
 
-La web de 2021 está en la etiqueta [`v2021`](https://github.com/java-cadabra/java-cadabra.github.io/tree/v2021).
+El contenido no se edita aquí: se edita el original y se vuelve a exportar.
+
+| Contenido | Original | Sale si |
+|---|---|---|
+| Artículos | una bóveda de Obsidian | `estado: publicado` |
+| Cursos | la carpeta del tutorial; sus ajustes, en `cursos/<curso>.json` | `estudio: estudiado` en el capítulo |
+
+Los originales no son públicos. Para exportar hace falta un `origenes.local.json` en la raíz, que no se versiona:
+
+```json
+{
+  "articulos": "~/ruta/de/los/articulos",
+  "cursos": { "likec4": "~/ruta/del/tutorial" },
+  "vetados": ["texto que nunca debe salir"]
+}
+```
+
+Carpetas generadas, que se borran y se rehacen al exportar: `src/content/blog`, `src/content/docs/cursos/<curso>`, `public/img/blog` y `public/img/cursos/<curso>`.
+
+## Imágenes
+
+```
+bóveda:  _img/<artículo>/            las de un artículo
+         _img/_comunes/              las que usan varios
+web:     public/img/blog/<artículo>/              public/img/blog/comunes/
+         public/img/cursos/<curso>/<capítulo>/    public/img/cursos/<curso>/comunes/
+```
+
+En la web, el exportador decide la carpeta según qué páginas usan cada imagen. En la bóveda, Obsidian guarda lo que se pega en `_img`; esta orden lo lleva a su carpeta (sin `--aplicar` solo dice qué haría):
+
+```bash
+python3 -I herramientas/exportar.py ordenar-imagenes --aplicar
+```
+
+En los artículos, las imágenes se enlazan solo por su nombre, con texto alternativo y ancho: `![[captura.png|Qué se ve|600]]`.
+
+## Idiomas y licencias
+
+La portada es la de la chistera, en español (`src/pages/index.astro`) y en inglés (`src/pages/en/index.astro`). Es HTML propio, sin Starlight, con su estilo y su guion en `public/portada.css` y `public/portada.js`. Los cursos y los cuatro últimos artículos salen solos en la española. Las cifras de `forja` se copian a mano: al publicar una skill o volver a medirla, hay que actualizarlas en las dos. El resto de la web va solo en español.
+
+Cada curso necesita la licencia de la documentación que adapta en `public/licencias/<curso>.txt` y su aviso en el campo `licencia` de `cursos/<curso>.json`. Sin el archivo, el exportador se para.
+
+## Logos de tecnologías
+
+Salen solos. Un artículo lleva el de su primera etiqueta con logo, y un curso, el de su nombre (o el `icono` de `cursos/<curso>.json`). La lista está en `src/tecnologias.ts`: para añadir uno, basta una línea con el icono de [Simple Icons](https://simpleicons.org) o la ruta de un logo propio en `public/logos/tecnologias/`. El color es el oficial, oscurecido o aclarado solo lo necesario para un contraste de 3:1. Una etiqueta sin logo se queda en texto.
+
+## Logo animado
+
+`public/logos/javacadabra-banner-animado-*.svg`: el conejo pestañea y, cada 16 segundos, se esconde, deja fuera las orejas y vuelve a salir. Es CSS dentro del propio SVG: los tiempos están al principio del archivo, iguales en la versión clara y en la oscura. Si el sistema pide menos movimiento, hay que poner el banner fijo con `<picture>`, porque dentro de un `<img>` el SVG no siempre se entera. La portada de la chistera tiene su propio conejo, así que ahora mismo ninguna página usa este.
+
+## Qué no puede salir
+
+El exportador se para sin escribir nada si encuentra una nota incrustada, un bloque Dataview, un enlace a un archivo local, una ruta del equipo, un token o uno de los textos de `vetados`. Los enlaces a notas privadas se quedan en texto y los comentarios `%%` se quitan.
+
+## Terceros
+
+`src/gramaticas/likec4.tmLanguage.json` es de [LikeC4](https://github.com/likec4/likec4) v1.61.1 (MIT). Los logos salen de [Simple Icons](https://simpleicons.org) (CC0) y de cada proyecto; las marcas son de sus dueños. La letra Chilanka lleva su licencia OFL en `public/fuentes/`.

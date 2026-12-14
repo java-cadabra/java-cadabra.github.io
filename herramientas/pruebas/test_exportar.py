@@ -1,0 +1,96 @@
+import contextlib
+import importlib.util
+import io
+import tempfile
+import unittest
+from pathlib import Path
+
+ruta = Path(__file__).resolve().parent.parent / "exportar.py"
+spec = importlib.util.spec_from_file_location("exportar", ruta)
+exportar = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(exportar)
+
+PNG = b"\x89PNG\r\n\x1a\n" + b"\0\0\0\rIHDR" + (800).to_bytes(4, "big") + (400).to_bytes(4, "big")
+CABECERA = "---\nestado: {}\nfecha: 2026-12-14\ndescripcion: Prueba\n---\n\n# {}\n\n"
+
+
+class Articulos(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.notas, self.web = Path(tmp.name) / "notas", Path(tmp.name) / "web"
+        (self.notas / "_img").mkdir(parents=True)
+        self.web.mkdir()
+        original = exportar.WEB
+        exportar.WEB = self.web
+        self.addCleanup(setattr, exportar, "WEB", original)
+
+    def nota(self, nombre, cuerpo, estado="publicado"):
+        (self.notas / f"{nombre}.md").write_text(CABECERA.format(estado, nombre) + cuerpo, encoding="utf-8")
+
+    def imagen(self, ruta):
+        (self.notas / "_img" / ruta).parent.mkdir(parents=True, exist_ok=True)
+        (self.notas / "_img" / ruta).write_bytes(PNG)
+
+    def exportar(self, **kw):
+        with contextlib.redirect_stdout(io.StringIO()):
+            exportar.articulos(carpeta=self.notas, **kw)
+        return {p.stem: p.read_text(encoding="utf-8") for p in (self.web / "src/content/blog").glob("*.md")}
+
+    def test_solo_salen_los_publicados(self):
+        self.nota("Uno", "Hola")
+        self.nota("Dos", "Hola", "borrador")
+        self.nota("Tres", "Hola", "idea")
+        self.assertEqual(set(self.exportar()), {"uno"})
+        self.assertEqual(set(self.exportar(borradores=True)), {"uno", "dos"})
+
+    def test_enlaces_a_notas(self):
+        self.nota("Uno", "[[Dos]], [[Privada|texto]] y [[Dos#Parte|otro]]")
+        self.nota("Dos", "Hola")
+        uno = self.exportar()["uno"]
+        self.assertIn("[Dos](/blog/dos/), texto y [otro](/blog/dos/)", uno)
+        self.assertNotIn("Privada", uno)
+
+    def test_se_para_si_algo_privado_saldria(self):
+        for cuerpo in ("![[Privada]]", "![[Privada#Parte]]", "%%sin cerrar", "```dataview\nLIST\n```",
+                       "mira /home/usuario/x", "> [!note]\n> ![[Privada]]", "[x](../otra.md)"):
+            with self.subTest(cuerpo):
+                self.nota("Uno", cuerpo)
+                with self.assertRaises(exportar.ErrorExportacion):
+                    self.exportar()
+        self.assertFalse((self.web / "src").exists(), "no debe escribir nada si falla")
+
+    def test_quita_los_comentarios(self):
+        self.nota("Uno", "antes %%secreto%% después\n\n%%\notro\n\nsecreto\n%%\nfin")
+        self.assertNotIn("secreto", self.exportar()["uno"])
+
+    def test_no_toca_el_codigo(self):
+        self.nota("Uno", "`a == b == c`\n\n```c4\na -> b ==x== // [x](y.md)\n```")
+        uno = self.exportar()["uno"]
+        self.assertNotIn("<mark>", uno)
+        self.assertIn("// [x](y.md)", uno)
+
+    def test_reparto_de_imagenes(self):
+        self.imagen("uno/a.png")
+        self.imagen("_comunes/logo.png")
+        self.nota("Uno", "![[a.png|Una caja|200]] ![[logo.png|Logo]]")
+        self.nota("Dos", "![[logo.png|Logo]]")
+        uno = self.exportar()["uno"]
+        self.assertIn('src="/img/blog/uno/a.png" alt="Una caja" width="200" height="100"', uno)
+        self.assertIn('src="/img/blog/comunes/logo.png"', uno)
+
+    def test_ordenar_imagenes(self):
+        for n in ("a.png", "b.png", "suelta.png"):
+            self.imagen(n)
+        self.nota("Uno", "![[a.png]] ![[b.png]]")
+        self.nota("Dos", "![[b.png]]", "borrador")
+        with contextlib.redirect_stdout(io.StringIO()):
+            exportar.ordenar_imagenes(False, self.notas)
+            self.assertTrue((self.notas / "_img/a.png").exists(), "sin --aplicar no mueve nada")
+            exportar.ordenar_imagenes(True, self.notas)
+        self.assertEqual({str(p.relative_to(self.notas / "_img")) for p in self.notas.rglob("*.png")},
+                         {"uno/a.png", "_comunes/b.png", "suelta.png"})
+
+
+if __name__ == "__main__":
+    unittest.main()

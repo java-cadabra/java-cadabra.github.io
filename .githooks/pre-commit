@@ -1,0 +1,6 @@
+#!/bin/sh
+# Un borrador no debe entrar en el historial: el repositorio puede acabar siendo público.
+if git grep --cached -l '^borrador: true' -- src/content/blog; then
+  echo "Hay borradores exportados. Ejecuta: npm run exportar, y vuelve a añadir los cambios." >&2
+  exit 1
+fi

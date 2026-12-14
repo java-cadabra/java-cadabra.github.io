@@ -1,0 +1,13 @@
+---
+import { cursos } from "../cursos";
+import Logo from "./Logo.astro";
+---
+
+<div class="cursos not-content">
+  {cursos.map(({ titulo, descripcion, icono, href }) => (
+    <a class="curso" href={href}>
+      <Logo tecnologia={icono} lado={48} />
+      <span class="curso-texto"><strong>{titulo}</strong><span>{descripcion}</span></span>
+    </a>
+  ))}
+</div>

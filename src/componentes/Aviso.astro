@@ -1,0 +1,8 @@
+---
+// En el móvil, Starlight mete el menú en el panel lateral: las páginas sin panel lo llevan aquí, encima del título.
+import Default from "@astrojs/starlight/components/Banner.astro";
+import Menu from "./Menu.astro";
+---
+
+{!Astro.locals.starlightRoute.hasSidebar && <div class="menu-movil md:sl-hidden"><Menu /></div>}
+<Default />

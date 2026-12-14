@@ -1,0 +1,12 @@
+---
+const ruta = Astro.url.pathname;
+const enlaces = [
+  { texto: "Cursos", href: "/cursos/" },
+  { texto: "Blog", href: "/blog/" },
+  { texto: "GitHub", href: "https://github.com/java-cadabra" },
+];
+---
+
+<nav class="menu" aria-label="Secciones">
+  {enlaces.map(({ texto, href }) => <a href={href} aria-current={ruta.startsWith(href) ? "true" : undefined}>{texto}</a>)}
+</nav>

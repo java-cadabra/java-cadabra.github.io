@@ -1,0 +1,34 @@
+// @ts-check
+import { readFileSync } from "node:fs";
+import { defineConfig } from "astro/config";
+import starlight from "@astrojs/starlight";
+
+// Gramática oficial de LikeC4 v1.61.1 (MIT): packages/vscode/likec4.tmLanguage.json
+const likec4 = JSON.parse(readFileSync(new URL("./src/gramaticas/likec4.tmLanguage.json", import.meta.url), "utf-8"));
+
+export default defineConfig({
+  site: "https://java-cadabra.github.io",
+  trailingSlash: "always",
+  // La portada en español estuvo en /es/ hasta que la web incluyó los cursos y el blog.
+  redirects: { "/es/": "/" },
+  integrations: [
+    starlight({
+      title: "JavaCadabra",
+      description: "Un poco de magia para Java, sin trucos.",
+      locales: { root: { label: "Español", lang: "es" } },
+      logo: { light: "./public/logos/javacadabra-logo-claro.svg", dark: "./public/logos/javacadabra-logo-oscuro.svg", alt: "" },
+      favicon: "/favicon.svg",
+      disable404Route: true, // src/pages/404.astro
+      customCss: ["./src/estilos/javacadabra.css"],
+      components: {
+        SocialIcons: "./src/componentes/Menu.astro",
+        Banner: "./src/componentes/Aviso.astro",
+        PageTitle: "./src/componentes/Titulo.astro",
+        Footer: "./src/componentes/Pie.astro",
+      },
+      expressiveCode: { shiki: { langs: [{ ...likec4, name: "likec4" }] } },
+      sidebar: [{ label: "LikeC4", items: [{ autogenerate: { directory: "cursos/likec4" } }] }],
+      head: [{ tag: "link", attrs: { rel: "alternate", type: "application/rss+xml", title: "Blog de JavaCadabra", href: "/rss.xml" } }],
+    }),
+  ],
+});
