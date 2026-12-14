@@ -38,7 +38,8 @@ main :focus-visible { outline-color: var(--naranja); }
 h2 { margin: 0 0 2rem; text-align: center; font-size: 1.75rem; font-weight: 400; }
 .proyectos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: 2.5rem 4rem; max-width: 60rem; margin: 0 auto; }
 article { min-width: 0; }
-h3 { margin: 0; font-size: 1.375rem; }
+h3 { max-width: 60rem; margin: 3.5rem auto 1.5rem; padding-bottom: .5rem; border-bottom: 1px solid #ffffff40; font-size: 1.125rem; font-weight: 400; }
+h4 { margin: 0; font-size: 1.375rem; overflow-wrap: anywhere; }
 article p { margin: .75rem 0; }
 pre { margin: 1rem 0; padding: .75rem 1rem; overflow-x: auto; background: #2b103d; border-radius: 4px; font-size: .9rem; }
 code { font-family: ui-monospace, "Noto Sans Mono", monospace; }
