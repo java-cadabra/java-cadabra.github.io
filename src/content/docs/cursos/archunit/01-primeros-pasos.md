@@ -73,7 +73,6 @@ El artefacto depende de tu versión de JUnit:
 |---|---|
 | `archunit-junit6` | JUnit 6 |
 | `archunit-junit5` | JUnit 5 |
-| `archunit-junit4` | JUnit 4 |
 | `archunit` | Otro framework de tests |
 
 La clínica usa Spring Boot 4.2, que trae JUnit 6. Con Maven:
