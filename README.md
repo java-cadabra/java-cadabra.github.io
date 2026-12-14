@@ -8,6 +8,8 @@ Las rutas con el nombre de otro repositorio de la organización, como `/meta-har
 
 El nombre del logo usa la letra Chilanka convertida en trazos, y los títulos la cargan de `chilanka.woff2`, recortada a los caracteres latinos (SIL OFL 1.1, ver `chilanka-OFL.txt`).
 
+Los logos de `logos/` son de sus proyectos (LikeC4, Camunda, ArchUnit y Lombok) y solo sirven para identificarlos.
+
 Las notas del gráfico de `forja` salen de la tabla de su README: si cambian allí, hay que cambiarlas en las dos portadas.
 
 La web de 2021 está en la etiqueta [`v2021`](https://github.com/java-cadabra/java-cadabra.github.io/tree/v2021).
