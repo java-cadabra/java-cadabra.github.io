@@ -23,11 +23,12 @@ a:hover { text-decoration-thickness: 2px; }
 
 header { padding: 1.25rem 1.5rem 0; text-align: center; }
 nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: .25rem 1.5rem; max-width: 60rem; margin: 0 auto 3rem; }
+nav img { margin-right: .45rem; border-radius: 2px; vertical-align: -.1em; }
 h1 { margin: 0; font-size: clamp(2.75rem, 11vw, 5.5rem); font-weight: 400; line-height: 1.05; letter-spacing: -.02em; }
 .nombre { display: block; width: min(34rem, 88vw); margin: 0 auto; }
 .java { fill: var(--java); }
 .cadabra { fill: var(--cadabra); }
-.lema { margin: 1rem 0 0; font-size: clamp(1.2rem, 3.5vw, 1.5rem); font-weight: 600; }
+.lema { margin: 1rem 0 0; font-size: clamp(1.2rem, 3.5vw, 1.5rem); font-weight: 600; text-wrap: balance; }
 .intro { max-width: 36rem; margin: .75rem auto 0; text-wrap: balance; }
 
 .asomo { width: min(15rem, 55vw); margin: 1.5rem auto -.5rem; }
@@ -45,7 +46,7 @@ article { min-width: 0; }
 .destacado { row-gap: 2rem; }
 .ancho + .ancho { margin-top: 3rem; }
 .ancho > div { min-width: 0; }
-h3 { max-width: 60rem; margin: 3.5rem auto 1.5rem; padding-bottom: .5rem; border-bottom: 1px solid #ffffff40; font: 400 1.6rem/1.3 Chilanka, "Noto Sans", sans-serif; }
+h3 { max-width: 60rem; margin: 3.5rem auto 1.5rem; padding-bottom: .5rem; border-bottom: 1px solid #ffffff40; font: 400 1.6rem/1.3 Chilanka, "Noto Sans", sans-serif; text-wrap: balance; }
 h4 { margin: 0; font-size: 1.375rem; overflow-wrap: anywhere; }
 article p { margin: .75rem 0; }
 .orden { display: flex; margin: 1rem 0; background: #2b103d; border-radius: 4px; }
@@ -76,7 +77,8 @@ code { font-family: ui-monospace, "Noto Sans Mono", monospace; }
 .leyenda .despues::before { background: var(--naranja); }
 article .aclaracion { margin-top: 0; font-size: .9rem; opacity: .85; }
 .oculto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-.tec { display: flex; flex-wrap: wrap; gap: .25rem 1rem; margin: 1rem 0 0; padding: 0; list-style: none; font: .85rem/1.5 ui-monospace, "Noto Sans Mono", monospace; opacity: .85; }
+.tec { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1.25rem 0 0; padding: 0; list-style: none; font: .8rem/1.5 ui-monospace, "Noto Sans Mono", monospace; }
+.tec li { padding: .15rem .7rem; border: 1px solid #ffffff99; border-radius: 99px; white-space: nowrap; }
 footer { max-width: 60rem; margin: 3.5rem auto 0; text-align: center; font-size: .95rem; }
 
 .perdida h1 { margin-top: 3rem; font-size: clamp(2rem, 7vw, 3.5rem); color: var(--java); }
