@@ -2,13 +2,13 @@
   "titulo": "Tutorial de ArchUnit",
   "tema": "ArchUnit",
   "descripcion": "Aprende a proteger la arquitectura de una aplicación Java con tests, desde la primera regla hasta un proyecto real.",
-  "presentacion": "Un curso práctico de **ArchUnit 1.5.1**, escrito a partir de su [guía oficial](https://www.archunit.org/userguide/html/000_Index.html). Cada capítulo explica un tema, propone una práctica con su solución y termina con preguntas de repaso.\n\nLas prácticas se hacen sobre `clinica-veterinaria`: una aplicación pequeña de Spring Boot con arquitectura hexagonal y unos cuantos fallos de arquitectura puestos a propósito, que irás descubriendo con tus reglas.\n\nLos capítulos se publican poco a poco. Lo que se ve en los que ya están se recoge en la [chuleta](/cursos/archunit/chuleta/).",
+  "presentacion": "Un curso práctico de **ArchUnit 1.5.1**, escrito a partir de su [guía oficial](https://www.archunit.org/userguide/html/000_Index.html). Cada capítulo explica un tema, propone una práctica con su solución y termina con preguntas de repaso.\n\nLas prácticas se hacen sobre [clinica-veterinaria](https://github.com/vicente-priego-aviles/clinica-veterinaria-tutoriales): una aplicación pequeña de Spring Boot con arquitectura hexagonal y unos cuantos fallos de arquitectura puestos a propósito, que irás descubriendo con tus reglas. Para hacerlas, clona el repositorio y trabaja en la rama `tutorial/archunit`.\n\nLos capítulos se publican poco a poco. Lo que se ve en los que ya están se recoge en la [chuleta](/cursos/archunit/chuleta/).",
   "correccion": "Compara tu regla con la solución. Que salga en verde no basta: tiene que haber fallado en el paso anterior.",
   "cambios": {
     "01": [
       [
         "Abre `~/Proyectos/clinica-veterinaria` y cambia",
-        "Abre el proyecto `clinica-veterinaria` y cambia"
+        "Clona [clinica-veterinaria](https://github.com/vicente-priego-aviles/clinica-veterinaria-tutoriales), ábrelo y cambia"
       ]
     ]
   },
