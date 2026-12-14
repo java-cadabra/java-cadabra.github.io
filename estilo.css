@@ -1,4 +1,4 @@
-/* La página es la chistera: el conejo asoma por el borde y los proyectos están dentro. */
+/* La página es la chistera: el conejo asoma por el borde y los proyectos están dentro. El cuerpo sigue por debajo del dibujo, tapado por <main>. */
 :root {
   color-scheme: light dark;
   --papel: #fff;
@@ -30,7 +30,7 @@ h1 { margin: 0; font-size: clamp(2.75rem, 11vw, 5.5rem); font-weight: 400; line-
 .intro { max-width: 36rem; margin: .75rem auto 0; text-wrap: balance; }
 
 .asomo { width: min(15rem, 55vw); margin: 1.5rem auto -.5rem; }
-.conejo { display: block; }
+.conejo { display: block; overflow: visible; }
 .pelo { fill: #fff; }
 .trazo { fill: var(--chistera); stroke: var(--chistera); }
 
@@ -56,6 +56,6 @@ footer { max-width: 60rem; margin: 3.5rem auto 0; text-align: center; font-size:
 @media (prefers-reduced-motion: no-preference) {
   .asomo { animation: asomar .7s cubic-bezier(.2, .9, .3, 1.15) both; }
   .conejo { transition: transform .35s cubic-bezier(.3, 0, .2, 1); }
-  .asomo:hover .conejo { transform: translateY(45%); }
-  @keyframes asomar { from { transform: translateY(60%); } }
+  .asomo:hover .conejo { transform: translateY(105%); }
+  @keyframes asomar { from { transform: translateY(105%); } }
 }
