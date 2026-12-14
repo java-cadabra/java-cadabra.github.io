@@ -25,6 +25,7 @@ export default defineConfig({
         Banner: "./src/componentes/Aviso.astro",
         PageTitle: "./src/componentes/Titulo.astro",
         Footer: "./src/componentes/Pie.astro",
+        Sidebar: "./src/componentes/Barra.astro",
       },
       expressiveCode: { shiki: { langs: [{ ...likec4, name: "likec4" }] } },
       sidebar: [{ label: "LikeC4", items: [{ autogenerate: { directory: "cursos/likec4" } }] }],

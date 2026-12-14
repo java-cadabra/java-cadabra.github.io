@@ -63,7 +63,7 @@ Cada curso necesita la licencia de la documentación que adapta en `public/licen
 
 ## Logos de tecnologías
 
-Salen solos. Un artículo lleva el de su primera etiqueta con logo, y un curso, el de su nombre (o el `icono` de `cursos/<curso>.json`). La lista está en `src/tecnologias.ts`: para añadir uno, basta una línea con el icono de [Simple Icons](https://simpleicons.org) o la ruta de un logo propio en `public/logos/tecnologias/`. El color es el oficial, oscurecido o aclarado solo lo necesario para un contraste de 3:1. Una etiqueta sin logo se queda en texto.
+Salen solos. Un artículo lleva el de su primera etiqueta con logo, y un curso, el de su nombre (o el `icono` de `cursos/<curso>.json`), también en la barra lateral (`src/componentes/Barra.astro`). La lista está en `src/tecnologias.ts`: para añadir uno, basta una línea con el icono de [Simple Icons](https://simpleicons.org) o la ruta de un logo propio en `public/logos/tecnologias/`. El color es el oficial, oscurecido o aclarado solo lo necesario para un contraste de 3:1. Una etiqueta sin logo se queda en texto.
 
 ## Logo animado
 

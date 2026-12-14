@@ -1,0 +1,21 @@
+---
+// La barra lateral de Starlight, con el logo de cada curso junto a su nombre. Starlight no admite iconos en los grupos:
+// se ponen con CSS, y cada grupo se reconoce por los enlaces que contiene.
+import Default from "@astrojs/starlight/components/Sidebar.astro";
+import { cursos } from "../cursos";
+import { legible, logo } from "../tecnologias";
+
+const estilos = cursos.flatMap(({ icono, href }) => {
+  const dibujo = logo(icono);
+  if (!dibujo) return [];
+  const grupo = `.top-level > li > details:has(a[href^="${href}"]) > summary .group-label::before`;
+  const fondo = (url: string) => `{ content: ""; background-image: url("${url}"); }`;
+  if (typeof dibujo === "string") return [grupo + fondo(dibujo)];
+  const svg = (tema: "claro" | "oscuro") => "data:image/svg+xml," + encodeURIComponent(
+    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="${legible(dibujo.hex, tema)}"><path d="${dibujo.path}"/></svg>`);
+  return [grupo + fondo(svg("oscuro")), `:root[data-theme="light"] ${grupo}${fondo(svg("claro"))}`];
+}).join("\n");
+---
+
+<style is:inline set:html={estilos} />
+<Default />
