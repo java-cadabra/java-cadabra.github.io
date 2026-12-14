@@ -4,6 +4,8 @@ descripcion: "Un diagrama dibujado a mano envejece en silencio. Si la arquitectu
 fecha: 2026-12-14
 etiquetas: ["arquitectura", "likec4"]
 borrador: false
+cabecera: "/img/blog/documentar-la-arquitectura-como-codigo/cabecera-codigo-a-diagrama.svg"
+compartir: "/img/blog/documentar-la-arquitectura-como-codigo/cabecera-codigo-a-diagrama.png"
 ---
 
 El README de [sistema-reservas-viaje](https://github.com/java-cadabra/sistema-reservas-viaje) tiene un diagrama hecho con caracteres: cajas, flechas y los puertos de cada servicio. Se entiende bien, pero nada impide que deje de ser verdad.

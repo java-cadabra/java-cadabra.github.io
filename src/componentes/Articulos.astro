@@ -10,8 +10,10 @@ interface Props { articulos: CollectionEntry<"blog">[] }
   {Astro.props.articulos.map(({ id, data }) => {
     const tecnologia = principal(data.etiquetas);
     return (
-      <li>
-        <div class="articulo-logo">{tecnologia && <Logo tecnologia={tecnologia} lado={36} />}</div>
+      <li class:list={{ "con-cabecera": data.cabecera }}>
+        {data.cabecera
+          ? <a class="miniatura" href={`/blog/${id}/`} tabindex="-1" aria-hidden="true"><img src={data.cabecera} alt="" width="1280" height="640" loading="lazy" /></a>
+          : <div class="articulo-logo">{tecnologia && <Logo tecnologia={tecnologia} lado={36} />}</div>}
         <div>
           <time datetime={data.fecha.toISOString().slice(0, 10)}>{fechaLarga(data.fecha)}</time>
           <h3><a href={`/blog/${id}/`}>{data.titulo}</a>{data.borrador && <span class="borrador">Borrador</span>}</h3>

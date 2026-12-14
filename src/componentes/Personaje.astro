@@ -1,0 +1,10 @@
+---
+// El conejo de cuerpo entero. Los originales y sus reglas de uso están con los logos de la marca.
+// Es un adorno: no lleva texto alternativo. La versión sigue al tema que elige el lector.
+interface Props { postura: string; alto: number }
+const { postura, alto } = Astro.props;
+const ruta = (tema: string) => `/logos/personaje/javacadabra-conejo-${postura}-${tema}.svg`;
+---
+
+<img class="personaje dark:sl-hidden" src={ruta("claro")} alt="" style={`height: ${alto}px`} />
+<img class="personaje light:sl-hidden" src={ruta("oscuro")} alt="" style={`height: ${alto}px`} />
