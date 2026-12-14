@@ -30,8 +30,9 @@ export default defineConfig({
       // Los mensajes de error (bloques text) son líneas largas: se parten para leerlos enteros.
       expressiveCode: { defaultProps: { overridesByLang: { text: { wrap: true } } }, shiki: { langs: [{ ...likec4, name: "likec4" }] } },
       sidebar: [
-        { label: "LikeC4", items: [{ autogenerate: { directory: "cursos/likec4" } }] },
-        { label: "ArchUnit", items: [{ autogenerate: { directory: "cursos/archunit" } }] },
+        // Plegados: solo se abre el curso que se está leyendo (src/componentes/Barra.astro)
+        { label: "LikeC4", collapsed: true, items: [{ autogenerate: { directory: "cursos/likec4" } }] },
+        { label: "ArchUnit", collapsed: true, items: [{ autogenerate: { directory: "cursos/archunit" } }] },
       ],
       head: [{ tag: "link", attrs: { rel: "alternate", type: "application/rss+xml", title: "Blog de JavaCadabra", href: "/rss.xml" } }],
     }),
