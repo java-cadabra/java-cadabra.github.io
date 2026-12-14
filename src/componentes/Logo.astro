@@ -1,0 +1,15 @@
+---
+// El nombre de la tecnología siempre está escrito al lado o en el título: el logo es decorativo.
+import { legible, logo } from "../tecnologias";
+interface Props { tecnologia: string; lado?: number }
+const { tecnologia, lado = 24 } = Astro.props;
+const dibujo = logo(tecnologia);
+---
+
+{dibujo && (
+  <span class="logo not-content" aria-hidden="true">
+    {typeof dibujo === "string"
+      ? <img src={dibujo} alt="" width={lado} height={lado} />
+      : <svg viewBox="0 0 24 24" width={lado} height={lado} style={`--claro:${legible(dibujo.hex, "claro")};--oscuro:${legible(dibujo.hex, "oscuro")}`}><path d={dibujo.path} /></svg>}
+  </span>
+)}

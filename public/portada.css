@@ -1,5 +1,5 @@
 /* La página es la chistera: el conejo asoma por el borde y los proyectos están dentro. El cuerpo sigue por debajo del dibujo, tapado por <main>. */
-@font-face { font-family: Chilanka; src: url(/chilanka.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: Chilanka; src: url(/fuentes/chilanka.woff2) format("woff2"); font-display: swap; }
 :root {
   color-scheme: light dark;
   --papel: #fff;
@@ -79,6 +79,15 @@ article .aclaracion { margin-top: 0; font-size: .9rem; opacity: .85; }
 .oculto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .tec { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1.25rem 0 0; padding: 0; list-style: none; font: .8rem/1.5 ui-monospace, "Noto Sans Mono", monospace; }
 .tec li { padding: .15rem .7rem; border: 1px solid #ffffff99; border-radius: 99px; white-space: nowrap; }
+/* Cursos y artículos */
+.ficha { display: flex; gap: 1rem; align-items: flex-start; }
+.ficha > div { min-width: 0; }
+.ficha .logo { flex: none; padding: .5rem; border-radius: 6px; background: var(--claro); }
+.ficha .logo svg { fill: var(--claro); }
+.ficha .logo img, .ficha .logo svg { display: block; object-fit: contain; }
+.ficha p { margin: .35rem 0 0; }
+.ficha time { font-size: .9rem; opacity: .85; }
+.todos { max-width: 60rem; margin: 1.5rem auto 0; }
 footer { max-width: 60rem; margin: 3.5rem auto 0; text-align: center; font-size: .95rem; }
 
 .perdida h1 { margin-top: 3rem; font-size: clamp(2rem, 7vw, 3.5rem); color: var(--java); }

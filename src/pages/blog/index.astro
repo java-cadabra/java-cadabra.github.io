@@ -1,0 +1,11 @@
+---
+import StarlightPage from "@astrojs/starlight/components/StarlightPage.astro";
+import Articulos from "../../componentes/Articulos.astro";
+import { articulosPorFecha } from "../../fechas";
+const articulos = await articulosPorFecha();
+---
+
+<StarlightPage frontmatter={{ title: "Blog", template: "splash", tableOfContents: false, description: "Artículos sobre Java, arquitectura y herramientas." }}>
+  {articulos.length ? <Articulos articulos={articulos} /> : <p>Todavía no hay artículos.</p>}
+  <p><a href="/rss.xml">Suscríbete por RSS</a></p>
+</StarlightPage>

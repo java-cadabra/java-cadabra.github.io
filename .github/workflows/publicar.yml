@@ -1,0 +1,70 @@
+name: Publicar la web
+
+# En una pull request solo prueba y compila; publica al llegar a master.
+on:
+  push:
+    branches: [master]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  compilar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar el repositorio
+        uses: actions/checkout@v7
+
+      - name: Node
+        uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      # El contenido llega ya exportado: aquí no hay acceso a los originales.
+      - name: Sin borradores
+        run: "! grep -rl '^borrador: true' src/content/blog"
+
+      - name: Pruebas del exportador
+        run: npm test
+
+      - name: Dependencias
+        run: npm ci
+
+      - name: Compilar
+        run: npm run build
+
+      - name: Guardar la web
+        if: github.ref == 'refs/heads/master'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+
+  publicar:
+    if: github.ref == 'refs/heads/master'
+    needs: compilar
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publicacion.outputs.page_url }}
+    steps:
+      - name: Publicar en GitHub Pages
+        id: publicacion
+        uses: actions/deploy-pages@v5
+
+      # La guía de meta-harness-factory vive en otro repositorio del mismo dominio: debe seguir respondiendo.
+      - name: Comprobar la web publicada
+        run: |
+          for ruta in / /en/ /es/ /cursos/ /cursos/likec4/ /blog/ /rss.xml /meta-harness-factory/; do
+            curl -fsS --retry 6 --retry-delay 10 --retry-all-errors -o /dev/null "https://java-cadabra.github.io$ruta"
+            echo "✔ $ruta"
+          done

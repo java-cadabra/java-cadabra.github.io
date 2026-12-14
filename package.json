@@ -1,0 +1,25 @@
+{
+  "name": "web-javacadabra",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "scripts": {
+    "exportar": "python3 -I herramientas/exportar.py todo",
+    "borradores": "python3 -I herramientas/exportar.py todo --borradores",
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "test": "python3 -I -m unittest discover -s herramientas/pruebas"
+  },
+  "dependencies": {
+    "@astrojs/rss": "4.0.20",
+    "@astrojs/starlight": "0.43.3",
+    "astro": "7.5.1",
+    "mermaid": "12.4.1",
+    "sharp": "0.35.6",
+    "simple-icons": "16.41.0"
+  }
+}

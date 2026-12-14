@@ -1,0 +1,34 @@
+{
+  "titulo": "Tutorial de LikeC4",
+  "tema": "LikeC4",
+  "descripcion": "Aprende a describir la arquitectura como código con LikeC4, modelando paso a paso un sistema real de microservicios.",
+  "presentacion": "Un curso práctico de **LikeC4 1.61.1**, escrito a partir de su [documentación oficial](https://likec4.dev/). Cada capítulo explica un tema, propone una práctica con su solución y termina con preguntas de repaso.\n\nLas prácticas modelan [sistema-reservas-viaje](https://github.com/java-cadabra/sistema-reservas-viaje): seis microservicios Spring Boot orquestados por Camunda 8. Cada una parte de la anterior, así que al terminar tendrás el modelo completo. Para hacerlas, clona el repositorio y trabaja en una rama propia.\n\nLos capítulos se publican poco a poco. La sintaxis de los que ya están se recoge en la [chuleta](/cursos/likec4/chuleta/).",
+  "cambios": {
+    "01": [
+      [
+        " y corregir la práctica con `practica.py`.",
+        "."
+      ],
+      [
+        "Trabajas con IntelliJ IDEA: instala el plugin",
+        "Si trabajas con IntelliJ IDEA, instala el plugin"
+      ]
+    ],
+    "02": []
+  },
+  "cambios_svg": [
+    [
+      ">ACTUALIZAR<",
+      ">CURSO<"
+    ],
+    [
+      "Aquí solo sale lo estudiado: las tarjetas con candado se abren al estudiar su capítulo.",
+      "Las tarjetas con candado se abren al publicarse su capítulo."
+    ],
+    [
+      "estudio: estudiado → python3 -I herramientas/tutorial.py likec4",
+      "java-cadabra.github.io/cursos/likec4"
+    ]
+  ],
+  "licencia": "Este curso adapta la [documentación oficial de LikeC4](https://likec4.dev/) y usa algunas de sus imágenes, con su [licencia MIT](/licencias/likec4.txt): Copyright (c) 2023-2026 Denis Davydkov. No es un curso oficial ni tiene relación con el proyecto LikeC4."
+}

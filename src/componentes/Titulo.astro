@@ -1,0 +1,9 @@
+---
+// Sustituye al título de Starlight: en las páginas de un curso lleva el logo de su tecnología.
+import Default from "@astrojs/starlight/components/PageTitle.astro";
+import { cursos } from "../cursos";
+import Logo from "./Logo.astro";
+const curso = cursos.find(({ href }) => Astro.url.pathname.startsWith(href));
+---
+
+{curso ? <div class="titulo"><Logo tecnologia={curso.icono} lado={40} /><Default /></div> : <Default />}
