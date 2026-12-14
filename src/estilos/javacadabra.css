@@ -6,6 +6,8 @@
   --sl-color-accent: #9a5cc6;
   --sl-color-accent-high: #e3cdf2;
   --naranja: #f5843f;
+  --java: #cfa8ea;
+  --cadabra: #f5843f;
   --sl-color-bg: #150d1b;
   --sl-color-bg-nav: #1d1226;
   --sl-color-bg-sidebar: #1a1022;
@@ -15,12 +17,17 @@
   --sl-color-accent: #6b2f94;
   --sl-color-accent-high: #431c5d;
   --naranja: #c2470b;
+  --java: #431c5d;
+  --cadabra: #d4500f;
   --sl-color-bg: #fff;
   --sl-color-bg-nav: #fff;
   --sl-color-bg-sidebar: #fbf7fd;
 }
 
-.site-title { font-family: Chilanka, cursive; font-weight: 400; }
+.site-title { display: flex; align-items: center; gap: var(--sl-nav-gap); min-width: 0; font: 400 var(--sl-text-h4) Chilanka, cursive; text-decoration: none; white-space: nowrap; }
+.site-title img { height: calc(var(--sl-nav-height) - 2 * var(--sl-nav-pad-y)); width: auto; }
+.site-title .java { color: var(--java); }
+.site-title .cadabra { color: var(--cadabra); }
 
 /* ── Menú ── */
 .menu { display: flex; gap: 1.25rem; }

@@ -16,11 +16,11 @@ export default defineConfig({
       title: "JavaCadabra",
       description: "Un poco de magia para Java, sin trucos.",
       locales: { root: { label: "Español", lang: "es" } },
-      logo: { light: "./public/logos/javacadabra-logo-claro.svg", dark: "./public/logos/javacadabra-logo-oscuro.svg", alt: "" },
       favicon: "/favicon.svg",
       disable404Route: true, // src/pages/404.astro
       customCss: ["./src/estilos/javacadabra.css"],
       components: {
+        SiteTitle: "./src/componentes/Nombre.astro",
         SocialIcons: "./src/componentes/Menu.astro",
         Banner: "./src/componentes/Aviso.astro",
         PageTitle: "./src/componentes/Titulo.astro",

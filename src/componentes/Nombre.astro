@@ -1,0 +1,10 @@
+---
+// El título de Starlight es de un solo color; el de JavaCadabra lleva dos, como en la portada.
+const { siteTitleHref } = Astro.locals.starlightRoute;
+---
+
+<a href={siteTitleHref} class="site-title" translate="no">
+  <img class="light:sl-hidden print:hidden" src="/logos/javacadabra-logo-oscuro.svg" alt="" width="250" height="250" />
+  <img class="dark:sl-hidden print:block" src="/logos/javacadabra-logo-claro.svg" alt="" width="250" height="250" />
+  <span><span class="java">Java</span><span class="cadabra">Cadabra</span></span>
+</a>
