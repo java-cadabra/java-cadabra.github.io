@@ -75,6 +75,12 @@
 @media (max-width: 40rem) { .sigue { gap: 1rem; } .sigue .personaje { height: 110px !important; } .saludo { flex-direction: column; align-items: stretch; gap: 1rem; } .saludo p { align-self: stretch; } .saludo .personaje { align-self: flex-end; } }
 .datos { display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; }
 .etiqueta { display: inline-flex; align-items: center; gap: .35rem; }
+/* La fecha de los artículos, con el icono del calendario (Lucide, ISC): en la lista, el icono en naranja; dentro del artículo, una pastilla naranja */
+.fecha { --icono: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 2v4'/%3E%3Cpath d='M16 2v4'/%3E%3Crect width='18' height='18' x='3' y='4' rx='2'/%3E%3Cpath d='M3 10h18'/%3E%3C/svg%3E"); display: inline-flex; align-items: center; gap: .4rem; }
+.fecha::before { content: ""; flex: none; width: 1.1em; height: 1.1em; background: var(--naranja); mask: var(--icono) center / contain no-repeat; }
+.datos .fecha { padding: .15rem .75rem; border-radius: 1rem; background: var(--naranja); color: #fff; font-weight: 600; }
+.datos .fecha::before { background: currentColor; }
+:root[data-theme="dark"] .datos .fecha { color: #150d1b; }
 /* ── Barra lateral: icono en la presentación y la chuleta (Lucide, ISC); los capítulos ya llevan su número ── */
 a.icono { display: flex; align-items: center; gap: .5rem; }
 a.icono::before { content: ""; flex: none; width: 1.1em; height: 1.1em; background: currentColor; mask: var(--icono) center / contain no-repeat; }

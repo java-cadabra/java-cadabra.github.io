@@ -21,7 +21,7 @@ const head = compartir
 <StarlightPage frontmatter={{ title: titulo, description: descripcion, head }} headings={headings} hasSidebar={false}>
   {cabecera && <img class="cabecera" src={cabecera} alt="" width="1280" height="640" />}
   <p class="datos">
-    <time datetime={fecha.toISOString().slice(0, 10)}>{fechaLarga(fecha)}</time>
+    <time class="fecha" datetime={fecha.toISOString().slice(0, 10)}>{fechaLarga(fecha)}</time>
     {etiquetas.map((e) => <span class="etiqueta"><Logo tecnologia={e} lado={14} />{e}</span>)}
     {borrador && <span class="borrador">Borrador</span>}
   </p>
