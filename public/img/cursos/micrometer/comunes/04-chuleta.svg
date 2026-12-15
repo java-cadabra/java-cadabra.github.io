@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="853" height="326" viewBox="0 0 853 326" role="img">
+<title>MICROMETER: Capítulo 04  •  Gauges</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#071021"/><stop offset="1" stop-color="#020611"/></linearGradient><linearGradient id="tit" gradientUnits="userSpaceOnUse" x1="90" y1="0" x2="267" y2="0"><stop offset=".15" stop-color="#f6f8ff"/><stop offset="1" stop-color="#2dd4bf"/></linearGradient>
+<linearGradient id="g0" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#54d88a" stop-opacity=".2"/><stop offset="1" stop-color="#54d88a" stop-opacity=".03"/></linearGradient>
+</defs>
+<rect width="853" height="1080" fill="url(#bg)"/>
+<rect x="14" y="14" width="825" height="76" rx="13" fill="#071426" stroke="#344d70" stroke-width="1.2"/>
+<rect x="27" y="27" width="50" height="50" rx="10" fill="#2dd4bf" fill-opacity=".13" stroke="#2dd4bf" stroke-width="1.5"/>
+<g transform="translate(37,37) scale(1.25)" fill="#2dd4bf"><g transform="scale(.1269)"><g transform="matrix(1.25,0,0,-1.25,-468.034,573.929)"><path fill="#1ba89c" d="m 0,0 6.153,13.984 13.601,4.163 10.115,47.589 24.485,-27.706 23.921,27.249 11.183,-40.1 7.351,1.719 14.983,30.109 10.831,8.308 c -12.137,25.565 -38.186,43.243 -68.367,43.243 -41.776,0 -75.642,-33.867 -75.642,-75.643 0,-12.414 2.99,-24.13 8.291,-34.466 L 0,0 Z" transform="translate(395.813,350.585)"/><path fill="#117a71" d="m 0,0 -15.938,-32.024 -19.815,-4.638 -9.046,32.435 -19.715,-22.457 -19.442,22 -7.513,-35.35 -14.72,-4.507 -6.562,-14.914 -14.192,-1.681 c 13.644,-19.783 36.461,-32.752 62.31,-32.752 41.776,0 75.642,33.867 75.642,75.643 0,8.303 -1.342,16.291 -3.814,23.765 L 0,0 Z" transform="translate(514.7026,401.7451)"/></g></g></g>
+<text x="91.0" y="53.0" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="29.00" font-weight="800" fill="url(#tit)">MICROMETER</text>
+<text x="92.0" y="76.0" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.50" font-weight="500" fill="#a9bdd7">Capítulo 04  •  Gauges</text>
+<rect x="750.3" y="40" width="74.7" height="25" rx="12.5" fill="#2dd4bf" fill-opacity=".13" stroke="#2dd4bf" stroke-opacity=".7"/>
+<text x="787.7" y="57.0" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="12.50" font-weight="700" fill="#2dd4bf" text-anchor="middle">v1.18.0</text>
+<rect x="14.0" y="101.0" width="825.0" height="216.0" rx="11" fill="#07111f"/>
+<path d="M14.0 141.0 V112.0 a11 11 0 0 1 11 -11 H828.0 a11 11 0 0 1 11 11 V141.0 Z" fill="url(#g0)"/>
+<path d="M14.0 141.0 H839.0" stroke="#54d88a" stroke-opacity=".5"/>
+<rect x="14.0" y="101.0" width="825.0" height="216.0" rx="11" fill="none" stroke="#54d88a" stroke-opacity=".7" stroke-width="1.2"/>
+<g transform="translate(27.0,111.5) scale(.8)" fill="none" stroke="#54d88a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="21" x2="4" y2="14" />
+  <line x1="4" y1="10" x2="4" y2="3" />
+  <line x1="12" y1="21" x2="12" y2="12" />
+  <line x1="12" y1="8" x2="12" y2="3" />
+  <line x1="20" y1="21" x2="20" y2="16" />
+  <line x1="20" y1="12" x2="20" y2="3" />
+  <line x1="1" y1="14" x2="7" y2="14" />
+  <line x1="9" y1="8" x2="15" y2="8" />
+  <line x1="17" y1="16" x2="23" y2="16" /></g>
+<text x="56.0" y="126.4" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#54d88a">GAUGES</text>
+<text x="27.0" y="166.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#54d88a">›</text>
+<text x="43.0" y="166.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">Gauge.builder(n, obj, fn)</text>
+<text x="275.7" y="166.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Lee el valor al consultar</text>
+<text x="27.0" y="193.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#54d88a">›</text>
+<text x="43.0" y="193.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">registry.gauge(n, atomic)</text>
+<text x="275.7" y="193.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Observa un número mutable</text>
+<text x="27.0" y="220.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#54d88a">›</text>
+<text x="43.0" y="220.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">gaugeCollectionSize(…)</text>
+<text x="275.7" y="220.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Tamaño de una colección</text>
+<text x="27.0" y="247.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#54d88a">›</text>
+<text x="43.0" y="247.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">statistic: VALUE</text>
+<text x="275.7" y="247.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Así se ve un gauge</text>
+<text x="27.0" y="274.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#54d88a">›</text>
+<text x="43.0" y="274.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">NaN</text>
+<text x="275.7" y="274.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Objeto recogido por el GC</text>
+<text x="27.0" y="301.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#54d88a">›</text>
+<text x="43.0" y="301.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">MultiGauge</text>
+<text x="275.7" y="301.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Filas que van y vienen</text>
+<rect x="14" y="328.0" width="825" height="54" rx="10" fill="#071426" stroke="#385879"/>
+<g transform="translate(28,344.0) scale(.92)" fill="none" stroke="#2dd4bf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" /></g>
+<text x="54.0" y="350.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="12.00" font-weight="700" fill="#2dd4bf">TRUCO</text>
+<text x="116.0" y="350.5" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.40" font-weight="400" fill="#dbe5f2">Las tarjetas con candado se abren al publicarse su capítulo.</text>
+<text x="54.0" y="370.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="12.00" font-weight="700" fill="#8ba1bd">CURSO</text>
+<text x="138.2" y="370.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="11.60" font-weight="400" fill="#a9bdd7">java-cadabra.github.io/cursos/micrometer</text>
+</svg>

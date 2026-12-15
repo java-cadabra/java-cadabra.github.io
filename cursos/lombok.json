@@ -1,0 +1,31 @@
+{
+  "titulo": "Tutorial de Lombok",
+  "tema": "Lombok",
+  "descripcion": "Aprende a quitar el código repetitivo de Java con Lombok, sustituyendo paso a paso los getters, constructores y builders escritos a mano de un proyecto real.",
+  "presentacion": "Un curso práctico de **Lombok 1.18.48**, escrito a partir de su [documentación oficial](https://projectlombok.org/features/). Cada capítulo explica un tema, propone una práctica con su solución y termina con preguntas de repaso.\n\nLas prácticas se hacen sobre [clinica-veterinaria](https://github.com/vicente-priego-aviles/clinica-veterinaria-tutoriales): una aplicación pequeña de Spring Boot con arquitectura hexagonal, escrita en Java normal, con getters, constructores, un builder y un logger a mano. En cada capítulo, Lombok sustituye una parte. Para hacerlas, clona el repositorio y crea tu rama desde la etiqueta `base-1`: `git switch -c tutorial/lombok base-1`.\n\nLos capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador» aún no están revisados. Lo que se ve en ellos se recoge en la [chuleta](/cursos/lombok/chuleta/).",
+  "borradores": true,
+  "correccion": "Ejecuta `./mvnw verify`: tiene que compilar y pasar los tests. Después, compara tu código con la solución.",
+  "cambios": {
+    "01": [
+      [
+        "Abre `~/Proyectos/clinica-veterinaria-lombok`. Ya está en la rama `tutorial/lombok`.",
+        "Clona [clinica-veterinaria](https://github.com/vicente-priego-aviles/clinica-veterinaria-tutoriales), ábrelo y crea tu rama desde la etiqueta `base-1`: `git switch -c tutorial/lombok base-1`."
+      ]
+    ]
+  },
+  "cambios_svg": [
+    [
+      ">ACTUALIZAR<",
+      ">CURSO<"
+    ],
+    [
+      "Aquí solo sale lo estudiado: las tarjetas con candado se abren al estudiar su capítulo.",
+      "Las tarjetas con candado se abren al publicarse su capítulo."
+    ],
+    [
+      "estudio: estudiado → python3 -I herramientas/tutorial.py lombok",
+      "java-cadabra.github.io/cursos/lombok"
+    ]
+  ],
+  "licencia": "Este curso adapta la [documentación oficial de Lombok](https://projectlombok.org/features/), con su [licencia MIT](/licencias/lombok.txt). No es un curso oficial ni tiene relación con el proyecto Lombok."
+}

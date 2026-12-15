@@ -1,0 +1,37 @@
+{
+  "titulo": "Tutorial de Micrometer",
+  "tema": "Micrometer",
+  "descripcion": "Aprende a medir una aplicación Spring Boot con Micrometer, desde la primera métrica hasta contadores, gauges y temporizadores con sus etiquetas.",
+  "presentacion": "Un curso práctico de **Micrometer 1.18.0**, el que trae Spring Boot 4.2.0, escrito a partir de su [documentación oficial](https://docs.micrometer.io/micrometer/reference/). Cada capítulo explica un tema, propone una práctica con su solución y termina con preguntas de repaso.\n\nLas prácticas se hacen sobre [clinica-veterinaria](https://github.com/vicente-priego-aviles/clinica-veterinaria-tutoriales): una aplicación pequeña de Spring Boot con arquitectura hexagonal que programa visitas y pide analíticas a un laboratorio simulado, que falla una de cada tres veces. Empieza sin ninguna métrica y en cada capítulo se mide algo más. Para hacerlas, clona el repositorio y crea tu rama desde la etiqueta `base-1`: `git switch -c tutorial/micrometer base-1`.\n\nLos capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador» aún no están revisados. Lo que se ve en ellos se recoge en la [chuleta](/cursos/micrometer/chuleta/).",
+  "borradores": true,
+  "correccion": "Ejecuta `./mvnw verify`: tiene que compilar y pasar los tests. Después, compara tu código con la solución.",
+  "cambios": {
+    "01": [
+      [
+        "Abre `~/Proyectos/clinica-veterinaria-micrometer`. Ya está en la rama `tutorial/micrometer`.",
+        "Clona [clinica-veterinaria](https://github.com/vicente-priego-aviles/clinica-veterinaria-tutoriales), ábrelo y crea tu rama desde la etiqueta `base-1`: `git switch -c tutorial/micrometer base-1`."
+      ]
+    ],
+    "05": [
+      [
+        "; el corrector usa 2)",
+        ")"
+      ]
+    ]
+  },
+  "cambios_svg": [
+    [
+      ">ACTUALIZAR<",
+      ">CURSO<"
+    ],
+    [
+      "Aquí solo sale lo estudiado: las tarjetas con candado se abren al estudiar su capítulo.",
+      "Las tarjetas con candado se abren al publicarse su capítulo."
+    ],
+    [
+      "estudio: estudiado → python3 -I herramientas/tutorial.py micrometer",
+      "java-cadabra.github.io/cursos/micrometer"
+    ]
+  ],
+  "licencia": "Este curso adapta la [documentación oficial de Micrometer](https://docs.micrometer.io/micrometer/reference/), con su [licencia Apache 2.0](/licencias/micrometer.txt). No es un curso oficial ni tiene relación con el proyecto Micrometer."
+}

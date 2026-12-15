@@ -8,7 +8,7 @@ Un curso práctico de **LikeC4 1.61.1**, escrito a partir de su [documentación 
 
 Las prácticas modelan [sistema-reservas-viaje](https://github.com/java-cadabra/sistema-reservas-viaje): seis microservicios Spring Boot orquestados por Camunda 8. Cada una parte de la anterior, así que al terminar tendrás el modelo completo. Para hacerlas, clona el repositorio y trabaja en una rama propia.
 
-Los capítulos se publican poco a poco. La sintaxis de los que ya están se recoge en la [chuleta](/cursos/likec4/chuleta/).
+Los capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador» aún no están revisados. La sintaxis de los que ya están se recoge en la [chuleta](/cursos/likec4/chuleta/).
 
 ## Parte 1 · El modelo
 
@@ -16,17 +16,17 @@ Los capítulos se publican poco a poco. La sintaxis de los que ya están se reco
 |---|---|---|
 | 01 | [Primeros pasos](/cursos/likec4/01-primeros-pasos/) | qué es la arquitectura como código, el editor (VS Code o IntelliJ), el primer modelo y verlo con `likec4 start` |
 | 02 | [La especificación](/cursos/likec4/02-especificacion/) | tipos de elemento y de relación, tags y colores propios |
-| 03 | El modelo <small>próximamente</small> | elementos, jerarquía, propiedades y metadatos |
-| 04 | Relaciones <small>próximamente</small> | relaciones con tipo, título y tecnología; relaciones dentro de la jerarquía |
-| 05 | Nombres y varios archivos <small>próximamente</small> | ámbito, nombres ambiguos, nombres completos y `extend` |
+| 03 | [El modelo](/cursos/likec4/03-modelo/) <small>borrador</small> | elementos, jerarquía, propiedades y metadatos |
+| 04 | [Relaciones](/cursos/likec4/04-relaciones/) <small>borrador</small> | relaciones con tipo, título y tecnología; relaciones dentro de la jerarquía |
+| 05 | [Nombres y varios archivos](/cursos/likec4/05-nombres-y-varios-archivos/) <small>borrador</small> | ámbito, nombres ambiguos, nombres completos y `extend` |
 
 ## Parte 2 · Las vistas
 
 | N.º | Capítulo | Qué se aprende |
 |---|---|---|
-| 06 | Vistas y predicados <small>próximamente</small> | vistas de elemento, `include` y `exclude`, `*`, `.*`, `.**` y `where` |
-| 07 | Estilos, notaciones y Markdown <small>próximamente</small> | estilos del modelo y de las vistas, iconos, notaciones, descripciones y enlaces |
-| 08 | Layout y organización <small>próximamente</small> | layout automático y manual, grupos y organizar las vistas |
+| 06 | [Vistas y predicados](/cursos/likec4/06-vistas-y-predicados/) <small>borrador</small> | vistas de elemento, `include` y `exclude`, `*`, `.*`, `.**` y `where` |
+| 07 | [Estilos, notaciones y Markdown](/cursos/likec4/07-estilos-notaciones-y-markdown/) <small>borrador</small> | estilos del modelo y de las vistas, iconos, notaciones, descripciones y enlaces |
+| 08 | [Layout y organización](/cursos/likec4/08-layout-y-organizacion/) <small>borrador</small> | layout automático y manual, grupos y organizar las vistas |
 | 09 | Vistas dinámicas <small>próximamente</small> | pasos, respuestas, `parallel`, notas y la variante de secuencia |
 | 10 | Despliegue <small>próximamente</small> | nodos, instancias, relaciones físicas y vistas de despliegue |
 

@@ -6,6 +6,7 @@ const LOGOS: Record<string, SimpleIcon | string> = {
   archunit: "/logos/tecnologias/archunit.svg",
   likec4: "/logos/tecnologias/likec4.svg",
   lombok: "/logos/tecnologias/lombok.png",
+  micrometer: "/logos/tecnologias/micrometer.svg",
   camunda: si.siCamunda,
   "claude-code": si.siClaude,
   docker: si.siDocker,

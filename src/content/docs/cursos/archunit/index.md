@@ -8,16 +8,16 @@ Un curso práctico de **ArchUnit 1.5.1**, escrito a partir de su [guía oficial]
 
 Las prácticas se hacen sobre [clinica-veterinaria](https://github.com/vicente-priego-aviles/clinica-veterinaria-tutoriales): una aplicación pequeña de Spring Boot con arquitectura hexagonal y unos cuantos fallos de arquitectura puestos a propósito, que irás descubriendo con tus reglas. Para hacerlas, clona el repositorio y trabaja en la rama `tutorial/archunit`.
 
-Los capítulos se publican poco a poco. Lo que se ve en los que ya están se recoge en la [chuleta](/cursos/archunit/chuleta/).
+Los capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador» aún no están revisados. Lo que se ve en los que ya están se recoge en la [chuleta](/cursos/archunit/chuleta/).
 
 ## Parte 1 · Las reglas
 
 | N.º | Capítulo | Qué se aprende |
 |---|---|---|
 | 01 | [Primeros pasos](/cursos/archunit/01-primeros-pasos/) | qué es ArchUnit, la dependencia, la primera regla y cómo se lee un fallo |
-| 02 | Paquetes y dependencias <small>próximamente</small> | patrones de paquete, quién puede depender de quién y explicar el motivo de una regla |
-| 03 | Nombres, anotaciones y herencia <small>próximamente</small> | reglas sobre cómo se llaman las clases, qué anotaciones llevan y de quién heredan |
-| 04 | Métodos, campos y reglas generales <small>próximamente</small> | reglas sobre miembros y las reglas de codificación ya hechas |
+| 02 | [Paquetes y dependencias](/cursos/archunit/02-paquetes-y-dependencias/) <small>borrador</small> | patrones de paquete, quién puede depender de quién y explicar el motivo de una regla |
+| 03 | [Nombres, anotaciones y herencia](/cursos/archunit/03-nombres-anotaciones-y-herencia/) <small>borrador</small> | reglas sobre cómo se llaman las clases, qué anotaciones llevan y de quién heredan |
+| 04 | [Métodos, campos y reglas generales](/cursos/archunit/04-metodos-campos-y-reglas-generales/) <small>borrador</small> | reglas sobre miembros y las reglas de codificación ya hechas |
 
 ## Parte 2 · La arquitectura
 

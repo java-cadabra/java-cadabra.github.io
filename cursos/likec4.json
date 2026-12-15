@@ -2,7 +2,8 @@
   "titulo": "Tutorial de LikeC4",
   "tema": "LikeC4",
   "descripcion": "Aprende a describir la arquitectura como código con LikeC4, modelando paso a paso un sistema real de microservicios.",
-  "presentacion": "Un curso práctico de **LikeC4 1.61.1**, escrito a partir de su [documentación oficial](https://likec4.dev/). Cada capítulo explica un tema, propone una práctica con su solución y termina con preguntas de repaso.\n\nLas prácticas modelan [sistema-reservas-viaje](https://github.com/java-cadabra/sistema-reservas-viaje): seis microservicios Spring Boot orquestados por Camunda 8. Cada una parte de la anterior, así que al terminar tendrás el modelo completo. Para hacerlas, clona el repositorio y trabaja en una rama propia.\n\nLos capítulos se publican poco a poco. La sintaxis de los que ya están se recoge en la [chuleta](/cursos/likec4/chuleta/).",
+  "presentacion": "Un curso práctico de **LikeC4 1.61.1**, escrito a partir de su [documentación oficial](https://likec4.dev/). Cada capítulo explica un tema, propone una práctica con su solución y termina con preguntas de repaso.\n\nLas prácticas modelan [sistema-reservas-viaje](https://github.com/java-cadabra/sistema-reservas-viaje): seis microservicios Spring Boot orquestados por Camunda 8. Cada una parte de la anterior, así que al terminar tendrás el modelo completo. Para hacerlas, clona el repositorio y trabaja en una rama propia.\n\nLos capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador» aún no están revisados. La sintaxis de los que ya están se recoge en la [chuleta](/cursos/likec4/chuleta/).",
+  "borradores": true,
   "correccion": "Desde `arquitectura/`, valida el modelo con `npx likec4 validate` y compáralo con la solución.",
   "cambios": {
     "01": [
@@ -15,7 +16,21 @@
         "Si trabajas con IntelliJ IDEA, instala el plugin"
       ]
     ],
-    "02": []
+    "02": [],
+    "05": [
+      [
+        "Aquí los tests son las comprobaciones de los capítulos 03 (elementos, propiedades y vistas) y 04 (relaciones). Ninguna mira los títulos de las relaciones: repásalos tú.",
+        "Aquí, la prueba es que el modelo siga siendo válido y las vistas salgan iguales. Los títulos de las relaciones, repásalos tú."
+      ],
+      [
+        "- [ ] Guarda todos los archivos y vuelve a pasar la comprobación del capítulo **03**. Si sale `Duplicate…`, has copiado un bloque en vez de cortarlo.\n\n  ```bash\n  python3 -I ~/Proyectos/forja-skills/herramientas/practica.py likec4 comprobar 03\n  ```\n\n- [ ] Vuelve a pasar también la del capítulo **04**.\n\n  ```bash\n  python3 -I ~/Proyectos/forja-skills/herramientas/practica.py likec4 comprobar 04\n  ```\n",
+        "- [ ] Guarda todos los archivos y, desde `arquitectura/`, ejecuta `npx likec4 validate`. Si sale `Duplicate…`, has copiado un bloque en vez de cortarlo.\n"
+      ],
+      [
+        "El corrector no enseña los avisos y esta orden sí: no debe salir ninguno.",
+        "No debe salir ningún aviso."
+      ]
+    ]
   },
   "cambios_svg": [
     [

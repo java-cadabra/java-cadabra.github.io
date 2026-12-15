@@ -4,7 +4,7 @@ description: "La sintaxis de LikeC4 vista hasta ahora en el curso."
 sidebar: {"order": 99, "label": "Chuleta", "attrs": {"class": "icono icono-chuleta"}}
 ---
 
-La sintaxis de los capítulos publicados. Crece con cada capítulo nuevo.
+La sintaxis de los capítulos revisados. Debajo, la de los que siguen en borrador.
 
 <img src="/img/cursos/likec4/chuleta/likec4-cheatsheet.svg" alt="Chuleta de LikeC4 en imagen, hoja 1: El modelo" width="700" height="886" loading="lazy" />
 
@@ -49,3 +49,29 @@ La sintaxis de los capítulos publicados. Crece con cada capítulo nuevo.
 |---|---|---|
 | `views { … }` | Bloque de vistas | [01](/cursos/likec4/01-primeros-pasos/) |
 | `view index { include * }` | Vista de nivel superior | [01](/cursos/likec4/01-primeros-pasos/) |
+
+## Capítulos en borrador
+
+### [03 · El modelo](/cursos/likec4/03-modelo/)
+
+<img src="/img/cursos/likec4/comunes/03-chuleta.svg" alt="Chuleta del capítulo 03" width="853" height="326" loading="lazy" />
+
+### [04 · Relaciones](/cursos/likec4/04-relaciones/)
+
+<img src="/img/cursos/likec4/comunes/04-chuleta.svg" alt="Chuleta del capítulo 04" width="853" height="326" loading="lazy" />
+
+### [05 · Nombres y varios archivos](/cursos/likec4/05-nombres-y-varios-archivos/)
+
+<img src="/img/cursos/likec4/comunes/05-chuleta.svg" alt="Chuleta del capítulo 05" width="853" height="218" loading="lazy" />
+
+### [06 · Vistas y predicados](/cursos/likec4/06-vistas-y-predicados/)
+
+<img src="/img/cursos/likec4/comunes/06-chuleta.svg" alt="Chuleta del capítulo 06" width="853" height="353" loading="lazy" />
+
+### [07 · Estilos, notaciones y Markdown](/cursos/likec4/07-estilos-notaciones-y-markdown/)
+
+<img src="/img/cursos/likec4/comunes/07-chuleta.svg" alt="Chuleta del capítulo 07" width="853" height="472" loading="lazy" />
+
+### [08 · Layout y organización](/cursos/likec4/08-layout-y-organizacion/)
+
+<img src="/img/cursos/likec4/comunes/08-chuleta.svg" alt="Chuleta del capítulo 08" width="853" height="380" loading="lazy" />

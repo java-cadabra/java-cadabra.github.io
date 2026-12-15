@@ -1,0 +1,48 @@
+---
+title: "Tutorial de Micrometer"
+description: "Aprende a medir una aplicación Spring Boot con Micrometer, desde la primera métrica hasta contadores, gauges y temporizadores con sus etiquetas."
+sidebar: {"order": 0, "label": "Presentación", "attrs": {"class": "icono icono-presentacion"}}
+---
+
+Un curso práctico de **Micrometer 1.18.0**, el que trae Spring Boot 4.2.0, escrito a partir de su [documentación oficial](https://docs.micrometer.io/micrometer/reference/). Cada capítulo explica un tema, propone una práctica con su solución y termina con preguntas de repaso.
+
+Las prácticas se hacen sobre [clinica-veterinaria](https://github.com/vicente-priego-aviles/clinica-veterinaria-tutoriales): una aplicación pequeña de Spring Boot con arquitectura hexagonal que programa visitas y pide analíticas a un laboratorio simulado, que falla una de cada tres veces. Empieza sin ninguna métrica y en cada capítulo se mide algo más. Para hacerlas, clona el repositorio y crea tu rama desde la etiqueta `base-1`: `git switch -c tutorial/micrometer base-1`.
+
+Los capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador» aún no están revisados. Lo que se ve en ellos se recoge en la [chuleta](/cursos/micrometer/chuleta/).
+
+## Parte 1 · Medir
+
+| N.º | Capítulo | Qué se aprende |
+|---|---|---|
+| 01 | [Primeros pasos](/cursos/micrometer/01-primeros-pasos/) <small>borrador</small> | qué es una métrica, Actuator y las que ya vienen hechas |
+| 02 | [Contadores](/cursos/micrometer/02-contadores/) <small>borrador</small> | `Counter`, dónde sumar y qué no contar |
+| 03 | [Nombres y etiquetas](/cursos/micrometer/03-nombres-y-etiquetas/) <small>borrador</small> | convención de nombres, etiquetas y etiquetas comunes |
+| 04 | [Gauges](/cursos/micrometer/04-gauges/) <small>borrador</small> | medir valores que suben y bajan |
+| 05 | [Temporizadores](/cursos/micrometer/05-temporizadores/) <small>borrador</small> | `Timer`, `Timer.Sample` y `@Timed` |
+
+## Parte 2 · Prometheus y Grafana
+
+| N.º | Capítulo | Qué se aprende |
+|---|---|---|
+| 06 | Prometheus <small>próximamente</small> | publicar las métricas y recogerlas con Docker |
+| 07 | Histogramas y percentiles <small>próximamente</small> | percentiles, histogramas y SLO |
+| 08 | Un panel en Grafana <small>próximamente</small> | las consultas y las gráficas de la clínica |
+| 09 | Filtros y cardinalidad <small>próximamente</small> | `MeterFilter` y las etiquetas que se desbordan |
+
+## Parte 3 · Observaciones
+
+| N.º | Capítulo | Qué se aprende |
+|---|---|---|
+| 10 | Observation y @Observed <small>próximamente</small> | una instrumentación para métrica y traza |
+| 11 | Convenciones y tests <small>próximamente</small> | nombres propios y comprobar lo que se mide |
+
+## Parte 4 · Trazas
+
+| N.º | Capítulo | Qué se aprende |
+|---|---|---|
+| 12 | Trazas con Zipkin <small>próximamente</small> | Micrometer Tracing, spans y Zipkin con Docker |
+| 13 | Trazas en los logs <small>próximamente</small> | los identificadores de traza y span en cada línea |
+
+## Licencia
+
+Este curso adapta la [documentación oficial de Micrometer](https://docs.micrometer.io/micrometer/reference/), con su [licencia Apache 2.0](/licencias/micrometer.txt). No es un curso oficial ni tiene relación con el proyecto Micrometer.
