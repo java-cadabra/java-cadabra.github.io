@@ -38,7 +38,9 @@ Los originales no son públicos. Para exportar hace falta un `origenes.local.jso
 
 En los cursos, las pestañas del original (`~~~tabs`, como Maven y Gradle) salen como apartados seguidos, cada uno con su título. En un curso con borradores, la chuleta añade la imagen de cada capítulo en borrador, porque la del original solo recoge lo estudiado.
 
-Carpetas generadas, que se borran y se rehacen al exportar: `src/content/blog`, `src/content/docs/cursos/<curso>`, `public/img/blog` y `public/img/cursos/<curso>`.
+**Premio del curso**: en un curso con borradores, la chuleta completa sale como premio. El original la dibuja en `_img/premio.svg` (y `premio_2.svg`… si la chuleta tiene varias hojas), con lo escrito abierto y con candado las tarjetas de los capítulos que faltan. El exportador la copia a `public/img/cursos/<curso>/premio/`, añade a la presentación el apartado «Tu premio al terminar» y escribe `src/premios/<curso>/premio.json` (tarjetas, cuántas están abiertas e imágenes). La página de cursos lo anuncia en su entrada, a la mitad del ancho junto al saludo (uno debajo del otro en el móvil), con el conejo del trofeo. Con ese JSON, pone en la tarjeta del curso la miniatura de la primera hoja, la línea «Premio: su chuleta · N de M tarjetas abiertas» y una barra de avance. Sin borradores o sin `premio.svg` no sale, y el exportador lo dice.
+
+Carpetas generadas, que se borran y se rehacen al exportar: `src/content/blog`, `src/content/docs/cursos/<curso>`, `src/premios/<curso>`, `public/img/blog` y `public/img/cursos/<curso>`.
 
 ## Imágenes
 
@@ -63,7 +65,7 @@ La propiedad `cabecera` de un artículo es el nombre de un SVG de 1280 × 640, c
 
 ## El conejo
 
-`src/componentes/Personaje.astro` pone el conejo de cuerpo entero en la postura que se le pida, en claro o en oscuro según el tema. Las posturas están en `public/logos/personaje`; son copias de los logos de la marca, y solo están las que se usan.
+`src/componentes/Personaje.astro` pone el conejo de cuerpo entero en la postura que se le pida, en claro o en oscuro según el tema. Las posturas están en `public/logos/personaje`; son copias de los logos de la marca, y solo están las que se usan. La postura `trofeo` (el conejo levanta un trofeo lleno de chuletas) se hizo para la página de cursos a partir de `saluda` y todavía no está entre los logos de la marca.
 
 `src/componentes/SigueLeyendo.astro` cierra cada artículo con otro que comparta etiquetas, el curso de su tecnología, si lo hay, y el RSS.
 

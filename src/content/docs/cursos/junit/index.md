@@ -42,6 +42,12 @@ Los capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador�
 | 11 | Llevarlo a sistema-reservas-viaje <span class="chip chip-proximamente">próximamente</span> | mejorar los tests de un proyecto real |
 | 12 | Ejecución en paralelo (opcional) <span class="chip chip-proximamente">próximamente</span> | `@Execution` y recursos compartidos |
 
+## Tu premio al terminar
+
+Al terminar el curso te llevas su chuleta completa: 12 tarjetas con la sintaxis de cada capítulo (Empezar, Aserciones, Excepciones, Organizar, Parametrizados, Más fuentes de argumentos, Repetidos y dinámicos, Condiciones, Etiquetas, orden y timeouts, Extensiones, Spring boot, En paralelo). Ya hay 4 de 12 abiertas; las que llevan candado se abren al publicarse su capítulo. Lo visto hasta ahora, en tablas, está en la [chuleta](/cursos/junit/chuleta/).
+
+<div class="premio-hojas not-content"><a class="ampliar" href="/img/cursos/junit/premio/premio.svg"><img src="/img/cursos/junit/premio/premio.svg" alt="Chuleta completa de JUnit" width="853" height="1080" loading="lazy" /></a></div>
+
 ## Licencia
 
 Este curso adapta la [guía oficial de JUnit](https://docs.junit.org/6.1.3/), con su [licencia EPL-2.0](/licencias/junit.txt); el código fuente de este curso está en el [repositorio de la web](https://github.com/java-cadabra/java-cadabra.github.io). No es un curso oficial ni tiene relación con el proyecto JUnit. El [logo de JUnit](https://junit.org/logo/) es del equipo de JUnit, con licencia [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/).

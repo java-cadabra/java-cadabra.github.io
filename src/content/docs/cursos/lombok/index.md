@@ -43,6 +43,12 @@ Los capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador�
 | 12 | Experimentales para el día a día <span class="chip chip-proximamente">próximamente</span> | `@FieldDefaults`, `@UtilityClass`, `@StandardException`, `@Accessors`, `@Jacksonized` y `@FieldNameConstants` |
 | 13 | El resto <span class="chip chip-proximamente">próximamente</span> | `val`, `var`, `@Delegate`, `@ExtensionMethod`, `onX`, `@Helper` y `@Tolerate` |
 
+## Tu premio al terminar
+
+Al terminar el curso te llevas su chuleta completa: 12 tarjetas con la sintaxis de cada capítulo (Empezar, Getters y setters, toString, Igualdad, Constructores y nulos, @Data y @Value, Builder, Copias y herencia, Logs, Excepciones y locks, Configuración, Experimental). Ya hay 4 de 12 abiertas; las que llevan candado se abren al publicarse su capítulo. Lo visto hasta ahora, en tablas, está en la [chuleta](/cursos/lombok/chuleta/).
+
+<div class="premio-hojas not-content"><a class="ampliar" href="/img/cursos/lombok/premio/premio.svg"><img src="/img/cursos/lombok/premio/premio.svg" alt="Chuleta completa de Lombok" width="853" height="1080" loading="lazy" /></a></div>
+
 ## Licencia
 
 Este curso adapta la [documentación oficial de Lombok](https://projectlombok.org/features/), con su [licencia MIT](/licencias/lombok.txt). No es un curso oficial ni tiene relación con el proyecto Lombok.

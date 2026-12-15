@@ -1,0 +1,12 @@
+{
+  "tarjetas": 12,
+  "abiertas": 6,
+  "imagenes": [
+    {
+      "src": "/img/cursos/archunit/premio/premio.svg",
+      "width": 853,
+      "height": 1080,
+      "alt": "Chuleta completa de ArchUnit"
+    }
+  ]
+}

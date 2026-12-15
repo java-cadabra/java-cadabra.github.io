@@ -1,0 +1,18 @@
+{
+  "tarjetas": 12,
+  "abiertas": 6,
+  "imagenes": [
+    {
+      "src": "/img/cursos/micrometer/premio/premio.svg",
+      "width": 853,
+      "height": 1080,
+      "alt": "Chuleta completa de Micrometer, hoja 1"
+    },
+    {
+      "src": "/img/cursos/micrometer/premio/premio-2.svg",
+      "width": 853,
+      "height": 1080,
+      "alt": "Chuleta completa de Micrometer, hoja 2"
+    }
+  ]
+}

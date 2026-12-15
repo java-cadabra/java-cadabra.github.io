@@ -47,6 +47,12 @@ Los capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador�
 | 16 | El modelo en código <span class="chip chip-proximamente">próximamente</span> | Model API, builder, edición y generación de código |
 | 17 | IA y MCP <span class="chip chip-proximamente">próximamente</span> | el servidor MCP, las skills de agentes y `likec4-forja` |
 
+## Tu premio al terminar
+
+Al terminar el curso te llevas su chuleta completa: 17 tarjetas con la sintaxis de cada capítulo (Empezar, Especificación, Modelo, Relaciones, Vistas, Predicados, Estilos, Colocar y ordenar, Vistas dinámicas, Despliegue, Proyecto, La CLI, Publicar y CI, Cambios (diff), Incrustar, Modelo en código, IA y MCP). Ya hay 8 de 17 abiertas; las que llevan candado se abren al publicarse su capítulo. Lo visto hasta ahora, en tablas, está en la [chuleta](/cursos/likec4/chuleta/).
+
+<div class="premio-hojas not-content"><a class="ampliar" href="/img/cursos/likec4/premio/premio.svg"><img src="/img/cursos/likec4/premio/premio.svg" alt="Chuleta completa de LikeC4, hoja 1" width="853" height="1080" loading="lazy" /></a><a class="ampliar" href="/img/cursos/likec4/premio/premio-2.svg"><img src="/img/cursos/likec4/premio/premio-2.svg" alt="Chuleta completa de LikeC4, hoja 2" width="853" height="1080" loading="lazy" /></a><a class="ampliar" href="/img/cursos/likec4/premio/premio-3.svg"><img src="/img/cursos/likec4/premio/premio-3.svg" alt="Chuleta completa de LikeC4, hoja 3" width="853" height="1080" loading="lazy" /></a></div>
+
 ## Licencia
 
 Este curso adapta la [documentación oficial de LikeC4](https://likec4.dev/) y usa algunas de sus imágenes, con su [licencia MIT](/licencias/likec4.txt): Copyright (c) 2023-2026 Denis Davydkov. No es un curso oficial ni tiene relación con el proyecto LikeC4.

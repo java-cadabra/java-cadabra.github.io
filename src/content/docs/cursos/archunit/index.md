@@ -43,6 +43,12 @@ Los capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador�
 | 12 | Importación y clases que faltan <span class="chip chip-proximamente">próximamente</span> | opciones de importación y resolución de clases |
 | 13 | Módulos, PlantUML y métricas <span class="chip chip-proximamente">próximamente</span> | un diagrama como regla y las métricas de arquitectura |
 
+## Tu premio al terminar
+
+Al terminar el curso te llevas su chuleta completa: 12 tarjetas con la sintaxis de cada capítulo (Empezar, Reglas, Paquetes, Dependencias, Clases, Miembros, Capas y cebolla, Slices y ciclos, Ignorar y congelar, JUnit y configuración, Reglas propias, Avanzado). Ya hay 6 de 12 abiertas; las que llevan candado se abren al publicarse su capítulo. Lo visto hasta ahora, en tablas, está en la [chuleta](/cursos/archunit/chuleta/).
+
+<div class="premio-hojas not-content"><a class="ampliar" href="/img/cursos/archunit/premio/premio.svg"><img src="/img/cursos/archunit/premio/premio.svg" alt="Chuleta completa de ArchUnit" width="853" height="1080" loading="lazy" /></a></div>
+
 ## Licencia
 
 Este curso adapta la [guía oficial de ArchUnit](https://www.archunit.org/userguide/html/000_Index.html), con su [licencia Apache 2.0](/licencias/archunit.txt). No es un curso oficial ni tiene relación con el proyecto ArchUnit.

@@ -5,9 +5,15 @@ import Personaje from "../componentes/Personaje.astro";
 ---
 
 <StarlightPage frontmatter={{ title: "Cursos", template: "splash", tableOfContents: false, description: "Cursos prácticos en español sobre Java y arquitectura." }}>
-  <div class="saludo not-content">
-    <p class="lema">Cursos prácticos en español: cada capítulo lleva una práctica con solución y preguntas de repaso.</p>
-    <Personaje postura="clase" alto={200} />
+  <div class="saludos not-content">
+    <div class="saludo not-content">
+      <p class="lema">Cursos prácticos en español: cada capítulo lleva una práctica con solución y preguntas de repaso.</p>
+      <Personaje postura="clase" alto={170} />
+    </div>
+    <div class="saludo saludo-premio not-content">
+      <p class="lema">Y al terminar, tu premio: la chuleta del curso, con toda su sintaxis a mano. Se va completando con cada capítulo.</p>
+      <Personaje postura="trofeo" alto={170} />
+    </div>
   </div>
   <Cursos />
 </StarlightPage>

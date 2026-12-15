@@ -482,6 +482,49 @@ def capitulo(cuerpo, regla, nombre, correccion):
                   m[1] + m[2] + m[3] + re.sub(r"^\| [\w-]+ \| ", "| ", m[4], flags=re.M), cuerpo, flags=re.M)
 
 
+def tarjetas_de(cuerpo):
+    """Las tarjetas que estrena o amplía un capítulo: la primera columna de su tabla «Para la chuleta»."""
+    m = re.search(r"^## Para la chuleta\s*\n(.*?)(?=^## |\Z)", cuerpo, re.S | re.M)
+    filas = [f for f in (m[1].splitlines() if m else []) if f.strip().startswith("|")][2:]
+    return {re.split(r"(?<!\\)\|", f)[1].strip().strip("`") for f in filas}
+
+
+def premio(nombre, conf, origen, capitulos, imagenes):
+    """El premio del curso: la chuleta completa, con las tarjetas de lo publicado abiertas (ADR-0052 de forja-skills).
+
+    Sale de _img/premio.svg (y premio_2.svg… si la chuleta tiene hojas), que dibuja tutorial.py con todo lo escrito.
+    Solo con "borradores": sin ellos lo publicado es solo lo estudiado y la imagen enseñaría capítulos sin publicar.
+    Devuelve el apartado de la presentación y los datos de la tarjeta de /cursos, o None si no hay premio."""
+    if not conf.get("borradores"):
+        print(f"  {nombre}: sin borradores, no sale el premio")
+        return None
+    hojas_ = sorted(origen.glob("_img/premio*.svg"), key=lambda p: (len(p.stem), p.stem))
+    if not hojas_:
+        print(f"  {nombre}: no hay _img/premio.svg (pasa tutorial.py por el tema)")
+        return None
+    cfg = json.loads((origen / "chuleta.json").read_text(encoding="utf-8"))
+    tarjetas = [t for h in cfg.get("hojas", [cfg]) for f in h["filas"] for t in f]
+    publicadas = set().union(*(tarjetas_de(c) for _, c in capitulos.values()))
+    abiertas = [t for t in tarjetas if t["id"] in publicadas]
+    imagenes_ = []
+    for i, ruta in enumerate(hojas_):
+        w, h = medidas(ruta)
+        hoja = f", hoja {i + 1}" if len(hojas_) > 1 else ""
+        imagenes_.append({"src": imagenes.usar(ruta, "premio"), "width": w, "height": h,
+                          "alt": f"Chuleta completa de {conf['tema']}{hoja}"})
+    nombres = ", ".join(t.get("en_nota", t["titulo"].capitalize()) for t in tarjetas)
+    falta = ("Ya están todas abiertas." if len(abiertas) == len(tarjetas) else
+             f"Ya hay {len(abiertas)} de {len(tarjetas)} abiertas; las que llevan candado se abren al publicarse su capítulo.")
+    figuras = "".join(f'<a class="ampliar" href="{x["src"]}"><img src="{x["src"]}" alt="{html.escape(x["alt"])}"'
+                      f' width="{x["width"]}" height="{x["height"]}" loading="lazy" /></a>' for x in imagenes_)
+    seccion = ["## Tu premio al terminar", "",
+               f"Al terminar el curso te llevas su chuleta completa: {len(tarjetas)} tarjetas con la sintaxis de cada "
+               f"capítulo ({nombres}). {falta} Lo visto hasta ahora, en tablas, está en la [chuleta]({f'/cursos/{nombre}/chuleta/'}).",
+               "", f'<div class="premio-hojas not-content">{figuras}</div>', ""]
+    return {"seccion": seccion,
+            "datos": {"tarjetas": len(tarjetas), "abiertas": len(abiertas), "imagenes": imagenes_}}
+
+
 BORRADOR = ('<div class="aviso ojo">\n<p class="aviso-titulo">Capítulo en borrador</p>\n\n'
             "Todavía no está revisado: puede tener errores y cambiar.\n\n</div>\n\n")
 
@@ -541,6 +584,9 @@ def curso(nombre, origen=None):
                 celda += ' <span class="chip chip-borrador">borrador</span>'
             cuerpo.append(f"| {num} | {celda} | {aprende} |")
         cuerpo.append("")
+    if (premio_ := premio(nombre, conf, origen, capitulos, imagenes)):
+        cuerpo += premio_["seccion"]
+        paginas[f"src/premios/{nombre}/premio.json"] = json.dumps(premio_["datos"], ensure_ascii=False, indent=2).replace("\\u0000", "\x00")  # marcas de imagen
     if not (WEB / "public/licencias" / f"{nombre}.txt").is_file():
         raise ErrorExportacion(f"{nombre}: falta la licencia de la documentación original en public/licencias/{nombre}.txt")
     cuerpo += ["## Licencia", "", conf["licencia"]]
@@ -570,7 +616,7 @@ def curso(nombre, origen=None):
             "chuleta", entrada + chuleta)
 
     listas, destinos = preparar(paginas, imagenes)
-    escribir([docs, f"public/img/cursos/{nombre}"], listas, destinos)
+    escribir([docs, f"public/img/cursos/{nombre}", f"src/premios/{nombre}"], listas, destinos)
     print(f"Curso {nombre}: {len(capitulos)} capítulos, {len(destinos)} imágenes.")
 
 

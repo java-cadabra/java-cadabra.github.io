@@ -46,7 +46,18 @@
 .curso:hover { border-color: var(--naranja); }
 .curso strong { color: var(--sl-color-white); font-size: var(--sl-text-lg); }
 .articulos { list-style: none; padding: 0; margin: 1rem 0 2rem; display: grid; gap: 1.75rem; }
-.curso-texto { display: grid; gap: .25rem; }
+.curso-texto { display: grid; gap: .25rem; flex: 1; }
+/* Premio del curso: la chuleta completa, con lo publicado abierto (herramientas/exportar.py, src/premios/) */
+.premio { display: grid; gap: .35rem; margin-top: .5rem; max-width: 26rem; }
+.premio-texto { color: var(--sl-color-gray-2); font-size: var(--sl-text-sm); }
+.premio-barra { display: block; height: .35rem; border-radius: 1rem; background: var(--sl-color-gray-5); overflow: hidden; }
+.premio-barra > span { display: block; height: 100%; background: var(--naranja); }
+.premio-miniatura { width: 84px; height: auto; border-radius: .3rem; border: 1px solid var(--sl-color-gray-5); box-shadow: 0 2px 8px rgb(0 0 0 / .25); transform: rotate(3deg); transition: transform .2s; }
+.curso:hover .premio-miniatura { transform: rotate(0) scale(1.06); }
+@media (max-width: 40rem) { .cursos .curso > img.premio-miniatura { display: none; } }  /* gana a la regla de las imágenes del contenido */
+.premio-hojas { display: flex; flex-wrap: wrap; gap: 1rem; margin: 1rem 0 2rem; }
+.premio-hojas a { flex: 0 1 260px; }
+.premio-hojas img { width: 100%; height: auto; border-radius: .4rem; border: 1px solid var(--sl-color-gray-5); }
 .articulos li { display: grid; grid-template-columns: 36px 1fr; gap: 1rem; }
 .articulo-logo { padding-top: 1.6rem; }
 .articulos time, .datos { color: var(--sl-color-gray-3); font-size: var(--sl-text-sm); }
@@ -62,6 +73,15 @@
 .saludo { display: flex; align-items: flex-end; justify-content: space-between; gap: 1.5rem; }
 .saludo p { align-self: center; margin: 0; }
 /* La entrada de la página de cursos, con la letra del nombre de la web (Chilanka, OFL) */
+/* Página de cursos: dos saludos a la mitad (las clases y el premio); en el móvil, uno debajo del otro */
+.saludos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
+/* Cada saludo, en un recuadro de trazo discontinuo muy tenue; el conejo se apoya en el borde de abajo */
+.saludos .saludo { gap: 1rem; padding: 1.25rem 1.25rem 0 1.5rem; border: 1.5px dashed color-mix(in srgb, var(--sl-color-accent) 28%, transparent); border-radius: 1rem; background: color-mix(in srgb, var(--sl-color-accent) 4%, transparent); }
+.saludos .saludo-premio { border-color: color-mix(in srgb, var(--naranja) 35%, transparent); background: color-mix(in srgb, var(--naranja) 5%, transparent); }
+.saludos p.lema { font-size: var(--sl-text-xl); padding-bottom: 1.25rem; }
+.saludos .saludo .personaje { margin: 0 0 -1px; }
+@media (max-width: 50rem) { .saludos { grid-template-columns: 1fr; gap: 1.5rem; } }
+@media (max-width: 40rem) { .saludos p.lema { padding-bottom: 0; } .saludos .saludo .personaje { height: 140px !important; margin-top: -.5rem; } }
 .saludo p.lema { font: 400 var(--sl-text-2xl)/1.4 Chilanka, cursive; color: var(--sl-color-accent-high); max-width: 32rem; }
 .saludo .personaje { flex: none; width: auto; margin: 0 1.5rem -1.3rem 0; }
 /* Un recuadro con un poco de color: el borde de abajo es el suelo donde se apoya el conejo */

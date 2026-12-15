@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="853" height="1080" viewBox="0 0 853 1080" role="img">
+<title>MICROMETER: Chuleta 1 de 2  •  Medir  •  Diciembre de 2026</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#071021"/><stop offset="1" stop-color="#020611"/></linearGradient><linearGradient id="tit" gradientUnits="userSpaceOnUse" x1="90" y1="0" x2="267" y2="0"><stop offset=".15" stop-color="#f6f8ff"/><stop offset="1" stop-color="#2dd4bf"/></linearGradient>
+<linearGradient id="g0" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4d9dff" stop-opacity=".2"/><stop offset="1" stop-color="#4d9dff" stop-opacity=".03"/></linearGradient>
+<linearGradient id="g1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ad78ff" stop-opacity=".2"/><stop offset="1" stop-color="#ad78ff" stop-opacity=".03"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f4c84d" stop-opacity=".2"/><stop offset="1" stop-color="#f4c84d" stop-opacity=".03"/></linearGradient>
+<linearGradient id="g3" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff914d" stop-opacity=".2"/><stop offset="1" stop-color="#ff914d" stop-opacity=".03"/></linearGradient>
+<linearGradient id="g4" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#54d88a" stop-opacity=".2"/><stop offset="1" stop-color="#54d88a" stop-opacity=".03"/></linearGradient>
+<linearGradient id="g5" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#45d6e7" stop-opacity=".2"/><stop offset="1" stop-color="#45d6e7" stop-opacity=".03"/></linearGradient>
+</defs>
+<rect width="853" height="1080" fill="url(#bg)"/>
+<rect x="14" y="14" width="825" height="76" rx="13" fill="#071426" stroke="#344d70" stroke-width="1.2"/>
+<rect x="27" y="27" width="50" height="50" rx="10" fill="#2dd4bf" fill-opacity=".13" stroke="#2dd4bf" stroke-width="1.5"/>
+<g transform="translate(37,37) scale(1.25)" fill="#2dd4bf"><g transform="scale(.1269)"><g transform="matrix(1.25,0,0,-1.25,-468.034,573.929)"><path fill="#1ba89c" d="m 0,0 6.153,13.984 13.601,4.163 10.115,47.589 24.485,-27.706 23.921,27.249 11.183,-40.1 7.351,1.719 14.983,30.109 10.831,8.308 c -12.137,25.565 -38.186,43.243 -68.367,43.243 -41.776,0 -75.642,-33.867 -75.642,-75.643 0,-12.414 2.99,-24.13 8.291,-34.466 L 0,0 Z" transform="translate(395.813,350.585)"/><path fill="#117a71" d="m 0,0 -15.938,-32.024 -19.815,-4.638 -9.046,32.435 -19.715,-22.457 -19.442,22 -7.513,-35.35 -14.72,-4.507 -6.562,-14.914 -14.192,-1.681 c 13.644,-19.783 36.461,-32.752 62.31,-32.752 41.776,0 75.642,33.867 75.642,75.643 0,8.303 -1.342,16.291 -3.814,23.765 L 0,0 Z" transform="translate(514.7026,401.7451)"/></g></g></g>
+<text x="91.0" y="53.0" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="29.00" font-weight="800" fill="url(#tit)">MICROMETER</text>
+<text x="92.0" y="76.0" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.50" font-weight="500" fill="#a9bdd7">Chuleta 1 de 2  •  Medir  •  Diciembre de 2026</text>
+<rect x="750.3" y="40" width="74.7" height="25" rx="12.5" fill="#2dd4bf" fill-opacity=".13" stroke="#2dd4bf" stroke-opacity=".7"/>
+<text x="787.7" y="57.0" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="12.50" font-weight="700" fill="#2dd4bf" text-anchor="middle">v1.18.0</text>
+<rect x="14.0" y="101.0" width="407.0" height="159.2" rx="11" fill="#07111f"/>
+<path d="M14.0 141.0 V112.0 a11 11 0 0 1 11 -11 H410.0 a11 11 0 0 1 11 11 V141.0 Z" fill="url(#g0)"/>
+<path d="M14.0 141.0 H421.0" stroke="#4d9dff" stroke-opacity=".5"/>
+<rect x="14.0" y="101.0" width="407.0" height="159.2" rx="11" fill="none" stroke="#4d9dff" stroke-opacity=".7" stroke-width="1.2"/>
+<g transform="translate(27.0,111.5) scale(.8)" fill="none" stroke="#4d9dff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3" /></g>
+<text x="56.0" y="126.4" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#4d9dff">EMPEZAR</text>
+<text x="27.0" y="166.4" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#4d9dff">›</text>
+<text x="43.0" y="166.4" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">starter-actuator</text>
+<text x="196.6" y="166.4" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Trae Micrometer</text>
+<text x="27.0" y="192.7" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#4d9dff">›</text>
+<text x="43.0" y="192.7" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">exposure.include</text>
+<text x="196.6" y="192.7" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Endpoints que se publican</text>
+<text x="27.0" y="219.0" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#4d9dff">›</text>
+<text x="43.0" y="219.0" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">health,metrics</text>
+<text x="196.6" y="219.0" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Solo lo necesario</text>
+<rect x="432.0" y="101.0" width="407.0" height="159.2" rx="11" fill="#07111f"/>
+<path d="M432.0 141.0 V112.0 a11 11 0 0 1 11 -11 H828.0 a11 11 0 0 1 11 11 V141.0 Z" fill="url(#g1)"/>
+<path d="M432.0 141.0 H839.0" stroke="#ad78ff" stroke-opacity=".5"/>
+<rect x="432.0" y="101.0" width="407.0" height="159.2" rx="11" fill="none" stroke="#ad78ff" stroke-opacity=".7" stroke-width="1.2"/>
+<g transform="translate(445.0,111.5) scale(.8)" fill="none" stroke="#ad78ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5" />
+  <line x1="12" y1="19" x2="20" y2="19" /></g>
+<text x="474.0" y="126.4" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#ad78ff">CONSULTAR</text>
+<text x="445.0" y="166.4" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ad78ff">›</text>
+<text x="461.0" y="166.4" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">/actuator/metrics</text>
+<text x="649.8" y="166.4" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Lista de nombres</text>
+<text x="445.0" y="192.7" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ad78ff">›</text>
+<text x="461.0" y="192.7" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">/metrics/{nombre}</text>
+<text x="649.8" y="192.7" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Valor y etiquetas</text>
+<text x="445.0" y="219.0" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ad78ff">›</text>
+<text x="461.0" y="219.0" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">?tag=status:503</text>
+<text x="649.8" y="219.0" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Filtra por etiqueta</text>
+<text x="445.0" y="245.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ad78ff">›</text>
+<text x="461.0" y="245.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">http.server.requests</text>
+<text x="649.8" y="245.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Peticiones recibidas</text>
+<rect x="14.0" y="271.2" width="407.0" height="238.1" rx="11" fill="#07111f"/>
+<path d="M14.0 311.2 V282.2 a11 11 0 0 1 11 -11 H410.0 a11 11 0 0 1 11 11 V311.2 Z" fill="url(#g2)"/>
+<path d="M14.0 311.2 H421.0" stroke="#f4c84d" stroke-opacity=".5"/>
+<rect x="14.0" y="271.2" width="407.0" height="238.1" rx="11" fill="none" stroke="#f4c84d" stroke-opacity=".7" stroke-width="1.2"/>
+<g transform="translate(27.0,281.7) scale(.8)" fill="none" stroke="#f4c84d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" />
+  <rect x="14" y="3" width="7" height="7" />
+  <rect x="14" y="14" width="7" height="7" />
+  <rect x="3" y="14" width="7" height="7" /></g>
+<text x="56.0" y="296.6" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f4c84d">CONTADORES</text>
+<text x="27.0" y="336.6" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#f4c84d">›</text>
+<text x="43.0" y="336.6" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">registry.counter(…)</text>
+<text x="223.0" y="336.6" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Crea o recupera uno</text>
+<text x="27.0" y="362.9" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#f4c84d">›</text>
+<text x="43.0" y="362.9" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">increment()</text>
+<text x="223.0" y="362.9" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Suma uno</text>
+<text x="27.0" y="389.2" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#f4c84d">›</text>
+<text x="43.0" y="389.2" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">Counter.builder(…)</text>
+<text x="223.0" y="389.2" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Con más datos</text>
+<text x="27.0" y="415.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#f4c84d">›</text>
+<text x="43.0" y="415.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">.baseUnit(…)</text>
+<text x="223.0" y="415.5" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Unidad de medida</text>
+<text x="27.0" y="441.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#f4c84d">›</text>
+<text x="43.0" y="441.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">.register(registry)</text>
+<text x="223.0" y="441.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Lo crea de verdad</text>
+<text x="27.0" y="468.1" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#f4c84d">›</text>
+<text x="43.0" y="468.1" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">@Counted</text>
+<text x="223.0" y="468.1" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Cuenta las llamadas</text>
+<text x="27.0" y="494.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#f4c84d">›</text>
+<text x="43.0" y="494.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">FunctionCounter</text>
+<text x="223.0" y="494.5" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Lee otra cuenta</text>
+<rect x="432.0" y="271.2" width="407.0" height="238.1" rx="11" fill="#07111f"/>
+<path d="M432.0 311.2 V282.2 a11 11 0 0 1 11 -11 H828.0 a11 11 0 0 1 11 11 V311.2 Z" fill="url(#g3)"/>
+<path d="M432.0 311.2 H839.0" stroke="#ff914d" stroke-opacity=".5"/>
+<rect x="432.0" y="271.2" width="407.0" height="238.1" rx="11" fill="none" stroke="#ff914d" stroke-opacity=".7" stroke-width="1.2"/>
+<g transform="translate(445.0,281.7) scale(.8)" fill="none" stroke="#ff914d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z" />
+  <line x1="7" y1="7" x2="7.01" y2="7" /></g>
+<text x="474.0" y="296.6" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#ff914d">NOMBRES Y ETIQUETAS</text>
+<text x="445.0" y="336.6" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ff914d">›</text>
+<text x="461.0" y="336.6" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">minúsculas.con.puntos</text>
+<text x="693.7" y="336.6" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Nombre portable</text>
+<text x="445.0" y="362.9" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ff914d">›</text>
+<text x="461.0" y="362.9" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">.tag(clave, valor)</text>
+<text x="693.7" y="362.9" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Añade una etiqueta</text>
+<text x="445.0" y="389.2" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ff914d">›</text>
+<text x="461.0" y="389.2" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">?tag=clave:valor</text>
+<text x="693.7" y="389.2" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Filtra la consulta</text>
+<text x="445.0" y="415.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ff914d">›</text>
+<text x="461.0" y="415.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">EnumMap de contadores</text>
+<text x="693.7" y="415.5" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Uno por valor</text>
+<text x="445.0" y="441.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ff914d">›</text>
+<text x="461.0" y="441.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">management.metrics.tags.*</text>
+<text x="693.7" y="441.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Etiqueta común</text>
+<text x="445.0" y="468.1" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ff914d">›</text>
+<text x="461.0" y="468.1" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">commonTags(…)</text>
+<text x="693.7" y="468.1" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Común, en código</text>
+<rect x="14.0" y="520.3" width="825.0" height="211.8" rx="11" fill="#07111f"/>
+<path d="M14.0 560.3 V531.3 a11 11 0 0 1 11 -11 H828.0 a11 11 0 0 1 11 11 V560.3 Z" fill="url(#g4)"/>
+<path d="M14.0 560.3 H839.0" stroke="#54d88a" stroke-opacity=".5"/>
+<rect x="14.0" y="520.3" width="825.0" height="211.8" rx="11" fill="none" stroke="#54d88a" stroke-opacity=".7" stroke-width="1.2"/>
+<g transform="translate(27.0,530.8) scale(.8)" fill="none" stroke="#54d88a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="21" x2="4" y2="14" />
+  <line x1="4" y1="10" x2="4" y2="3" />
+  <line x1="12" y1="21" x2="12" y2="12" />
+  <line x1="12" y1="8" x2="12" y2="3" />
+  <line x1="20" y1="21" x2="20" y2="16" />
+  <line x1="20" y1="12" x2="20" y2="3" />
+  <line x1="1" y1="14" x2="7" y2="14" />
+  <line x1="9" y1="8" x2="15" y2="8" />
+  <line x1="17" y1="16" x2="23" y2="16" /></g>
+<text x="56.0" y="545.7" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#54d88a">GAUGES</text>
+<text x="27.0" y="585.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#54d88a">›</text>
+<text x="43.0" y="585.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">Gauge.builder(n, obj, fn)</text>
+<text x="275.7" y="585.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Lee el valor al consultar</text>
+<text x="27.0" y="612.1" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#54d88a">›</text>
+<text x="43.0" y="612.1" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">registry.gauge(n, atomic)</text>
+<text x="275.7" y="612.1" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Observa un número mutable</text>
+<text x="27.0" y="638.4" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#54d88a">›</text>
+<text x="43.0" y="638.4" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">gaugeCollectionSize(…)</text>
+<text x="275.7" y="638.4" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Tamaño de una colección</text>
+<text x="27.0" y="664.7" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#54d88a">›</text>
+<text x="43.0" y="664.7" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">statistic: VALUE</text>
+<text x="275.7" y="664.7" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Así se ve un gauge</text>
+<text x="27.0" y="691.0" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#54d88a">›</text>
+<text x="43.0" y="691.0" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">NaN</text>
+<text x="275.7" y="691.0" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Objeto recogido por el GC</text>
+<text x="27.0" y="717.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#54d88a">›</text>
+<text x="43.0" y="717.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">MultiGauge</text>
+<text x="275.7" y="717.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Filas que van y vienen</text>
+<rect x="14.0" y="743.2" width="825.0" height="211.8" rx="11" fill="#07111f"/>
+<path d="M14.0 783.2 V754.2 a11 11 0 0 1 11 -11 H828.0 a11 11 0 0 1 11 11 V783.2 Z" fill="url(#g5)"/>
+<path d="M14.0 783.2 H839.0" stroke="#45d6e7" stroke-opacity=".5"/>
+<rect x="14.0" y="743.2" width="825.0" height="211.8" rx="11" fill="none" stroke="#45d6e7" stroke-opacity=".7" stroke-width="1.2"/>
+<g transform="translate(27.0,753.7) scale(.8)" fill="none" stroke="#45d6e7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" />
+  <polyline points="3.27 6.96 12 12.01 20.73 6.96" />
+  <line x1="12" y1="22.08" x2="12" y2="12" /></g>
+<text x="56.0" y="768.6" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#45d6e7">TEMPORIZADORES</text>
+<text x="27.0" y="808.6" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#45d6e7">›</text>
+<text x="43.0" y="808.6" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">Timer.builder(…)</text>
+<text x="267.0" y="808.6" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Crea uno</text>
+<text x="27.0" y="834.9" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#45d6e7">›</text>
+<text x="43.0" y="834.9" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">record(() -&gt; …)</text>
+<text x="267.0" y="834.9" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Cronometra y devuelve</text>
+<text x="27.0" y="861.2" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#45d6e7">›</text>
+<text x="43.0" y="861.2" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">Timer.start(registry)</text>
+<text x="267.0" y="861.2" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Arranca una muestra</text>
+<text x="27.0" y="887.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#45d6e7">›</text>
+<text x="43.0" y="887.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">muestra.stop(timer)</text>
+<text x="267.0" y="887.5" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Para y elige el temporizador</text>
+<text x="27.0" y="913.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#45d6e7">›</text>
+<text x="43.0" y="913.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">COUNT · TOTAL_TIME · MAX</text>
+<text x="267.0" y="913.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Lo que publica</text>
+<text x="27.0" y="940.1" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#45d6e7">›</text>
+<text x="43.0" y="940.1" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">@Timed</text>
+<text x="267.0" y="940.1" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Cronometra un método</text>
+<rect x="14" y="966.0" width="825" height="54" rx="10" fill="#071426" stroke="#385879"/>
+<g transform="translate(28,982.0) scale(.92)" fill="none" stroke="#2dd4bf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" /></g>
+<text x="54.0" y="988.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="12.00" font-weight="700" fill="#2dd4bf">TRUCO</text>
+<text x="116.0" y="988.5" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.40" font-weight="400" fill="#dbe5f2">Las tarjetas con candado se abren al publicarse su capítulo.</text>
+<text x="54.0" y="1008.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="12.00" font-weight="700" fill="#8ba1bd">CURSO</text>
+<text x="138.2" y="1008.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="11.60" font-weight="400" fill="#a9bdd7">java-cadabra.github.io/cursos/micrometer</text>
+</svg>

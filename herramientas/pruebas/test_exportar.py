@@ -203,6 +203,27 @@ class Cursos(unittest.TestCase):
         self.assertIn("/img/cursos/x/", paginas["chuleta"])
         self.assertNotIn("Todavía vacía", paginas["chuleta"])
 
+    def test_premio_con_lo_publicado(self):
+        for n, tarjeta in ((1, "a"), (2, "b")):
+            ruta = next(self.tutorial.glob(f"0{n}-*.md"))
+            ruta.write_text(ruta.read_text() + f"\n## Para la chuleta\n\n| Tarjeta | Entrada | Qué hace |\n|---|---|---|\n"
+                            f"| {tarjeta} | `x` | y |\n", encoding="utf-8")
+        tarjetas = [{"id": i, "titulo": i.upper()} for i in "abc"]
+        (self.tutorial / "chuleta.json").write_text(exportar.json.dumps({"filas": [tarjetas]}), encoding="utf-8")
+        (self.tutorial / "_img/premio.svg").write_text('<svg viewBox="0 0 853 1080">ACTUALIZAR</svg>')
+        sin = self.exportar()
+        self.assertNotIn("Tu premio", sin["index"])
+        self.assertFalse((self.web / "src/premios/x/premio.json").exists())
+        con = self.exportar(borradores=True, cambios_svg=[["ACTUALIZAR", "CURSO"]])
+        self.assertIn("## Tu premio al terminar", con["index"])
+        self.assertLess(con["index"].index("Tu premio"), con["index"].index("## Licencia"))
+        self.assertIn("3 tarjetas con la sintaxis de cada capítulo (A, B, C). Ya hay 2 de 3 abiertas", con["index"])
+        datos = exportar.json.loads((self.web / "src/premios/x/premio.json").read_text(encoding="utf-8"))
+        self.assertEqual((datos["tarjetas"], datos["abiertas"]), (3, 2))
+        self.assertEqual(datos["imagenes"][0]["src"], "/img/cursos/x/premio/premio.svg")
+        self.assertEqual((datos["imagenes"][0]["width"], datos["imagenes"][0]["height"]), (853, 1080))
+        self.assertIn("CURSO", (self.web / "public/img/cursos/x/premio/premio.svg").read_text())
+
     def test_pestanas_como_apartados(self):
         uno = self.exportar()["01-uno"]
         self.assertNotIn("~~~", uno)

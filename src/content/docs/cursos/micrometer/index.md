@@ -43,6 +43,12 @@ Los capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador�
 | 12 | Trazas con Zipkin <span class="chip chip-proximamente">próximamente</span> | Micrometer Tracing, spans y Zipkin con Docker |
 | 13 | Trazas en los logs <span class="chip chip-proximamente">próximamente</span> | los identificadores de traza y span en cada línea |
 
+## Tu premio al terminar
+
+Al terminar el curso te llevas su chuleta completa: 12 tarjetas con la sintaxis de cada capítulo (Empezar, Consultar, Contadores, Nombres y etiquetas, Gauges, Temporizadores, Prometheus, Percentiles, Grafana, Filtros, Observaciones, Trazas). Ya hay 6 de 12 abiertas; las que llevan candado se abren al publicarse su capítulo. Lo visto hasta ahora, en tablas, está en la [chuleta](/cursos/micrometer/chuleta/).
+
+<div class="premio-hojas not-content"><a class="ampliar" href="/img/cursos/micrometer/premio/premio.svg"><img src="/img/cursos/micrometer/premio/premio.svg" alt="Chuleta completa de Micrometer, hoja 1" width="853" height="1080" loading="lazy" /></a><a class="ampliar" href="/img/cursos/micrometer/premio/premio-2.svg"><img src="/img/cursos/micrometer/premio/premio-2.svg" alt="Chuleta completa de Micrometer, hoja 2" width="853" height="1080" loading="lazy" /></a></div>
+
 ## Licencia
 
 Este curso adapta la [documentación oficial de Micrometer](https://docs.micrometer.io/micrometer/reference/), con su [licencia Apache 2.0](/licencias/micrometer.txt). No es un curso oficial ni tiene relación con el proyecto Micrometer.

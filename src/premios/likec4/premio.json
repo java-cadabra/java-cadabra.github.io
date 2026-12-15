@@ -1,0 +1,24 @@
+{
+  "tarjetas": 17,
+  "abiertas": 8,
+  "imagenes": [
+    {
+      "src": "/img/cursos/likec4/premio/premio.svg",
+      "width": 853,
+      "height": 1080,
+      "alt": "Chuleta completa de LikeC4, hoja 1"
+    },
+    {
+      "src": "/img/cursos/likec4/premio/premio-2.svg",
+      "width": 853,
+      "height": 1080,
+      "alt": "Chuleta completa de LikeC4, hoja 2"
+    },
+    {
+      "src": "/img/cursos/likec4/premio/premio-3.svg",
+      "width": 853,
+      "height": 1080,
+      "alt": "Chuleta completa de LikeC4, hoja 3"
+    }
+  ]
+}
