@@ -4,6 +4,8 @@ descripcion: "Un proyecto en Java 25, otro en 21 y alguno antiguo en 17. Con SDK
 fecha: 2026-12-15
 etiquetas: ["java", "sdkman", "herramientas"]
 borrador: false
+cabecera: "/img/blog/varios-jdk-con-sdkman/cabecera-varios-jdk.svg"
+compartir: "/img/blog/varios-jdk-con-sdkman/cabecera-varios-jdk.png"
 ---
 
 Es normal tener a la vez un proyecto nuevo en Java 25, otro en Java 21 y alguno antiguo que sigue en 17. Cambiar `JAVA_HOME` y el `PATH` a mano cada vez que salto de uno a otro es la forma más rápida de compilar con el JDK equivocado sin darme cuenta.
@@ -11,6 +13,8 @@ Es normal tener a la vez un proyecto nuevo en Java 25, otro en Java 21 y alguno 
 ## Qué es SDKMAN
 
 [SDKMAN!](https://sdkman.io/) es un gestor de versiones para herramientas de la JVM: Java, Maven, Gradle, la CLI de Spring Boot, JMeter… Instala cada versión en tu carpeta personal, sin permisos de administrador, y cambia de una a otra con un comando. Funciona en Linux y macOS con Bash o Zsh; en Windows no se instala de forma nativa, pero va bien dentro de WSL o, con algún tropiezo, en Git Bash.
+
+<a class="ampliar" href="/img/blog/varios-jdk-con-sdkman/sdkman-logo.svg"><img src="/img/blog/varios-jdk-con-sdkman/sdkman-logo.svg" alt="Logo de SDKMAN!" width="280" height="163" loading="lazy" /></a>
 
 ## Instalarlo
 
