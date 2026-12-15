@@ -71,6 +71,8 @@ La propiedad `cabecera` de un artículo es el nombre de un SVG de 1280 × 640, c
 
 La portada es la de la chistera, en español (`src/pages/index.astro`) y en inglés (`src/pages/en/index.astro`). Es HTML propio, sin Starlight, con su estilo y su guion en `public/portada.css` y `public/portada.js`. Los cursos y los cuatro últimos artículos salen solos en la española. Las cifras de `forja` se copian a mano: al publicar una skill o volver a medirla, hay que actualizarlas en las dos. El resto de la web va solo en español.
 
+Cada curso dice su `itinerario` en `cursos/<curso>.json` (testing, arquitectura, codigo…, la lista y su orden en `src/itinerarios.ts`, los de la academia de forja-skills): la página de cursos los agrupa por él y no muestra los itinerarios sin cursos. Un itinerario que no está en la lista para la compilación.
+
 Cada curso necesita la licencia de la documentación que adapta en `public/licencias/<curso>.txt` y su aviso en el campo `licencia` de `cursos/<curso>.json`. Sin el archivo, el exportador se para.
 
 ## Logos de tecnologías

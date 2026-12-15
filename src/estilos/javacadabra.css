@@ -39,6 +39,9 @@
 
 /* ── Inicio, cursos y blog ── */
 .cursos { display: grid; gap: 1rem; }
+/* Página de cursos: un apartado por itinerario de la academia (src/itinerarios.ts) */
+.itinerario { margin-top: 2.5rem; }
+.itinerario h2 { margin: 0 0 1rem; font-size: var(--sl-text-h3); color: var(--sl-color-white); }
 .curso { display: flex; align-items: center; gap: 1.25rem; padding: 1.25rem 1.5rem; border: 1px solid var(--sl-color-gray-5); border-left: 4px solid var(--naranja); border-radius: .5rem; color: var(--sl-color-gray-2); text-decoration: none; }
 .curso:hover { border-color: var(--naranja); }
 .curso strong { color: var(--sl-color-white); font-size: var(--sl-text-lg); }
@@ -58,6 +61,8 @@
 /* El conejo se apoya en la primera tarjeta */
 .saludo { display: flex; align-items: flex-end; justify-content: space-between; gap: 1.5rem; }
 .saludo p { align-self: center; margin: 0; }
+/* La entrada de la página de cursos, con la letra del nombre de la web (Chilanka, OFL) */
+.saludo p.lema { font: 400 var(--sl-text-2xl)/1.4 Chilanka, cursive; color: var(--sl-color-accent-high); max-width: 32rem; }
 .saludo .personaje { flex: none; width: auto; margin: 0 1.5rem -1.3rem 0; }
 /* Un recuadro con un poco de color: el borde de abajo es el suelo donde se apoya el conejo */
 .sigue { display: flex; align-items: flex-end; gap: 2rem; margin-top: 4rem; padding: 0 1.5rem; border: 1px solid var(--sl-color-gray-5); border-bottom: 4px solid var(--naranja); border-radius: .75rem .75rem 0 0; background: var(--sl-color-accent-low); }

@@ -1,6 +1,7 @@
 {
   "titulo": "Tutorial de JUnit",
   "tema": "JUnit",
+  "itinerario": "testing",
   "descripcion": "Aprende a escribir tests en Java con JUnit 6, desde el primer test hasta organizarlos en grupos, sobre una aplicación real.",
   "presentacion": "Un curso práctico de **JUnit 6.1.3**, escrito a partir de su [guía oficial](https://docs.junit.org/6.1.3/). Cada capítulo explica un tema, propone una práctica con su solución y termina con preguntas de repaso.\n\nLas prácticas se hacen sobre [clinica-veterinaria](https://github.com/vicente-priego-aviles/clinica-veterinaria-tutoriales): una aplicación pequeña de Spring Boot con arquitectura hexagonal y pocos tests. En cada capítulo escribes algunos de los que faltan. Para hacerlas, clona el repositorio y crea tu rama desde la etiqueta `base-1`: `git switch -c tutorial/junit base-1`.\n\nLos capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador» aún no están revisados. Lo que se ve en ellos se recoge en la [chuleta](/cursos/junit/chuleta/).",
   "borradores": true,

@@ -1,13 +1,18 @@
 ---
-import { cursos } from "../cursos";
+import { porItinerario } from "../cursos";
 import Logo from "./Logo.astro";
 ---
 
-<div class="cursos not-content">
-  {cursos.map(({ titulo, descripcion, icono, href }) => (
-    <a class="curso" href={href}>
-      <Logo tecnologia={icono} lado={48} />
-      <span class="curso-texto"><strong>{titulo}</strong><span>{descripcion}</span></span>
-    </a>
-  ))}
-</div>
+{porItinerario.map(({ id, titulo, cursos }) => (
+  <section class="itinerario not-content" aria-labelledby={`itinerario-${id}`}>
+    <h2 id={`itinerario-${id}`}>{titulo}</h2>
+    <div class="cursos">
+      {cursos.map(({ titulo, descripcion, icono, href }) => (
+        <a class="curso" href={href}>
+          <Logo tecnologia={icono} lado={48} />
+          <span class="curso-texto"><strong>{titulo}</strong><span>{descripcion}</span></span>
+        </a>
+      ))}
+    </div>
+  </section>
+))}
