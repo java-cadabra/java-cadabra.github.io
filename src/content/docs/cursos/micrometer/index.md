@@ -14,34 +14,34 @@ Los capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador�
 
 | N.º | Capítulo | Qué se aprende |
 |---|---|---|
-| 01 | [Primeros pasos](/cursos/micrometer/01-primeros-pasos/) <small>borrador</small> | qué es una métrica, Actuator y las que ya vienen hechas |
-| 02 | [Contadores](/cursos/micrometer/02-contadores/) <small>borrador</small> | `Counter`, dónde sumar y qué no contar |
-| 03 | [Nombres y etiquetas](/cursos/micrometer/03-nombres-y-etiquetas/) <small>borrador</small> | convención de nombres, etiquetas y etiquetas comunes |
-| 04 | [Gauges](/cursos/micrometer/04-gauges/) <small>borrador</small> | medir valores que suben y bajan |
-| 05 | [Temporizadores](/cursos/micrometer/05-temporizadores/) <small>borrador</small> | `Timer`, `Timer.Sample` y `@Timed` |
+| 01 | [Primeros pasos](/cursos/micrometer/01-primeros-pasos/) <span class="chip chip-borrador">borrador</span> | qué es una métrica, Actuator y las que ya vienen hechas |
+| 02 | [Contadores](/cursos/micrometer/02-contadores/) <span class="chip chip-borrador">borrador</span> | `Counter`, dónde sumar y qué no contar |
+| 03 | [Nombres y etiquetas](/cursos/micrometer/03-nombres-y-etiquetas/) <span class="chip chip-borrador">borrador</span> | convención de nombres, etiquetas y etiquetas comunes |
+| 04 | [Gauges](/cursos/micrometer/04-gauges/) <span class="chip chip-borrador">borrador</span> | medir valores que suben y bajan |
+| 05 | [Temporizadores](/cursos/micrometer/05-temporizadores/) <span class="chip chip-borrador">borrador</span> | `Timer`, `Timer.Sample` y `@Timed` |
 
 ## Parte 2 · Prometheus y Grafana
 
 | N.º | Capítulo | Qué se aprende |
 |---|---|---|
-| 06 | Prometheus <small>próximamente</small> | publicar las métricas y recogerlas con Docker |
-| 07 | Histogramas y percentiles <small>próximamente</small> | percentiles, histogramas y SLO |
-| 08 | Un panel en Grafana <small>próximamente</small> | las consultas y las gráficas de la clínica |
-| 09 | Filtros y cardinalidad <small>próximamente</small> | `MeterFilter` y las etiquetas que se desbordan |
+| 06 | Prometheus <span class="chip chip-proximamente">próximamente</span> | publicar las métricas y recogerlas con Docker |
+| 07 | Histogramas y percentiles <span class="chip chip-proximamente">próximamente</span> | percentiles, histogramas y SLO |
+| 08 | Un panel en Grafana <span class="chip chip-proximamente">próximamente</span> | las consultas y las gráficas de la clínica |
+| 09 | Filtros y cardinalidad <span class="chip chip-proximamente">próximamente</span> | `MeterFilter` y las etiquetas que se desbordan |
 
 ## Parte 3 · Observaciones
 
 | N.º | Capítulo | Qué se aprende |
 |---|---|---|
-| 10 | Observation y @Observed <small>próximamente</small> | una instrumentación para métrica y traza |
-| 11 | Convenciones y tests <small>próximamente</small> | nombres propios y comprobar lo que se mide |
+| 10 | Observation y @Observed <span class="chip chip-proximamente">próximamente</span> | una instrumentación para métrica y traza |
+| 11 | Convenciones y tests <span class="chip chip-proximamente">próximamente</span> | nombres propios y comprobar lo que se mide |
 
 ## Parte 4 · Trazas
 
 | N.º | Capítulo | Qué se aprende |
 |---|---|---|
-| 12 | Trazas con Zipkin <small>próximamente</small> | Micrometer Tracing, spans y Zipkin con Docker |
-| 13 | Trazas en los logs <small>próximamente</small> | los identificadores de traza y span en cada línea |
+| 12 | Trazas con Zipkin <span class="chip chip-proximamente">próximamente</span> | Micrometer Tracing, spans y Zipkin con Docker |
+| 13 | Trazas en los logs <span class="chip chip-proximamente">próximamente</span> | los identificadores de traza y span en cada línea |
 
 ## Licencia
 

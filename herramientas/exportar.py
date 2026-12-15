@@ -536,9 +536,9 @@ def curso(nombre, origen=None):
         for num, titulo, aprende in re.findall(r"^\| (\d\d) \| (.+?) \| (.+?) \| ", tabla, re.M):
             titulo = re.sub(r"\[(.+?)\]\(.+?\)", r"\1", titulo)
             pagina = next((p for p in capitulos if p.startswith(num + "-")), None)
-            celda = f"[{titulo}]({base}/{pagina}/)" if pagina else f"{titulo} <small>próximamente</small>"
+            celda = f"[{titulo}]({base}/{pagina}/)" if pagina else f'{titulo} <span class="chip chip-proximamente">próximamente</span>'
             if pagina in borradores:
-                celda += " <small>borrador</small>"
+                celda += ' <span class="chip chip-borrador">borrador</span>'
             cuerpo.append(f"| {num} | {celda} | {aprende} |")
         cuerpo.append("")
     if not (WEB / "public/licencias" / f"{nombre}.txt").is_file():

@@ -98,6 +98,10 @@ a.icono::before { content: ""; flex: none; width: 1.1em; height: 1.1em; backgrou
 .aviso.ojo { --tono: var(--naranja); }
 .aviso.peligro { --tono: var(--sl-color-red); }
 .aviso.pregunta, .aviso.cita { --tono: var(--sl-color-gray-3); }
+/* Chips de estado en la tabla de capítulos de la presentación de un curso: tonos pastel, iguales en claro y en oscuro */
+.chip { display: inline-block; margin-left: .35rem; padding: .05rem .55rem; border-radius: 999px; font-size: .75rem; font-weight: 600; line-height: 1.5; white-space: nowrap; vertical-align: .1em; }
+.chip-borrador { background: #fde4c4; color: #7a4100; }
+.chip-proximamente { background: #dfe6f7; color: #33456e; }
 /* Pestañas del original (Maven, Gradle…): salen como apartados seguidos, cada uno con su título */
 .pestanas { margin: 1.25rem 0; padding-left: 1rem; border-left: 2px solid var(--sl-color-gray-5); }
 .pestanas > .pestana-titulo { margin: 1rem 0 .5rem; font-weight: 600; color: var(--sl-color-white); }

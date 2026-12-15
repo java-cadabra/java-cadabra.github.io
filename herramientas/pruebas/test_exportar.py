@@ -188,7 +188,7 @@ class Cursos(unittest.TestCase):
     def test_sin_borradores_solo_sale_lo_estudiado(self):
         paginas = self.exportar()
         self.assertEqual(set(paginas), {"index", "chuleta", "01-uno"})
-        self.assertIn("Dos <small>próximamente</small>", paginas["index"])
+        self.assertIn('Dos <span class="chip chip-proximamente">próximamente</span>', paginas["index"])
         self.assertNotIn("Capítulos en borrador", paginas["chuleta"])
 
     def test_con_borradores_salen_avisados(self):
@@ -197,8 +197,8 @@ class Cursos(unittest.TestCase):
         self.assertIn("Capítulo en borrador", paginas["02-dos"])
         self.assertIn('"badge": {"text": "Borrador"', paginas["02-dos"])
         self.assertNotIn("Capítulo en borrador", paginas["01-uno"])
-        self.assertIn("[Dos](/cursos/x/02-dos/) <small>borrador</small>", paginas["index"])
-        self.assertIn("Tres <small>próximamente</small>", paginas["index"])
+        self.assertIn('[Dos](/cursos/x/02-dos/) <span class="chip chip-borrador">borrador</span>', paginas["index"])
+        self.assertIn('Tres <span class="chip chip-proximamente">próximamente</span>', paginas["index"])
         self.assertIn("[02 · Dos](/cursos/x/02-dos/)", paginas["chuleta"])
         self.assertIn("/img/cursos/x/", paginas["chuleta"])
         self.assertNotIn("Todavía vacía", paginas["chuleta"])

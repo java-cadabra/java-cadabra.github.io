@@ -14,34 +14,34 @@ Los capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador�
 
 | N.º | Capítulo | Qué se aprende |
 |---|---|---|
-| 01 | [Primeros pasos](/cursos/lombok/01-primeros-pasos/) <small>borrador</small> | qué genera Lombok, la instalación con Maven, el IDE y el primer `@Getter` |
-| 02 | [Acceso y texto](/cursos/lombok/02-acceso-y-texto/) <small>borrador</small> | `@Getter`, `@Setter` y `@ToString` |
-| 03 | [Igualdad](/cursos/lombok/03-igualdad/) <small>borrador</small> | `@EqualsAndHashCode` y la herencia |
-| 04 | Constructores y nulos <small>próximamente</small> | las tres anotaciones de constructor y `@NonNull` |
-| 05 | Todo en uno <small>próximamente</small> | `@Data`, `@Value` y cuándo no usarlas |
+| 01 | [Primeros pasos](/cursos/lombok/01-primeros-pasos/) <span class="chip chip-borrador">borrador</span> | qué genera Lombok, la instalación con Maven, el IDE y el primer `@Getter` |
+| 02 | [Acceso y texto](/cursos/lombok/02-acceso-y-texto/) <span class="chip chip-borrador">borrador</span> | `@Getter`, `@Setter` y `@ToString` |
+| 03 | [Igualdad](/cursos/lombok/03-igualdad/) <span class="chip chip-borrador">borrador</span> | `@EqualsAndHashCode` y la herencia |
+| 04 | Constructores y nulos <span class="chip chip-proximamente">próximamente</span> | las tres anotaciones de constructor y `@NonNull` |
+| 05 | Todo en uno <span class="chip chip-proximamente">próximamente</span> | `@Data`, `@Value` y cuándo no usarlas |
 
 ## Parte 2 · Crear objetos y quitar código repetitivo
 
 | N.º | Capítulo | Qué se aprende |
 |---|---|---|
-| 06 | Builder <small>próximamente</small> | `@Builder`, `@Singular` y sus trampas |
-| 07 | Copias y herencia <small>próximamente</small> | `@With` y `@SuperBuilder` |
-| 08 | Logs <small>próximamente</small> | `@Slf4j` y compañía |
-| 09 | Excepciones, recursos y concurrencia <small>próximamente</small> | `@SneakyThrows`, `@Cleanup`, `@Locked`, `@Synchronized` y `@Getter(lazy=true)` |
+| 06 | Builder <span class="chip chip-proximamente">próximamente</span> | `@Builder`, `@Singular` y sus trampas |
+| 07 | Copias y herencia <span class="chip chip-proximamente">próximamente</span> | `@With` y `@SuperBuilder` |
+| 08 | Logs <span class="chip chip-proximamente">próximamente</span> | `@Slf4j` y compañía |
+| 09 | Excepciones, recursos y concurrencia <span class="chip chip-proximamente">próximamente</span> | `@SneakyThrows`, `@Cleanup`, `@Locked`, `@Synchronized` y `@Getter(lazy=true)` |
 
 ## Parte 3 · En un proyecto real
 
 | N.º | Capítulo | Qué se aprende |
 |---|---|---|
-| 10 | Configuración y delombok <small>próximamente</small> | `lombok.config` y ver el código generado |
-| 11 | Llevarlo a sistema-reservas-viaje <small>próximamente</small> | revisar cómo se usa Lombok en un proyecto real |
+| 10 | Configuración y delombok <span class="chip chip-proximamente">próximamente</span> | `lombok.config` y ver el código generado |
+| 11 | Llevarlo a sistema-reservas-viaje <span class="chip chip-proximamente">próximamente</span> | revisar cómo se usa Lombok en un proyecto real |
 
 ## Parte 4 · Avanzado (opcional)
 
 | N.º | Capítulo | Qué se aprende |
 |---|---|---|
-| 12 | Experimentales para el día a día <small>próximamente</small> | `@FieldDefaults`, `@UtilityClass`, `@StandardException`, `@Accessors`, `@Jacksonized` y `@FieldNameConstants` |
-| 13 | El resto <small>próximamente</small> | `val`, `var`, `@Delegate`, `@ExtensionMethod`, `onX`, `@Helper` y `@Tolerate` |
+| 12 | Experimentales para el día a día <span class="chip chip-proximamente">próximamente</span> | `@FieldDefaults`, `@UtilityClass`, `@StandardException`, `@Accessors`, `@Jacksonized` y `@FieldNameConstants` |
+| 13 | El resto <span class="chip chip-proximamente">próximamente</span> | `val`, `var`, `@Delegate`, `@ExtensionMethod`, `onX`, `@Helper` y `@Tolerate` |
 
 ## Licencia
 
