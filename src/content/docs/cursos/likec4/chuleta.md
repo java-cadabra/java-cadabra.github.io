@@ -6,7 +6,9 @@ sidebar: {"order": 99, "label": "Chuleta", "attrs": {"class": "icono icono-chule
 
 La sintaxis de los capítulos publicados. Crece con cada capítulo nuevo.
 
-<img src="/img/cursos/likec4/chuleta/likec4-cheatsheet.svg" alt="Chuleta de LikeC4 en imagen, hoja 1: El modelo y las vistas" width="700" height="886" loading="lazy" />
+<img src="/img/cursos/likec4/chuleta/likec4-cheatsheet.svg" alt="Chuleta de LikeC4 en imagen, hoja 1: El modelo" width="700" height="886" loading="lazy" />
+
+<img src="/img/cursos/likec4/chuleta/likec4-cheatsheet-2.svg" alt="Chuleta de LikeC4 en imagen, hoja 2: Las vistas" width="700" height="886" loading="lazy" />
 
 ## Empezar
 

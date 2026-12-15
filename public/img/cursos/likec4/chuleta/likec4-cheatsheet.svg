@@ -1,19 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="853" height="1080" viewBox="0 0 853 1080" role="img">
-<title>LIKEC4: Chuleta 1 de 2  •  El modelo y las vistas  •  Diciembre de 2026</title>
+<title>LIKEC4: Chuleta 1 de 3  •  El modelo  •  Diciembre de 2026</title>
 <defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#071021"/><stop offset="1" stop-color="#020611"/></linearGradient><linearGradient id="tit" gradientUnits="userSpaceOnUse" x1="90" y1="0" x2="197" y2="0"><stop offset=".15" stop-color="#f6f8ff"/><stop offset="1" stop-color="#ad78ff"/></linearGradient>
 <linearGradient id="g0" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4d9dff" stop-opacity=".2"/><stop offset="1" stop-color="#4d9dff" stop-opacity=".03"/></linearGradient>
 <linearGradient id="g1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f4c84d" stop-opacity=".2"/><stop offset="1" stop-color="#f4c84d" stop-opacity=".03"/></linearGradient>
 <linearGradient id="g2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ad78ff" stop-opacity=".2"/><stop offset="1" stop-color="#ad78ff" stop-opacity=".03"/></linearGradient>
 <linearGradient id="g3" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff914d" stop-opacity=".2"/><stop offset="1" stop-color="#ff914d" stop-opacity=".03"/></linearGradient>
-<linearGradient id="g4" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#54d88a" stop-opacity=".2"/><stop offset="1" stop-color="#54d88a" stop-opacity=".03"/></linearGradient>
-<linearGradient id="g5" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#45d6e7" stop-opacity=".2"/><stop offset="1" stop-color="#45d6e7" stop-opacity=".03"/></linearGradient>
 </defs>
 <rect width="853" height="1080" fill="url(#bg)"/>
 <rect x="14" y="14" width="825" height="76" rx="13" fill="#071426" stroke="#344d70" stroke-width="1.2"/>
 <rect x="27" y="27" width="50" height="50" rx="10" fill="#ad78ff" fill-opacity=".13" stroke="#ad78ff" stroke-width="1.5"/>
 <g transform="translate(37,37) scale(1.25)" fill="#ad78ff"><rect x="0" y="0" width="14.6" height="14.6" rx="1"/><rect x="16.4" y="7.2" width="7.4" height="7.4" rx="1"/><rect x="7.2" y="16.4" width="7.4" height="7.4" rx="1"/><rect x="16.4" y="16.4" width="7.4" height="7.4" rx="1"/></g>
 <text x="91.0" y="53.0" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="29.00" font-weight="800" fill="url(#tit)">LIKEC4</text>
-<text x="92.0" y="76.0" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.50" font-weight="500" fill="#a9bdd7">Chuleta 1 de 2  •  El modelo y las vistas  •  Diciembre de 2026</text>
+<text x="92.0" y="76.0" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.50" font-weight="500" fill="#a9bdd7">Chuleta 1 de 3  •  El modelo  •  Diciembre de 2026</text>
 <rect x="750.3" y="40" width="74.7" height="25" rx="12.5" fill="#ad78ff" fill-opacity=".13" stroke="#ad78ff" stroke-opacity=".7"/>
 <text x="787.7" y="57.0" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="12.50" font-weight="700" fill="#ad78ff" text-anchor="middle">v1.61.1</text>
 <rect x="14.0" y="101.0" width="407.0" height="216.0" rx="11" fill="#07111f"/>
@@ -86,34 +84,10 @@
 <text x="445.0" y="447.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ff914d">›</text>
 <text x="461.0" y="447.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">a -[&lt;tipo&gt;]-&gt; b</text>
 <text x="605.8" y="447.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Lo mismo, con corchetes</text>
-<rect x="14.0" y="474.0" width="407.0" height="108.0" rx="11" fill="#07111f"/>
-<path d="M14.0 514.0 V485.0 a11 11 0 0 1 11 -11 H410.0 a11 11 0 0 1 11 11 V514.0 Z" fill="url(#g4)"/>
-<path d="M14.0 514.0 H421.0" stroke="#54d88a" stroke-opacity=".5"/>
-<rect x="14.0" y="474.0" width="407.0" height="108.0" rx="11" fill="none" stroke="#54d88a" stroke-opacity=".7" stroke-width="1.2"/>
-<g transform="translate(27.0,484.5) scale(.8)" fill="none" stroke="#54d88a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
-  <circle cx="12" cy="12" r="3" /></g>
-<text x="56.0" y="499.4" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#54d88a">VISTAS</text>
-<text x="27.0" y="539.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#54d88a">›</text>
-<text x="43.0" y="539.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">views { … }</text>
-<text x="267.0" y="539.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Bloque de vistas</text>
-<text x="27.0" y="566.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#54d88a">›</text>
-<text x="43.0" y="566.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">view index { include * }</text>
-<text x="267.0" y="566.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Vista de nivel superior</text>
-<g opacity=".45">
-<rect x="432.0" y="474.0" width="407.0" height="108.0" rx="11" fill="#07111f"/>
-<path d="M432.0 514.0 V485.0 a11 11 0 0 1 11 -11 H828.0 a11 11 0 0 1 11 11 V514.0 Z" fill="url(#g5)"/>
-<path d="M432.0 514.0 H839.0" stroke="#45d6e7" stroke-opacity=".5"/>
-<rect x="432.0" y="474.0" width="407.0" height="108.0" rx="11" fill="none" stroke="#45d6e7" stroke-opacity=".7" stroke-width="1.2"/>
-<g transform="translate(445.0,484.5) scale(.8)" fill="none" stroke="#45d6e7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3" /></g>
-<text x="474.0" y="499.4" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#45d6e7">PREDICADOS</text>
-<g transform="translate(446.0,540.0) scale(.667)" fill="none" stroke="#c3d0e2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
-  <path d="M7 11V7a5 5 0 0 1 10 0v4" /></g>
-<text x="474.0" y="552.2" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Capítulo 06</text>
-</g>
-<rect x="14" y="593.0" width="825" height="54" rx="10" fill="#071426" stroke="#385879"/>
-<g transform="translate(28,609.0) scale(.92)" fill="none" stroke="#ad78ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" /></g>
-<text x="54.0" y="615.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="12.00" font-weight="700" fill="#ad78ff">TRUCO</text>
-<text x="116.0" y="615.5" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.40" font-weight="400" fill="#dbe5f2">Las tarjetas con candado se abren al publicarse su capítulo.</text>
-<text x="54.0" y="635.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="12.00" font-weight="700" fill="#8ba1bd">CURSO</text>
-<text x="138.2" y="635.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="11.60" font-weight="400" fill="#a9bdd7">java-cadabra.github.io/cursos/likec4</text>
+<rect x="14" y="474.0" width="825" height="54" rx="10" fill="#071426" stroke="#385879"/>
+<g transform="translate(28,490.0) scale(.92)" fill="none" stroke="#ad78ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" /></g>
+<text x="54.0" y="496.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="12.00" font-weight="700" fill="#ad78ff">TRUCO</text>
+<text x="116.0" y="496.5" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.40" font-weight="400" fill="#dbe5f2">Las tarjetas con candado se abren al publicarse su capítulo.</text>
+<text x="54.0" y="516.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="12.00" font-weight="700" fill="#8ba1bd">CURSO</text>
+<text x="138.2" y="516.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="11.60" font-weight="400" fill="#a9bdd7">java-cadabra.github.io/cursos/likec4</text>
 </svg>
