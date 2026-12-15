@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="853" height="353" viewBox="0 0 853 353" role="img">
+<title>JUNIT: Capítulo 03  •  Organizar los tests</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#071021"/><stop offset="1" stop-color="#020611"/></linearGradient><linearGradient id="tit" gradientUnits="userSpaceOnUse" x1="90" y1="0" x2="179" y2="0"><stop offset=".15" stop-color="#f6f8ff"/><stop offset="1" stop-color="#34d399"/></linearGradient>
+<linearGradient id="g0" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff914d" stop-opacity=".2"/><stop offset="1" stop-color="#ff914d" stop-opacity=".03"/></linearGradient>
+</defs>
+<rect width="853" height="1080" fill="url(#bg)"/>
+<rect x="14" y="14" width="825" height="76" rx="13" fill="#071426" stroke="#344d70" stroke-width="1.2"/>
+<rect x="27" y="27" width="50" height="50" rx="10" fill="#34d399" fill-opacity=".13" stroke="#34d399" stroke-width="1.5"/>
+<g transform="translate(37,37) scale(1.25)" fill="#34d399"><g transform="scale(.046875)" fill="#34d399"><g transform="matrix(1.8066656,0,0,1.8066656,0.00903333,-0.00451666)"><path d="M 197.75,196.87 141.7,252.92 30.48,141.7 68.75,103.43 48.14,82.82 7.57,123.39 c -10.1,10.1 -10.1,26.52 0,36.62 l 115.82,115.82 c 5.05,5.05 11.68,7.57 18.31,7.57 6.63,0 13.26,-2.53 18.31,-7.57 l 58.35,-58.35 z"/><path d="M 203.1,50.66 160.01,7.57 c -10.09,-10.09 -26.52,-10.09 -36.62,0 l -57.6,57.6 20.61,20.61 55.31,-55.31 40.79,40.8 20.61,-20.61 z"/><path d="m 252.25,99.82 -20.61,20.61 21.27,21.27 -37.53,37.52 20.61,20.61 39.82,-39.82 c 4.89,-4.89 7.58,-11.39 7.58,-18.31 0,-6.92 -2.69,-13.42 -7.58,-18.31 L 252.24,99.82 Z"/></g><path d="m 256.01355,317.80603 c -6.73886,0 -13.47773,-2.56546 -18.60866,-7.71446 l -70.96582,-70.96583 37.23538,-37.23537 52.35717,52.35716 180.61236,-180.612356 37.23538,37.235376 -199.23909,199.23908 c -5.14899,5.149 -11.86979,7.71447 -18.60865,7.71447 z"/></g></g>
+<text x="91.0" y="53.0" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="29.00" font-weight="800" fill="url(#tit)">JUNIT</text>
+<text x="92.0" y="76.0" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.50" font-weight="500" fill="#a9bdd7">Capítulo 03  •  Organizar los tests</text>
+<rect x="757.8" y="40" width="67.2" height="25" rx="12.5" fill="#34d399" fill-opacity=".13" stroke="#34d399" stroke-opacity=".7"/>
+<text x="791.4" y="57.0" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="12.50" font-weight="700" fill="#34d399" text-anchor="middle">v6.1.3</text>
+<rect x="14.0" y="101.0" width="825.0" height="243.0" rx="11" fill="#07111f"/>
+<path d="M14.0 141.0 V112.0 a11 11 0 0 1 11 -11 H828.0 a11 11 0 0 1 11 11 V141.0 Z" fill="url(#g0)"/>
+<path d="M14.0 141.0 H839.0" stroke="#ff914d" stroke-opacity=".5"/>
+<rect x="14.0" y="101.0" width="825.0" height="243.0" rx="11" fill="none" stroke="#ff914d" stroke-opacity=".7" stroke-width="1.2"/>
+<g transform="translate(27.0,111.5) scale(.8)" fill="none" stroke="#ff914d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2" />
+  <line x1="3" y1="9" x2="21" y2="9" />
+  <line x1="9" y1="21" x2="9" y2="9" /></g>
+<text x="56.0" y="126.4" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#ff914d">ORGANIZAR</text>
+<text x="27.0" y="166.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ff914d">›</text>
+<text x="43.0" y="166.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">@BeforeEach</text>
+<text x="214.2" y="166.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Antes de cada test</text>
+<text x="27.0" y="193.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ff914d">›</text>
+<text x="43.0" y="193.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">@AfterEach</text>
+<text x="214.2" y="193.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Después, aunque falle</text>
+<text x="27.0" y="220.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ff914d">›</text>
+<text x="43.0" y="220.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">@BeforeAll static</text>
+<text x="214.2" y="220.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Una vez, al empezar</text>
+<text x="27.0" y="247.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ff914d">›</text>
+<text x="43.0" y="247.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">@AfterAll static</text>
+<text x="214.2" y="247.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Una vez, al acabar</text>
+<text x="27.0" y="274.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ff914d">›</text>
+<text x="43.0" y="274.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">@DisplayName("…")</text>
+<text x="214.2" y="274.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Nombre en el informe</text>
+<text x="27.0" y="301.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ff914d">›</text>
+<text x="43.0" y="301.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">ReplaceUnderscores</text>
+<text x="214.2" y="301.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Quita los guiones bajos</text>
+<text x="27.0" y="328.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ff914d">›</text>
+<text x="43.0" y="328.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">@Nested class …</text>
+<text x="214.2" y="328.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Grupo de tests</text>
+<rect x="14" y="355.0" width="825" height="54" rx="10" fill="#071426" stroke="#385879"/>
+<g transform="translate(28,371.0) scale(.92)" fill="none" stroke="#34d399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" /></g>
+<text x="54.0" y="377.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="12.00" font-weight="700" fill="#34d399">TRUCO</text>
+<text x="116.0" y="377.5" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.40" font-weight="400" fill="#dbe5f2">Las tarjetas con candado se abren al publicarse su capítulo.</text>
+<text x="54.0" y="397.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="12.00" font-weight="700" fill="#8ba1bd">CURSO</text>
+<text x="138.2" y="397.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="11.60" font-weight="400" fill="#a9bdd7">java-cadabra.github.io/cursos/junit</text>
+</svg>

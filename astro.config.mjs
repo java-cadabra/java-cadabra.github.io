@@ -33,6 +33,7 @@ export default defineConfig({
         // Plegados: solo se abre el curso que se está leyendo (src/componentes/Barra.astro)
         { label: "LikeC4", collapsed: true, items: [{ autogenerate: { directory: "cursos/likec4" } }] },
         { label: "ArchUnit", collapsed: true, items: [{ autogenerate: { directory: "cursos/archunit" } }] },
+        { label: "JUnit", collapsed: true, items: [{ autogenerate: { directory: "cursos/junit" } }] },
         { label: "Lombok", collapsed: true, items: [{ autogenerate: { directory: "cursos/lombok" } }] },
         { label: "Micrometer", collapsed: true, items: [{ autogenerate: { directory: "cursos/micrometer" } }] },
       ],

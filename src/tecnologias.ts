@@ -16,7 +16,7 @@ const LOGOS: Record<string, SimpleIcon | string> = {
   gradle: si.siGradle,
   hibernate: si.siHibernate,
   java: si.siOpenjdk,
-  junit: si.siJunit5,
+  junit: "/logos/tecnologias/junit.svg", // el de Simple Icons lleva un 5; este es el oficial (junit.org/logo, CC BY-NC-ND 4.0)
   kafka: si.siApachekafka,
   kubernetes: si.siKubernetes,
   linux: si.siLinux,

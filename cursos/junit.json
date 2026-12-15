@@ -1,0 +1,35 @@
+{
+  "titulo": "Tutorial de JUnit",
+  "tema": "JUnit",
+  "descripcion": "Aprende a escribir tests en Java con JUnit 6, desde el primer test hasta organizarlos en grupos, sobre una aplicación real.",
+  "presentacion": "Un curso práctico de **JUnit 6.1.3**, escrito a partir de su [guía oficial](https://docs.junit.org/6.1.3/). Cada capítulo explica un tema, propone una práctica con su solución y termina con preguntas de repaso.\n\nLas prácticas se hacen sobre [clinica-veterinaria](https://github.com/vicente-priego-aviles/clinica-veterinaria-tutoriales): una aplicación pequeña de Spring Boot con arquitectura hexagonal y pocos tests. En cada capítulo escribes algunos de los que faltan. Para hacerlas, clona el repositorio y crea tu rama desde la etiqueta `base-1`: `git switch -c tutorial/junit base-1`.\n\nLos capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador» aún no están revisados. Lo que se ve en ellos se recoge en la [chuleta](/cursos/junit/chuleta/).",
+  "borradores": true,
+  "correccion": "Ejecuta `./mvnw test`: tus tests tienen que estar en verde. Un test en verde no demuestra que compruebe algo: rompe a propósito lo que mira cada uno (un nombre que sale en mayúsculas, una fecha equivocada…), comprueba que falla y deshaz el cambio. Después, compara con la solución.",
+  "cambios": {
+    "01": [
+      [
+        "Abre `~/Proyectos/clinica-veterinaria-junit`. Ya está en la rama `tutorial/junit`.",
+        "Clona [clinica-veterinaria](https://github.com/vicente-priego-aviles/clinica-veterinaria-tutoriales), ábrelo y crea tu rama desde la etiqueta `base-1`: `git switch -c tutorial/junit base-1`."
+      ],
+      [
+        "> [!info] Qué hace el corrector\n> Pasa tus tests con el código bueno y después los repite con errores puestos a propósito en una copia: el nombre en mayúsculas, la especie siempre `PERRO`… En cada caso tiene que fallar el test que toca. Tu proyecto no se toca.\n\n",
+        ""
+      ]
+    ]
+  },
+  "cambios_svg": [
+    [
+      ">ACTUALIZAR<",
+      ">CURSO<"
+    ],
+    [
+      "Aquí solo sale lo estudiado: las tarjetas con candado se abren al estudiar su capítulo.",
+      "Las tarjetas con candado se abren al publicarse su capítulo."
+    ],
+    [
+      "estudio: estudiado → python3 -I herramientas/tutorial.py junit",
+      "java-cadabra.github.io/cursos/junit"
+    ]
+  ],
+  "licencia": "Este curso adapta la [guía oficial de JUnit](https://docs.junit.org/6.1.3/), con su [licencia EPL-2.0](/licencias/junit.txt); el código fuente de este curso está en el [repositorio de la web](https://github.com/java-cadabra/java-cadabra.github.io). No es un curso oficial ni tiene relación con el proyecto JUnit. El [logo de JUnit](https://junit.org/logo/) es del equipo de JUnit, con licencia [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)."
+}
