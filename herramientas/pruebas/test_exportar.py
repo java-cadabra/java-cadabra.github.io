@@ -60,6 +60,14 @@ class Articulos(unittest.TestCase):
                     self.exportar()
         self.assertFalse((self.web / "src").exists(), "no debe escribir nada si falla")
 
+    def test_corchetes_dobles_en_el_codigo(self):
+        self.nota("Uno", "`[[a.b]]` y\n\n```c4\ndescription 'Usa [[pasarela]]'\n```")
+        self.assertIn("[[pasarela]]", self.exportar()["uno"])
+
+    def test_corchetes_dobles_fuera_del_codigo(self):
+        with self.assertRaises(exportar.ErrorExportacion):
+            exportar.preparar({"a.md": "texto [[sin convertir]]"}, exportar.Imagenes("img"))
+
     def test_quita_los_comentarios(self):
         self.nota("Uno", "antes %%secreto%% después\n\n%%\notro\n\nsecreto\n%%\nfin")
         self.assertNotIn("secreto", self.exportar()["uno"])
@@ -204,6 +212,16 @@ class Cursos(unittest.TestCase):
         self.assertIn("```groovy\nimplementation 'x'\n```", uno)
         self.assertIn("- [ ] Compara.", uno)
         self.assertNotIn("practica.py", uno)
+
+    def test_guarda_y_corrige(self):
+        ruta = self.tutorial / "01-uno.md"
+        ruta.write_text(ruta.read_text().replace("- [ ] Corrige la práctica:", "- [ ] Guarda los dos archivos y corrige la práctica:"))
+        self.assertIn("- [ ] Guarda los dos archivos. Compara.", self.exportar()["01-uno"])
+
+    def test_fuentes_de_otro_tema(self):
+        ruta = self.tutorial / "01-uno.md"
+        ruta.write_text(ruta.read_text() + "\n- [Métricas](../../../spring/spring-boot/docs/4/m.md) (nota) · [oficial](https://x.org/m)\n")
+        self.assertIn("- [Métricas](https://x.org/m) (nota)", self.exportar()["01-uno"])
 
 
 if __name__ == "__main__":

@@ -31,7 +31,7 @@ IMAGENES = {".png", ".jpg", ".jpeg", ".webp", ".gif", ".svg", ".avif"}
 # Si algo de esto aparece en lo exportado, no se publica.
 PRIVADO = re.compile(
     r"/home/\w+|~/(?:Vaults|Proyectos|IdeaProjects)"
-    r"|\]\(\.\./docs/|\[\[|%%|gh[pousr]_[A-Za-z0-9]{20,}|github_pat_\w+|-----BEGIN [A-Z ]*PRIVATE KEY")
+    r"|\]\(\.\./docs/|%%|gh[pousr]_[A-Za-z0-9]{20,}|github_pat_\w+|-----BEGIN [A-Z ]*PRIVATE KEY")
 TIPOS = {  # tipo de aviso de Obsidian -> clase y título por defecto
     "abstract": ("resumen", "Resumen"), "summary": ("resumen", "Resumen"), "tldr": ("resumen", "Resumen"),
     "info": ("info", "Información"), "note": ("info", "Nota"), "todo": ("info", "Pendiente"),
@@ -43,6 +43,17 @@ TIPOS = {  # tipo de aviso de Obsidian -> clase y título por defecto
     "question": ("pregunta", "Pregunta"), "faq": ("pregunta", "Pregunta"), "help": ("pregunta", "Pregunta"),
     "example": ("ejemplo", "Ejemplo"), "quote": ("cita", "Cita"), "cite": ("cita", "Cita"),
 }
+
+
+# Un enlace de Obsidian sin convertir. Dentro del código es texto (los enlaces de LikeC4 se escriben así).
+WIKI = re.compile(r"\[\[")
+
+
+def sin_codigo(texto):
+    """El texto con el código vaciado, sin cambiar los números de línea."""
+    texto = re.sub(r"^(\s*)(`{3,}|~{3,}).*?^\1\2\s*$", lambda m: "\n" * m[0].count("\n"), texto, flags=re.S | re.M)
+    texto = re.sub(r"<code>.*?</code>", "", texto)     # el de los títulos de los avisos
+    return re.sub(r"(`+)(?!`).+?(?<!`)\1(?!`)", "", texto)
 
 
 class ErrorExportacion(Exception):
@@ -326,6 +337,7 @@ def preparar(paginas, imagenes):
         texto = re.sub(r"\x00IMG:(.*?)\x00", lambda m: "/" + destinos[Path(m[1])], texto)
         texto = re.sub(r"\n{3,}", "\n\n", texto).strip() + "\n"
         fallos += [f"{ruta}:{n}: {x[0]}" for n, l in enumerate(texto.split("\n"), 1) for x in PRIVADO.finditer(l)]
+        fallos += [f"{ruta}:{n}: {x[0]}" for n, l in enumerate(sin_codigo(texto).split("\n"), 1) for x in WIKI.finditer(l)]
         listas[ruta] = texto
     copias = {ruta: imagenes.contenido(origen) for origen, ruta in destinos.items()}
     for ruta, datos in copias.items():
@@ -455,14 +467,16 @@ def capitulo(cuerpo, regla, nombre, correccion):
         cuerpo = cuerpo.replace(antes, despues)
     cuerpo = re.sub(r"^# .+\n", "", cuerpo, count=1, flags=re.M)
     cuerpo = re.sub(r"\n---\n\n\[Índice del tutorial\].*\Z", "\n", cuerpo, flags=re.S)
+    # «Corrige la práctica» o «Guarda los archivos y corrige la práctica»: se queda lo de guardar
     cuerpo, n = re.subn(
-        r"^- \[[ x]\] Corrige la práctica.*?(?=^- \[|^>|^#)",
-        lambda _: f"- [ ] {correccion}\n",
+        r"^- \[[ x]\] (?:(Guarda[^\n.]*?) y c|C)orrige la práctica.*?(?=^- \[|^>|^#)",
+        lambda m: f"- [ ] {m[1] + '. ' if m[1] else ''}{correccion}\n",
         cuerpo, flags=re.S | re.M)
     if n != 1:
         raise ErrorExportacion(f"{nombre}: no encuentro el paso «Corrige la práctica»")
     # Fuentes: «[Página](../docs/…) (nota) · [oficial](url)» → «[Página](url) (nota)»
-    cuerpo = re.sub(r"\[([^\]]+)\]\(\.\./docs/[^)]+\)(.*?) · \[oficial\]\(([^)]+)\)", r"[\1](\3)\2", cuerpo)
+    # (también la traducción de otro tema: ../../../spring/spring-boot/docs/…)
+    cuerpo = re.sub(r"\[([^\]]+)\]\((?:\.\./)+(?:[\w-]+/)*docs/[^)]+\)(.*?) · \[oficial\]\(([^)]+)\)", r"[\1](\3)\2", cuerpo)
     # La columna Tarjeta es un identificador interno de la chuleta
     return re.sub(r"(^\| )Tarjeta \| (Entrada .*?\n)\|---(\|.*?\n)((?:\|.*\n?)+)", lambda m:
                   m[1] + m[2] + m[3] + re.sub(r"^\| [\w-]+ \| ", "| ", m[4], flags=re.M), cuerpo, flags=re.M)
