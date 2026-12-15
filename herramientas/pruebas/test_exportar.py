@@ -105,5 +105,106 @@ class Articulos(unittest.TestCase):
                          {"uno/a.png", "_comunes/b.png", "suelta.png"})
 
 
+CAPITULO = """---
+title: {titulo}
+description: Prueba
+capitulo: {n}
+estudio: {estudio}
+---
+
+# {titulo}
+
+Texto.
+
+<!-- pestañas: build-tool -->
+~~~tabs
+
+tab: Maven (pom.xml)
+<!-- pestaña: maven -->
+
+```xml
+<dependency/>
+```
+
+tab: Gradle
+<!-- pestaña: gradle -->
+
+```groovy
+implementation 'x'
+```
+~~~
+
+- [ ] Corrige la práctica:
+
+  ```bash
+  practica.py x comprobar {n}
+  ```
+
+- [ ] Guarda el resultado.
+"""
+
+
+class Cursos(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.tutorial, self.web = Path(tmp.name) / "tutorial", Path(tmp.name) / "web"
+        (self.tutorial / "_img").mkdir(parents=True)
+        (self.web / "cursos").mkdir(parents=True)
+        (self.web / "public/licencias").mkdir(parents=True)
+        (self.web / "public/licencias/x.txt").write_text("MIT")
+        original = exportar.WEB
+        exportar.WEB = self.web
+        self.addCleanup(setattr, exportar, "WEB", original)
+        for n, titulo, estudio in ((1, "Uno", "estudiado"), (2, "Dos", "para-estudiar")):
+            (self.tutorial / f"0{n}-{titulo.lower()}.md").write_text(
+                CAPITULO.format(n=n, titulo=titulo, estudio=estudio), encoding="utf-8")
+        (self.tutorial / "_img/02-chuleta.svg").write_text("<svg/>")
+        (self.tutorial / "index.md").write_text(
+            "# X\n\n## Parte 1 · Todo\n\n| N.º | Capítulo | Qué se aprende | Estado |\n|---|---|---|---|\n"
+            "| 01 | [Uno](01-uno.md) | a | x |\n| 02 | [Dos](02-dos.md) | b | x |\n| 03 | Tres | c | x |\n",
+            encoding="utf-8")
+        (self.tutorial / "chuleta.md").write_text(
+            "# Chuleta\n\n> [!note] Todavía vacía\n> Aún no hay ningún capítulo marcado como estudiado.\n",
+            encoding="utf-8")
+
+    def exportar(self, **conf):
+        conf = {"titulo": "Curso X", "tema": "X", "descripcion": "d", "presentacion": "p", "correccion": "Compara.",
+                "cambios": {}, "licencia": "MIT", **conf}
+        (self.web / "cursos/x.json").write_text(exportar.json.dumps(conf), encoding="utf-8")
+        with contextlib.redirect_stdout(io.StringIO()):
+            exportar.curso("x", self.tutorial)
+        docs = self.web / "src/content/docs/cursos/x"
+        return {p.stem: p.read_text(encoding="utf-8") for p in docs.glob("*.md")}
+
+    def test_sin_borradores_solo_sale_lo_estudiado(self):
+        paginas = self.exportar()
+        self.assertEqual(set(paginas), {"index", "chuleta", "01-uno"})
+        self.assertIn("Dos <small>próximamente</small>", paginas["index"])
+        self.assertNotIn("Capítulos en borrador", paginas["chuleta"])
+
+    def test_con_borradores_salen_avisados(self):
+        paginas = self.exportar(borradores=True)
+        self.assertEqual(set(paginas), {"index", "chuleta", "01-uno", "02-dos"})
+        self.assertIn("Capítulo en borrador", paginas["02-dos"])
+        self.assertIn('"badge": {"text": "Borrador"', paginas["02-dos"])
+        self.assertNotIn("Capítulo en borrador", paginas["01-uno"])
+        self.assertIn("[Dos](/cursos/x/02-dos/) <small>borrador</small>", paginas["index"])
+        self.assertIn("Tres <small>próximamente</small>", paginas["index"])
+        self.assertIn("[02 · Dos](/cursos/x/02-dos/)", paginas["chuleta"])
+        self.assertIn("/img/cursos/x/", paginas["chuleta"])
+        self.assertNotIn("Todavía vacía", paginas["chuleta"])
+
+    def test_pestanas_como_apartados(self):
+        uno = self.exportar()["01-uno"]
+        self.assertNotIn("~~~", uno)
+        self.assertNotIn("pestaña", uno)
+        self.assertIn('<p class="pestana-titulo">Maven (pom.xml)</p>', uno)
+        self.assertIn('<p class="pestana-titulo">Gradle</p>', uno)
+        self.assertIn("```groovy\nimplementation 'x'\n```", uno)
+        self.assertIn("- [ ] Compara.", uno)
+        self.assertNotIn("practica.py", uno)
+
+
 if __name__ == "__main__":
     unittest.main()

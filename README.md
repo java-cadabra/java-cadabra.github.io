@@ -24,7 +24,7 @@ El contenido no se edita aquí: se edita el original y se vuelve a exportar.
 | Contenido | Original | Sale si |
 |---|---|---|
 | Artículos | una bóveda de Obsidian | `estado: publicado` |
-| Cursos | la carpeta del tutorial; sus ajustes, en `cursos/<curso>.json` | `estudio: estudiado` en el capítulo |
+| Cursos | la carpeta del tutorial; sus ajustes, en `cursos/<curso>.json` | `estudio: estudiado` en el capítulo; con `"borradores": true` en el JSON, también los demás capítulos escritos, con un aviso de borrador |
 
 Los originales no son públicos. Para exportar hace falta un `origenes.local.json` en la raíz, que no se versiona:
 
@@ -35,6 +35,8 @@ Los originales no son públicos. Para exportar hace falta un `origenes.local.jso
   "vetados": ["texto que nunca debe salir"]
 }
 ```
+
+En los cursos, las pestañas del original (`~~~tabs`, como Maven y Gradle) salen como apartados seguidos, cada uno con su título. En un curso con borradores, la chuleta añade la imagen de cada capítulo en borrador, porque la del original solo recoge lo estudiado.
 
 Carpetas generadas, que se borran y se rehacen al exportar: `src/content/blog`, `src/content/docs/cursos/<curso>`, `public/img/blog` y `public/img/cursos/<curso>`.
 

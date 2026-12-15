@@ -98,6 +98,10 @@ a.icono::before { content: ""; flex: none; width: 1.1em; height: 1.1em; backgrou
 .aviso.ojo { --tono: var(--naranja); }
 .aviso.peligro { --tono: var(--sl-color-red); }
 .aviso.pregunta, .aviso.cita { --tono: var(--sl-color-gray-3); }
+/* Pestañas del original (Maven, Gradle…): salen como apartados seguidos, cada uno con su título */
+.pestanas { margin: 1.25rem 0; padding-left: 1rem; border-left: 2px solid var(--sl-color-gray-5); }
+.pestanas > .pestana-titulo { margin: 1rem 0 .5rem; font-weight: 600; color: var(--sl-color-white); }
+.pestanas > .pestana-titulo:first-child { margin-top: 0; }
 
 /* ── Imágenes: centradas y con su pie en cursiva ── */
 .sl-markdown-content :not(.not-content) > img, .sl-markdown-content > img { display: block; margin-inline: auto; max-width: 100%; height: auto; border-radius: .35rem; }

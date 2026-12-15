@@ -7,7 +7,8 @@ originales, salvo ordenar-imagenes, que solo mueve imágenes dentro de la carpet
 Uso (desde cualquier carpeta):
   python3 -I herramientas/exportar.py todo [--borradores]        artículos y cursos
   python3 -I herramientas/exportar.py articulos [--borradores]   solo artículos (estado: publicado)
-  python3 -I herramientas/exportar.py curso likec4               solo un curso (capítulos con estudio: estudiado)
+  python3 -I herramientas/exportar.py curso likec4               solo un curso (capítulos con estudio: estudiado;
+                                                                 con "borradores" en su JSON, también los demás, avisados)
   python3 -I herramientas/exportar.py ordenar-imagenes [--aplicar]
 
 Las rutas de los originales y los nombres que no pueden salir están en origenes.local.json, que no se versiona (ver README).
@@ -198,6 +199,9 @@ class Conversor:
         i = 0
         while i < len(lineas):
             linea = lineas[i]
+            if re.fullmatch(r"\s*<!-- /?pestañas?: [^>]*-->\s*", linea):   # marcas internas de las pestañas
+                i += 1
+                continue
             if linea.startswith(">"):
                 cita.append(linea)
                 i += 1
@@ -208,7 +212,10 @@ class Conversor:
                 fin = i + 1
                 while fin < len(lineas) and not re.match(rf"\s*{re.escape(valla[2])}\s*$", lineas[fin]):
                     fin += 1
-                salida.append(self.codigo(valla[3], lineas[i:fin + 1]))
+                if valla[3] == "tabs":
+                    salida.append(self.pestanas(lineas[i + 1:fin]))
+                else:
+                    salida.append(self.codigo(valla[3], lineas[i:fin + 1]))
                 i = fin + 1
                 continue
             prosa.append(linea)
@@ -223,6 +230,21 @@ class Conversor:
         if lenguaje == "mermaid":
             return f'<pre class="mermaid">{html.escape(chr(10).join(lineas[1:-1]))}</pre>\n'
         return "\n".join(lineas)
+
+    def pestanas(self, lineas):
+        """Las pestañas de Obsidian (~~~tabs con líneas «tab: Título») salen como apartados seguidos."""
+        partes, actual = [], None
+        for linea in lineas:
+            if t := re.fullmatch(r"tab: (.+)", linea.strip()):
+                actual = [t[1].strip(), []]
+                partes.append(actual)
+            elif actual:
+                actual[1].append(linea)
+        if not partes:
+            raise ErrorExportacion(f"{self.pagina}: un bloque tabs sin ninguna línea «tab:»")
+        cuerpo = "\n".join(f'<p class="pestana-titulo">{en_linea(t)}</p>\n\n{self.convertir(chr(10).join(c)).strip()}\n'
+                           for t, c in partes)
+        return f'<div class="pestanas">\n\n{cuerpo}\n</div>\n'
 
     def cita(self, lineas):
         m = re.match(r"\[!([\w-]+)\]([-+]?)\s*(.*)", lineas[0])
@@ -446,15 +468,22 @@ def capitulo(cuerpo, regla, nombre, correccion):
                   m[1] + m[2] + m[3] + re.sub(r"^\| [\w-]+ \| ", "| ", m[4], flags=re.M), cuerpo, flags=re.M)
 
 
-def curso(nombre):
+BORRADOR = ('<div class="aviso ojo">\n<p class="aviso-titulo">Capítulo en borrador</p>\n\n'
+            "Todavía no está revisado: puede tener errores y cambiar.\n\n</div>\n\n")
+
+
+def curso(nombre, origen=None):
     conf = json.loads((WEB / "cursos" / f"{nombre}.json").read_text(encoding="utf-8"))
-    origen = Path(locales()["cursos"][nombre]).expanduser()
+    origen = Path(origen or locales()["cursos"][nombre]).expanduser()
     base, docs = f"/cursos/{nombre}", f"src/content/docs/cursos/{nombre}"
-    capitulos = {}
+    capitulos, borradores = {}, set()
     for ruta in sorted(origen.glob("[0-9][0-9]-*.md")):
         props, cuerpo = leer_nota(ruta)
         if props.get("estudio") == "estudiado":
             capitulos[ruta.stem] = (props, cuerpo)
+        elif conf.get("borradores"):
+            capitulos[ruta.stem] = (props, cuerpo)
+            borradores.add(ruta.stem)
     if not capitulos:
         raise ErrorExportacion(f"{nombre}: ningún capítulo tiene estudio: estudiado")
 
@@ -476,11 +505,14 @@ def curso(nombre):
 
     for pagina, (props, cuerpo) in capitulos.items():
         n = int(props["capitulo"])
+        lateral = {"order": n, "label": f"{n:02d} · {props['title']}"}
+        if pagina in borradores:
+            lateral["badge"] = {"text": "Borrador", "variant": "caution"}
         paginas[f"{docs}/{pagina}.md"] = frontmatter({
-            "title": props["title"], "description": props["description"],
-            "sidebar": {"order": n, "label": f"{n:02d} · {props['title']}"},
+            "title": props["title"], "description": props["description"], "sidebar": lateral,
             "lastUpdated": props.get("updated") or None,
-        }).replace("lastUpdated: null\n", "") + convertir(pagina, capitulo(cuerpo, conf["cambios"].get(f"{n:02d}", []), pagina, conf["correccion"]))
+        }).replace("lastUpdated: null\n", "") + (BORRADOR if pagina in borradores else "") + convertir(
+            pagina, capitulo(cuerpo, conf["cambios"].get(f"{n:02d}", []), pagina, conf["correccion"]))
 
     # Portada: la tabla de capítulos sale del índice del original, sin lo interno
     _, indice = leer_nota(origen / "index.md")
@@ -491,6 +523,8 @@ def curso(nombre):
             titulo = re.sub(r"\[(.+?)\]\(.+?\)", r"\1", titulo)
             pagina = next((p for p in capitulos if p.startswith(num + "-")), None)
             celda = f"[{titulo}]({base}/{pagina}/)" if pagina else f"{titulo} <small>próximamente</small>"
+            if pagina in borradores:
+                celda += " <small>borrador</small>"
             cuerpo.append(f"| {num} | {celda} | {aprende} |")
         cuerpo.append("")
     if not (WEB / "public/licencias" / f"{nombre}.txt").is_file():
@@ -502,10 +536,24 @@ def curso(nombre):
 
     _, chuleta = leer_nota(origen / "chuleta.md")
     chuleta = re.sub(r"^(?:# |Generada por |Capítulos estudiados: |La hoja \d).*\n", "", chuleta, flags=re.M)
+    vacia = "> [!note] Todavía vacía" in chuleta
+    chuleta = re.sub(r"^> \[!note\] Todavía vacía\n(?:>.*\n?)*", "", chuleta, flags=re.M)
+    entrada = "La sintaxis de los capítulos publicados. Crece con cada capítulo nuevo.\n\n"
+    if borradores:
+        # La chuleta del original solo recoge lo estudiado: lo demás va aparte, con la imagen de cada capítulo
+        entrada = ("Todavía no hay capítulos revisados: aquí está la sintaxis de cada capítulo en borrador.\n\n" if vacia
+                   else "La sintaxis de los capítulos revisados. Debajo, la de los que siguen en borrador.\n\n")
+        chuleta += "\n## Capítulos en borrador\n\n" if not vacia else "\n"
+        for pagina in sorted(borradores):
+            props = capitulos[pagina][0]
+            n = int(props["capitulo"])
+            chuleta += f"### [{n:02d} · {props['title']}]({pagina}.md)\n\n"
+            if (origen / "_img" / f"{n:02d}-chuleta.svg").is_file():
+                chuleta += f"![Chuleta del capítulo {n:02d}](_img/{n:02d}-chuleta.svg)\n\n"
     paginas[f"{docs}/chuleta.md"] = frontmatter({
         "title": f"Chuleta de {conf['tema']}", "description": f"La sintaxis de {conf['tema']} vista hasta ahora en el curso.",
         "sidebar": {"order": 99, "label": "Chuleta", "attrs": {"class": "icono icono-chuleta"}}}) + convertir(
-            "chuleta", "La sintaxis de los capítulos publicados. Crece con cada capítulo nuevo.\n\n" + chuleta)
+            "chuleta", entrada + chuleta)
 
     listas, destinos = preparar(paginas, imagenes)
     escribir([docs, f"public/img/cursos/{nombre}"], listas, destinos)
