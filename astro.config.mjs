@@ -34,7 +34,14 @@ export default defineConfig({
         { label: "LikeC4", collapsed: true, items: [{ autogenerate: { directory: "cursos/likec4" } }] },
         { label: "ArchUnit", collapsed: true, items: [{ autogenerate: { directory: "cursos/archunit" } }] },
       ],
-      head: [{ tag: "link", attrs: { rel: "alternate", type: "application/rss+xml", title: "Blog de JavaCadabra", href: "/rss.xml" } }],
+      head: [
+        { tag: "link", attrs: { rel: "alternate", type: "application/rss+xml", title: "Blog de JavaCadabra", href: "/rss.xml" } },
+        // La imagen al compartir cualquier página; los artículos con cabecera ponen la suya (src/pages/blog/[id].astro)
+        { tag: "meta", attrs: { property: "og:image", content: "https://java-cadabra.github.io/compartir-es.png" } },
+        { tag: "meta", attrs: { property: "og:image:width", content: "1280" } },
+        { tag: "meta", attrs: { property: "og:image:height", content: "640" } },
+        { tag: "meta", attrs: { property: "og:image:alt", content: "JavaCadabra" } },
+      ],
     }),
   ],
 });

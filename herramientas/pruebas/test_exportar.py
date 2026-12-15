@@ -70,6 +70,19 @@ class Articulos(unittest.TestCase):
         self.assertNotIn("<mark>", uno)
         self.assertIn("// [x](y.md)", uno)
 
+    def test_cabecera(self):
+        texto = CABECERA.format("publicado", "Uno").replace("estado:", "cabecera: portada.svg\nestado:")
+        (self.notas / "Uno.md").write_text(texto + "Hola", encoding="utf-8")
+        (self.notas / "_img/uno").mkdir()
+        (self.notas / "_img/uno/portada.svg").write_text('<svg viewBox="0 0 2 1"/>', encoding="utf-8")
+        with self.assertRaises(exportar.ErrorExportacion, msg="sin PNG no hay imagen para compartir"):
+            self.exportar()
+        self.imagen("uno/portada.png")
+        uno = self.exportar()["uno"]
+        self.assertIn('cabecera: "/img/blog/uno/portada.svg"', uno)
+        self.assertIn('compartir: "/img/blog/uno/portada.png"', uno)
+        self.assertTrue((self.web / "public/img/blog/uno/portada.png").is_file())
+
     def test_reparto_de_imagenes(self):
         self.imagen("uno/a.png")
         self.imagen("_comunes/logo.png")

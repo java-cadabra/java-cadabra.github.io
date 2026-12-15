@@ -94,7 +94,12 @@ def frontmatter(datos):
     # JSON es YAML válido: así no hay que preocuparse por comillas ni dos puntos
     # (las fechas van sin comillas: entre comillas, Astro las toma como texto)
     def valor(v):
-        return v if isinstance(v, str) and re.fullmatch(r"\d{4}-\d\d-\d\d", v) else json.dumps(v, ensure_ascii=False)
+        if not isinstance(v, str):
+            return json.dumps(v, ensure_ascii=False)
+        if re.fullmatch(r"\d{4}-\d\d-\d\d", v):
+            return v
+        # Las marcas de imagen llevan \\x00, que json escaparía, y preparar() las busca tal cual
+        return '"' + "\x00".join(json.dumps(p, ensure_ascii=False)[1:-1] for p in v.split("\x00")) + '"'
 
     return "---\n" + "".join(f"{k}: {valor(v)}\n" for k, v in datos.items()) + "---\n\n"
 
@@ -371,10 +376,15 @@ def articulos(borradores=False, carpeta=None):
         titulo = re.search(r"^# (.+)$", cuerpo, re.M)
         cuerpo = re.sub(r"^# .+\n", "", cuerpo, count=1, flags=re.M)
         conversor = Conversor(s, imagenes, lambda d, s=s: buscar_imagen(carpeta, s, d), enlace_web, nota)
+        portada = {}
+        if props.get("cabecera"):
+            # La de la página y, para compartir el enlace, un PNG con el mismo nombre: las redes no admiten SVG
+            cabecera = buscar_imagen(carpeta, s, props["cabecera"])
+            portada = {"cabecera": imagenes.usar(cabecera, s), "compartir": imagenes.usar(cabecera.with_suffix(".png"), s)}
         paginas[f"src/content/blog/{s}.md"] = frontmatter({
             "titulo": titulo[1] if titulo else nombre, "descripcion": props["descripcion"], "fecha": props["fecha"],
             "etiquetas": [t for t in props.get("tags", []) if t != "blog"],
-            "borrador": props["estado"] != "publicado",
+            "borrador": props["estado"] != "publicado", **portada,
         }) + conversor.convertir(cuerpo)
     listas, destinos = preparar(paginas, imagenes)
     escribir(["src/content/blog", "public/img/blog"], listas, destinos)

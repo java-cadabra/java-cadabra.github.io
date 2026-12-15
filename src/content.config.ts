@@ -14,6 +14,8 @@ export const collections = {
       fecha: z.coerce.date(),
       etiquetas: z.array(z.string()).default([]),
       borrador: z.boolean().default(false),
+      cabecera: z.string().optional(),
+      compartir: z.string().optional(), // la cabecera en PNG, para las redes
     }),
   }),
 };

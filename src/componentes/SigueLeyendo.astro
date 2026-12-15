@@ -1,0 +1,26 @@
+---
+// El final de un artículo: otro artículo, el curso de su tecnología y el RSS.
+import type { CollectionEntry } from "astro:content";
+import { cursos } from "../cursos";
+import { articulosPorFecha } from "../fechas";
+import Personaje from "./Personaje.astro";
+interface Props { articulo: CollectionEntry<"blog"> }
+const { id, data: { etiquetas } } = Astro.props.articulo;
+
+// El más reciente que comparta más etiquetas
+const comunes = (otro: CollectionEntry<"blog">) => otro.data.etiquetas.filter((e) => etiquetas.includes(e)).length;
+const otro = (await articulosPorFecha()).filter((a) => a.id !== id).sort((a, b) => comunes(b) - comunes(a))[0];
+const curso = cursos.find(({ icono }) => etiquetas.includes(icono));
+---
+
+<aside class="sigue not-content" aria-labelledby="sigue">
+  <Personaje postura="saluda" alto={150} />
+  <div>
+    <h2 id="sigue">Sigue leyendo</h2>
+    <ul>
+      {otro && <li><span>Otro artículo</span> <a href={`/blog/${otro.id}/`}>{otro.data.titulo}</a></li>}
+      {curso && <li><span>Para practicar</span> <a href={curso.href}>{curso.titulo}</a></li>}
+      <li><span>Para no perderte el próximo</span> <a href="/rss.xml">Suscríbete por RSS</a></li>
+    </ul>
+  </div>
+</aside>

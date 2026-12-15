@@ -1,9 +1,13 @@
 ---
 import StarlightPage from "@astrojs/starlight/components/StarlightPage.astro";
 import Cursos from "../componentes/Cursos.astro";
+import Personaje from "../componentes/Personaje.astro";
 ---
 
 <StarlightPage frontmatter={{ title: "Cursos", template: "splash", tableOfContents: false, description: "Cursos prácticos en español sobre Java y arquitectura." }}>
-  <p>Cursos prácticos en español: cada capítulo lleva una práctica con solución y preguntas de repaso.</p>
+  <div class="saludo not-content">
+    <p>Cursos prácticos en español: cada capítulo lleva una práctica con solución y preguntas de repaso.</p>
+    <Personaje postura="clase" alto={200} />
+  </div>
   <Cursos />
 </StarlightPage>

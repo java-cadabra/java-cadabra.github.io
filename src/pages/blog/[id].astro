@@ -2,6 +2,7 @@
 import { render } from "astro:content";
 import StarlightPage from "@astrojs/starlight/components/StarlightPage.astro";
 import Logo from "../../componentes/Logo.astro";
+import SigueLeyendo from "../../componentes/SigueLeyendo.astro";
 import { articulosPorFecha, fechaLarga } from "../../fechas";
 
 export async function getStaticPaths() {
@@ -10,14 +11,20 @@ export async function getStaticPaths() {
 
 const { articulo } = Astro.props;
 const { Content, headings } = await render(articulo);
-const { titulo, descripcion, fecha, etiquetas, borrador } = articulo.data;
+const { titulo, descripcion, fecha, etiquetas, borrador, cabecera, compartir } = articulo.data;
+const meta = (property: string, content: string) => ({ tag: "meta" as const, attrs: { property, content } });
+const head = compartir
+  ? [meta("og:image", new URL(compartir, Astro.site).href), meta("og:image:width", "1280"), meta("og:image:height", "640"), meta("og:image:alt", titulo)]
+  : [];
 ---
 
-<StarlightPage frontmatter={{ title: titulo, description: descripcion }} headings={headings} hasSidebar={false}>
+<StarlightPage frontmatter={{ title: titulo, description: descripcion, head }} headings={headings} hasSidebar={false}>
+  {cabecera && <img class="cabecera" src={cabecera} alt="" width="1280" height="640" />}
   <p class="datos">
     <time datetime={fecha.toISOString().slice(0, 10)}>{fechaLarga(fecha)}</time>
     {etiquetas.map((e) => <span class="etiqueta"><Logo tecnologia={e} lado={14} />{e}</span>)}
     {borrador && <span class="borrador">Borrador</span>}
   </p>
   <Content />
+  <SigueLeyendo articulo={articulo} />
 </StarlightPage>
