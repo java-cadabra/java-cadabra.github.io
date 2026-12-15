@@ -57,11 +57,13 @@ En los artículos, las imágenes se enlazan solo por su nombre, con texto altern
 
 ### Cabeceras
 
-La propiedad `cabecera` de un artículo es el nombre de un SVG de 1280 × 640, con un PNG del mismo nombre al lado: `cabecera: cabecera-dos-sobres.svg`. El SVG sale en franja en el artículo y entero en la lista del blog; el PNG es la imagen al compartir el enlace. Sin la propiedad, la lista enseña el logo de la tecnología. En la franja solo se ve entre el 9 % y el 75 % de la altura: lo importante del dibujo va ahí.
+La propiedad `cabecera` de un artículo es el nombre de un SVG de 1280 × 640, con un PNG del mismo nombre al lado: `cabecera: cabecera-dos-sobres.svg`. El SVG sale en franja en el artículo y entero en la lista del blog; el PNG es la imagen al compartir el enlace. También sale en la portada. Sin la propiedad, la lista y la portada enseñan el logo de la tecnología, y al compartir sale la imagen general, `compartir-es.png`, como en el resto de páginas. En la franja solo se ve entre el 9 % y el 75 % de la altura: lo importante del dibujo va ahí.
 
 ## El conejo
 
 `src/componentes/Personaje.astro` pone el conejo de cuerpo entero en la postura que se le pida, en claro o en oscuro según el tema. Las posturas están en `public/logos/personaje`; son copias de los logos de la marca, y solo están las que se usan.
+
+`src/componentes/SigueLeyendo.astro` cierra cada artículo con otro que comparta etiquetas, el curso de su tecnología, si lo hay, y el RSS.
 
 ## Idiomas y licencias
 

@@ -59,6 +59,15 @@
 .saludo { display: flex; align-items: flex-end; justify-content: space-between; gap: 1.5rem; }
 .saludo p { align-self: center; margin: 0; }
 .saludo .personaje { flex: none; width: auto; margin: 0 1.5rem -1.3rem 0; }
+/* Un recuadro con un poco de color: el borde de abajo es el suelo donde se apoya el conejo */
+.sigue { display: flex; align-items: flex-end; gap: 2rem; margin-top: 4rem; padding: 0 1.5rem; border: 1px solid var(--sl-color-gray-5); border-bottom: 4px solid var(--naranja); border-radius: .75rem .75rem 0 0; background: var(--sl-color-accent-low); }
+.sigue .personaje { flex: none; width: auto; margin-bottom: -2px; }
+.sigue > div { align-self: center; padding-block: 1rem; }
+.sigue h2 { font-size: var(--sl-text-2xl); }
+.sigue ul { list-style: none; margin: .75rem 0 0; padding: 0; display: grid; gap: .6rem; }
+.sigue li span { display: block; color: var(--sl-color-gray-3); font-size: var(--sl-text-sm); }
+.sigue a { color: var(--sl-color-white); text-decoration-color: var(--naranja); text-underline-offset: .2em; }
+@media (max-width: 40rem) { .sigue { gap: 1rem; } .sigue .personaje { height: 110px !important; } .saludo { flex-direction: column; align-items: stretch; gap: 1rem; } .saludo p { align-self: stretch; } .saludo .personaje { align-self: flex-end; } }
 .datos { display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; }
 .etiqueta { display: inline-flex; align-items: center; gap: .35rem; }
 /* ── Barra lateral: icono en la presentación y la chuleta (Lucide, ISC); los capítulos ya llevan su número ── */

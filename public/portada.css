@@ -85,6 +85,13 @@ article .aclaracion { margin-top: 0; font-size: .9rem; opacity: .85; }
 .ficha .logo { flex: none; padding: .5rem; border-radius: 6px; background: var(--claro); }
 .ficha .logo svg { fill: var(--claro); }
 .ficha .logo img, .ficha .logo svg { display: block; object-fit: contain; }
+/* El borde lila separa el suelo morado del dibujo del fondo de la sección, que es del mismo color */
+.ficha .miniatura { flex: none; width: 8rem; height: auto; border-radius: 6px; box-shadow: 0 0 0 2px #b78fd0; }
+/* Con cabecera: el título y la fecha al lado del dibujo y la descripción debajo, a todo el ancho */
+.con-cabecera { flex-wrap: wrap; align-items: center; }
+.con-cabecera > div { flex: 1; }
+.con-cabecera time { display: block; margin-top: .25rem; }
+.con-cabecera > p { flex-basis: 100%; margin-top: .25rem; }
 .ficha p { margin: .35rem 0 0; }
 .ficha time { font-size: .9rem; opacity: .85; }
 .todos { max-width: 60rem; margin: 1.5rem auto 0; }

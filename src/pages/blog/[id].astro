@@ -2,6 +2,7 @@
 import { render } from "astro:content";
 import StarlightPage from "@astrojs/starlight/components/StarlightPage.astro";
 import Logo from "../../componentes/Logo.astro";
+import SigueLeyendo from "../../componentes/SigueLeyendo.astro";
 import { articulosPorFecha, fechaLarga } from "../../fechas";
 
 export async function getStaticPaths() {
@@ -25,4 +26,5 @@ const head = compartir
     {borrador && <span class="borrador">Borrador</span>}
   </p>
   <Content />
+  <SigueLeyendo articulo={articulo} />
 </StarlightPage>

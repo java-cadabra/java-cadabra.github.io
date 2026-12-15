@@ -91,7 +91,7 @@ const articulos = (await articulosPorFecha()).slice(0, 4);
     </article>
     <article>
       <h4><a href="https://github.com/java-cadabra/sistema-reservas-viaje">sistema-reservas-viaje</a></h4>
-      <p>Reservas de vuelo, hotel y coche orquestadas con Camunda 8, con compensaciones si algo falla. Un proyecto de aprendizaje en marcha, todavía sin tests automáticos.</p>
+      <p>Reservas de vuelo, hotel y coche orquestadas con Camunda 8, con compensaciones si algo falla. Un proyecto de aprendizaje en marcha, con los primeros tests automáticos.</p>
       <ul class="tec"><li>Java 25</li><li>Spring Boot 4.1</li><li>Camunda 8.9</li></ul>
     </article>
   </div>
@@ -112,14 +112,26 @@ const articulos = (await articulosPorFecha()).slice(0, 4);
       <h3>Blog</h3>
       <div class="proyectos">
         {articulos.map(({ id, data }) => (
-          <article class="ficha">
-            <Logo tecnologia={principal(data.etiquetas) ?? ""} lado={28} />
-            <div>
-              <h4><a href={`/blog/${id}/`}>{data.titulo}</a></h4>
-              <time datetime={data.fecha.toISOString().slice(0, 10)}>{fechaLarga(data.fecha)}</time>
+          data.cabecera ? (
+            // Con cabecera: el título y la fecha junto al dibujo y la descripción debajo, a todo el ancho
+            <article class="ficha con-cabecera">
+              <img class="miniatura" src={data.cabecera} alt="" width="1280" height="640" loading="lazy" />
+              <div>
+                <h4><a href={`/blog/${id}/`}>{data.titulo}</a></h4>
+                <time datetime={data.fecha.toISOString().slice(0, 10)}>{fechaLarga(data.fecha)}</time>
+              </div>
               <p>{data.descripcion}</p>
-            </div>
-          </article>
+            </article>
+          ) : (
+            <article class="ficha">
+              <Logo tecnologia={principal(data.etiquetas) ?? ""} lado={28} />
+              <div>
+                <h4><a href={`/blog/${id}/`}>{data.titulo}</a></h4>
+                <time datetime={data.fecha.toISOString().slice(0, 10)}>{fechaLarga(data.fecha)}</time>
+                <p>{data.descripcion}</p>
+              </div>
+            </article>
+          )
         ))}
       </div>
       <p class="todos"><a href="/blog/">Todos los artículos</a></p>
