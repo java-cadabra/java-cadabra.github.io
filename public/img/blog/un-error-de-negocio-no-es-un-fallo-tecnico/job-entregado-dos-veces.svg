@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" width="800" height="640" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', sans-serif" fill="#1f2937">
+<title id="t">El mismo job, entregado dos veces</title>
+<desc id="d">Camunda entrega un job, el worker guarda el cambio y se cae antes de avisar. Camunda vuelve a entregar el job, el worker responde con un error y el proceso cancela un viaje pagado.</desc>
+<defs>
+<marker id="n" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#374151"/></marker>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b91c1c"/></marker>
+</defs>
+<rect x="1" y="1" width="798" height="638" rx="14" fill="#ffffff" stroke="#d1d5db"/>
+<rect x="20" y="96" width="760" height="196" rx="10" fill="#f5f3ff"/>
+<rect x="20" y="334" width="760" height="196" rx="10" fill="#fef2f2"/>
+<line x1="130" y1="78" x2="130" y2="530" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="4 5"/>
+<line x1="400" y1="78" x2="400" y2="530" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="4 5"/>
+<line x1="670" y1="78" x2="670" y2="530" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="4 5"/>
+<rect x="35" y="24" width="190" height="54" rx="10" fill="#4c1d95"/><text x="130" y="47" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">Camunda</text><text x="130" y="67" text-anchor="middle" font-size="13" fill="#ddd6fe">reparte los jobs</text>
+<rect x="305" y="24" width="190" height="54" rx="10" fill="#4c1d95"/><text x="400" y="47" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">Worker</text><text x="400" y="67" text-anchor="middle" font-size="13" fill="#ddd6fe">servicio de clientes</text>
+<rect x="575" y="24" width="190" height="54" rx="10" fill="#4c1d95"/><text x="670" y="47" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">Base de datos</text><text x="670" y="67" text-anchor="middle" font-size="13" fill="#ddd6fe">estado del cliente</text>
+<text x="535" y="118" text-anchor="middle" font-size="14" font-weight="700" fill="#4c1d95">Primera entrega</text>
+<line x1="130" y1="150" x2="396" y2="150" stroke="#374151" stroke-width="2.2" marker-end="url(#n)" /><circle cx="130" cy="150" r="12" fill="#4c1d95"/><text x="130" y="155" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">1</text><text x="265" y="140" text-anchor="middle" font-size="15">job: pasar a ACTIVO</text>
+<line x1="400" y1="200" x2="666" y2="200" stroke="#374151" stroke-width="2.2" marker-end="url(#n)" /><circle cx="400" cy="200" r="12" fill="#4c1d95"/><text x="400" y="205" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">2</text><text x="535" y="190" text-anchor="middle" font-size="15">guarda ACTIVO</text>
+<line x1="400" y1="252" x2="272" y2="252" stroke="#b91c1c" stroke-width="2.2" marker-end="url(#r)" stroke-dasharray="7 5"/><circle cx="400" cy="252" r="12" fill="#b91c1c"/><text x="400" y="257" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">3</text>
+<path d="M246 242l20 20M266 242l-20 20" stroke="#b91c1c" stroke-width="4" stroke-linecap="round"/>
+<text x="418" y="246" font-size="15" fill="#b91c1c">el servicio se cae: el aviso</text><text x="418" y="266" font-size="15" fill="#b91c1c">de «terminado» no llega</text>
+<rect x="270" y="299" width="260" height="28" rx="14" fill="#fff" stroke="#9ca3af"/>
+<text x="400" y="318" text-anchor="middle" font-size="14" fill="#4b5563">pasa el tiempo y nadie contesta</text>
+<text x="535" y="356" text-anchor="middle" font-size="14" font-weight="700" fill="#b91c1c">Segunda entrega</text>
+<line x1="130" y1="388" x2="396" y2="388" stroke="#374151" stroke-width="2.2" marker-end="url(#n)" /><circle cx="130" cy="388" r="12" fill="#4c1d95"/><text x="130" y="393" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">4</text><text x="265" y="378" text-anchor="middle" font-size="15">el mismo job, otra vez</text>
+<line x1="670" y1="438" x2="404" y2="438" stroke="#374151" stroke-width="2.2" marker-end="url(#n)" /><circle cx="670" cy="438" r="12" fill="#4c1d95"/><text x="670" y="443" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">5</text><text x="535" y="428" text-anchor="middle" font-size="15">ya está ACTIVO</text>
+<line x1="400" y1="490" x2="134" y2="490" stroke="#b91c1c" stroke-width="2.2" marker-end="url(#r)" /><circle cx="400" cy="490" r="12" fill="#b91c1c"/><text x="400" y="495" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">6</text><text x="258" y="480" text-anchor="middle" font-size="14" font-weight="600" fill="#b91c1c">ERROR_TRANSICION_INVALIDA</text>
+<rect x="20" y="556" width="760" height="62" rx="10" fill="#b91c1c"/>
+<text x="400" y="583" text-anchor="middle" font-size="16" fill="#fff">El proceso lo toma por un error del pago</text>
+<text x="400" y="605" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">y cancela un viaje que ya estaba pagado</text>
+</svg>
