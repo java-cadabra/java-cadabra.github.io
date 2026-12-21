@@ -1,0 +1,15 @@
+Tutorial de Maven - https://java-cadabra.github.io/cursos/maven/
+
+El texto, los ejemplos y los diagramas de este curso son propios. No reproduce ninguna de sus fuentes: las usa para
+comprobar lo que explica y las enlaza al final de cada capítulo.
+
+Fuentes consultadas, con derechos de sus autores:
+
+- Documentación de Apache Maven (https://maven.apache.org/): Copyright (c) The Apache Software Foundation,
+  licencia Apache-2.0.
+- Documentación de Exec Maven Plugin (https://www.mojohaus.org/exec-maven-plugin/), de MojoHaus.
+
+Los mensajes y las salidas de los ejemplos son de ejecutar Maven 3.10.3 con el JDK 25.
+
+Apache Maven y Maven son marcas de The Apache Software Foundation. El logo es el de Simple Icons (CC0).
+Este curso no es oficial ni tiene relación con The Apache Software Foundation.

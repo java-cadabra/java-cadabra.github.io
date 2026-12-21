@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="938.8" height="212" viewBox="0 0 938.8 212" role="img">
+<title>Dentro del proyecto: src/main/java para el código, src/main/resources para los demás archivos, src/test/java para los tests y target para lo que genera Maven</title>
+
+<rect x="1" y="1" width="936.8" height="210" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+<rect x="24" y="24" width="890.8" height="164" rx="10" fill="#fff" stroke="#64748b" stroke-width="2"/>
+<text x="44" y="54" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="16" font-weight="700" fill="#1e293b" text-anchor="start">inventario/</text>
+<rect x="44" y="70" width="194.7" height="98" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="59" y="98" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15" font-weight="700" fill="#15803d" text-anchor="start">src/main/java</text>
+<text x="59" y="124" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">Tu código.</text>
+<rect x="262.7" y="70" width="194.7" height="98" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="277.7" y="98" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15" font-weight="700" fill="#2563eb" text-anchor="start">src/main/resources</text>
+<text x="277.7" y="124" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">Lo demás que usa</text>
+<text x="277.7" y="148" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">el programa.</text>
+<rect x="481.4" y="70" width="194.7" height="98" rx="8" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+<text x="496.4" y="98" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15" font-weight="700" fill="#6d28d9" text-anchor="start">src/test/java</text>
+<text x="496.4" y="124" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">Los tests.</text>
+<text x="496.4" y="148" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">No van en el JAR.</text>
+<rect x="700.1" y="70" width="194.7" height="98" rx="8" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+<text x="715.1" y="98" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15" font-weight="700" fill="#475569" text-anchor="start">target</text>
+<text x="715.1" y="124" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">Lo que genera</text>
+<text x="715.1" y="148" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">Maven.</text>
+</svg>

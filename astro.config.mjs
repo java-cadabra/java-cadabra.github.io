@@ -37,6 +37,7 @@ export default defineConfig({
         { label: "JUnit", collapsed: true, items: [{ autogenerate: { directory: "cursos/junit" } }] },
         { label: "Java: fundamentos", collapsed: true, items: [{ autogenerate: { directory: "cursos/java-fundamentos" } }] },
         { label: "Lombok", collapsed: true, items: [{ autogenerate: { directory: "cursos/lombok" } }] },
+        { label: "Maven", collapsed: true, items: [{ autogenerate: { directory: "cursos/maven" } }] },
         { label: "Micrometer", collapsed: true, items: [{ autogenerate: { directory: "cursos/micrometer" } }] },
       ],
       head: [

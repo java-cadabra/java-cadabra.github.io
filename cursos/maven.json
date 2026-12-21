@@ -1,0 +1,55 @@
+{
+  "titulo": "Tutorial de Maven",
+  "tema": "Maven",
+  "itinerario": "construccion",
+  "descripcion": "Aprende a crear y construir proyectos Java con Maven 3.10: el pom.xml, el ciclo de vida, las dependencias, los plugins y los proyectos con varios módulos.",
+  "presentacion": "Un curso práctico de **Maven 3.10**, con texto, ejemplos y diagramas propios, contrastado con la [documentación oficial](https://maven.apache.org/guides/). Cada capítulo explica un tema, propone una práctica con su solución y termina con preguntas de repaso.\n\nCada práctica es un proyecto pequeño, y algunos ya vienen rotos: hay que leer lo que dice Maven y arreglarlos. Un script los prepara en una carpeta nueva. Hacen falta el JDK 25, Maven 3.10 y una terminal; en Windows, Git Bash para los scripts.\n\nAvisa de lo que cambia respecto a Maven 3.9, y el último capítulo mira a Maven 4.\n\nLos capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador» aún no están revisados. Lo que se ve en ellos se recoge en la [chuleta](/cursos/maven/chuleta/).",
+  "borradores": true,
+  "practicas": true,
+  "correccion": "Compara tu proyecto, y lo que escribe el programa, con la solución.",
+  "cambios": {
+    "01": [
+      [
+        "Crea la carpeta con `mkdir -p ~/Proyectos/practicas-maven/cap01` y entra en ella.",
+        "Crea una carpeta con `mkdir cap01` y entra en ella."
+      ],
+      [
+        "/home/ana/",
+        "/Users/ana/"
+      ]
+    ],
+    "02": [
+      [
+        "- [ ] Prepara el proyecto (la orden vale desde cualquier carpeta) y entra en `~/Proyectos/practicas-maven/cap02`:\n\n  ```bash\n  python3 -I ~/Proyectos/forja-skills/herramientas/practica.py maven preparar 02\n  ```\n",
+        "- [ ] Descarga el [script que monta el proyecto](https://java-cadabra.github.io/practicas/maven/cap02.sh), échale un vistazo y lánzalo dentro de una carpeta nueva y vacía:\n\n  ```bash\n  curl -fLO https://java-cadabra.github.io/practicas/maven/cap02.sh\n  mkdir cap02 && cd cap02 && bash ../cap02.sh\n  ```\n\n  En Windows, usa Git Bash. Deja el script fuera de `cap02`.\n"
+      ]
+    ],
+    "03": [
+      [
+        "- [ ] Prepara el proyecto (la orden vale desde cualquier carpeta) y entra en `~/Proyectos/practicas-maven/cap03`:\n\n  ```bash\n  python3 -I ~/Proyectos/forja-skills/herramientas/practica.py maven preparar 03\n  ```\n",
+        "- [ ] Descarga el [script que monta el proyecto](https://java-cadabra.github.io/practicas/maven/cap03.sh), échale un vistazo y lánzalo dentro de una carpeta nueva y vacía:\n\n  ```bash\n  curl -fLO https://java-cadabra.github.io/practicas/maven/cap03.sh\n  mkdir cap03 && cd cap03 && bash ../cap03.sh\n  ```\n\n  En Windows, usa Git Bash. Deja el script fuera de `cap03`.\n"
+      ]
+    ],
+    "04": [
+      [
+        "- [ ] Prepara el proyecto (la orden vale desde cualquier carpeta) y entra en `~/Proyectos/practicas-maven/cap04`:\n\n  ```bash\n  python3 -I ~/Proyectos/forja-skills/herramientas/practica.py maven preparar 04\n  ```\n",
+        "- [ ] Descarga el [script que monta el proyecto](https://java-cadabra.github.io/practicas/maven/cap04.sh), échale un vistazo y lánzalo dentro de una carpeta nueva y vacía:\n\n  ```bash\n  curl -fLO https://java-cadabra.github.io/practicas/maven/cap04.sh\n  mkdir cap04 && cd cap04 && bash ../cap04.sh\n  ```\n\n  En Windows, usa Git Bash. Deja el script fuera de `cap04`.\n"
+      ]
+    ]
+  },
+  "cambios_svg": [
+    [
+      ">ACTUALIZAR<",
+      ">CURSO<"
+    ],
+    [
+      "Aquí solo sale lo estudiado: las tarjetas con candado se abren al estudiar su capítulo.",
+      "Las tarjetas con candado se abren al publicarse su capítulo."
+    ],
+    [
+      "estudio: estudiado → python3 -I herramientas/tutorial.py maven",
+      "java-cadabra.github.io/cursos/maven"
+    ]
+  ],
+  "licencia": "El texto, los ejemplos y los diagramas de este curso son propios. Las fuentes de cada capítulo están enlazadas al final y son de sus autores ([detalle](/licencias/maven.txt)). No es un curso oficial ni tiene relación con The Apache Software Foundation. Apache Maven y Maven son marcas de The Apache Software Foundation."
+}

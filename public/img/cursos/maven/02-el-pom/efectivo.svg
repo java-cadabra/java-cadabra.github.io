@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="638.8" height="222" viewBox="0 0 638.8 222" role="img">
+<title>El POM efectivo se forma con los valores del POM de base y los de tu pom.xml, que mandan</title>
+<defs><marker id="p15803d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#15803d"/></marker><marker id="p6d28d9" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6d28d9"/></marker></defs>
+<rect x="1" y="1" width="636.8" height="220" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+<line x1="89.4" y1="82" x2="89.4" y2="198" stroke="#6d28d9" stroke-width="2" stroke-dasharray="4 5" opacity="0.6"/>
+<rect x="24" y="24" width="130.8" height="58" rx="8" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+<text x="89.4" y="49" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="700" fill="#6d28d9" text-anchor="middle">POM de base</text>
+<text x="89.4" y="69" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">viene con Maven</text>
+<line x1="319.4" y1="82" x2="319.4" y2="198" stroke="#15803d" stroke-width="2" stroke-dasharray="4 5" opacity="0.6"/>
+<rect x="254" y="24" width="130.8" height="58" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="319.4" y="49" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="700" fill="#15803d" text-anchor="middle">Tu pom.xml</text>
+<text x="319.4" y="69" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">lo que escribes</text>
+<line x1="549.4" y1="82" x2="549.4" y2="198" stroke="#2563eb" stroke-width="2" stroke-dasharray="4 5" opacity="0.6"/>
+<rect x="484" y="24" width="130.8" height="58" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="549.4" y="49" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="700" fill="#2563eb" text-anchor="middle">POM efectivo</text>
+<text x="549.4" y="69" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">lo que Maven usa</text>
+<line x1="89.4" y1="130" x2="546.4" y2="130" stroke="#6d28d9" stroke-width="2" marker-end="url(#p6d28d9)"/>
+<rect x="233.27" y="105" width="172.26" height="20" fill="#f8fafc"/>
+<text x="319.4" y="120" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="600" fill="#1e293b" text-anchor="middle">valores por defecto</text>
+<line x1="319.4" y1="178" x2="546.4" y2="178" stroke="#15803d" stroke-width="2" marker-end="url(#p15803d)"/>
+<rect x="352.54" y="153" width="163.72" height="20" fill="#f8fafc"/>
+<text x="434.4" y="168" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="600" fill="#1e293b" text-anchor="middle">lo tuyo, que manda</text>
+</svg>

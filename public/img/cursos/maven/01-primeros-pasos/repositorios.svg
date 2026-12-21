@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="672.4" height="222" viewBox="0 0 672.4 222" role="img">
+<title>Maven descarga lo que falta de Maven Central a ~/.m2/repository, y de ahí lo usan todos tus proyectos</title>
+<defs><marker id="p15803d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#15803d"/></marker><marker id="pc2410c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c2410c"/></marker></defs>
+<rect x="1" y="1" width="670.4" height="220" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+<line x1="106.2" y1="82" x2="106.2" y2="198" stroke="#6d28d9" stroke-width="2" stroke-dasharray="4 5" opacity="0.6"/>
+<rect x="24" y="24" width="164.4" height="58" rx="8" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+<text x="106.2" y="49" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="700" fill="#6d28d9" text-anchor="middle">Maven Central</text>
+<text x="106.2" y="69" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">en internet</text>
+<line x1="336.2" y1="82" x2="336.2" y2="198" stroke="#c2410c" stroke-width="2" stroke-dasharray="4 5" opacity="0.6"/>
+<rect x="254" y="24" width="164.4" height="58" rx="8" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+<text x="336.2" y="49" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="700" fill="#c2410c" text-anchor="middle">~/.m2/repository</text>
+<text x="336.2" y="69" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">copia en tu ordenador</text>
+<line x1="566.2" y1="82" x2="566.2" y2="198" stroke="#15803d" stroke-width="2" stroke-dasharray="4 5" opacity="0.6"/>
+<rect x="484" y="24" width="164.4" height="58" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="566.2" y="49" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="700" fill="#15803d" text-anchor="middle">Tus proyectos</text>
+<text x="566.2" y="69" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">todos usan esa copia</text>
+<line x1="106.2" y1="130" x2="333.2" y2="130" stroke="#c2410c" stroke-width="2" marker-end="url(#pc2410c)"/>
+<rect x="160.69" y="105" width="121.02" height="20" fill="#f8fafc"/>
+<text x="221.2" y="120" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="600" fill="#1e293b" text-anchor="middle">solo si falta</text>
+<line x1="336.2" y1="178" x2="563.2" y2="178" stroke="#15803d" stroke-width="2" marker-end="url(#p15803d)"/>
+<rect x="412.04" y="153" width="78.32" height="20" fill="#f8fafc"/>
+<text x="451.2" y="168" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="600" fill="#1e293b" text-anchor="middle">cada vez</text>
+</svg>

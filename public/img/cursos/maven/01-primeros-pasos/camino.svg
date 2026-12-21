@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="675.84" height="270" viewBox="0 0 675.84 270" role="img">
+<title>mvn compile lleva tu código a target/classes, ya compilado. mvn package hace lo mismo y después mete esas clases en un JAR</title>
+<defs><marker id="p2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2563eb"/></marker><marker id="pc2410c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c2410c"/></marker></defs>
+<rect x="1" y="1" width="673.84" height="268" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+<line x1="107.92" y1="82" x2="107.92" y2="246" stroke="#15803d" stroke-width="2" stroke-dasharray="4 5" opacity="0.6"/>
+<rect x="24" y="24" width="167.84" height="58" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="107.92" y="49" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="700" fill="#15803d" text-anchor="middle">Tu proyecto</text>
+<text x="107.92" y="69" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">pom.xml y src/</text>
+<line x1="337.92" y1="82" x2="337.92" y2="246" stroke="#c2410c" stroke-width="2" stroke-dasharray="4 5" opacity="0.6"/>
+<rect x="254" y="24" width="167.84" height="58" rx="8" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+<text x="337.92" y="49" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="700" fill="#c2410c" text-anchor="middle">target/classes</text>
+<text x="337.92" y="69" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">el código compilado</text>
+<line x1="567.92" y1="82" x2="567.92" y2="246" stroke="#2563eb" stroke-width="2" stroke-dasharray="4 5" opacity="0.6"/>
+<rect x="484" y="24" width="167.84" height="58" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="567.92" y="49" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="700" fill="#2563eb" text-anchor="middle">El JAR</text>
+<text x="567.92" y="69" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">un archivo, en target/</text>
+<line x1="107.92" y1="130" x2="334.92" y2="130" stroke="#c2410c" stroke-width="2" marker-end="url(#pc2410c)"/>
+<rect x="170.95" y="105" width="103.94" height="20" fill="#f8fafc"/>
+<text x="222.92" y="120" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="600" fill="#1e293b" text-anchor="middle">mvn compile</text>
+<line x1="107.92" y1="178" x2="334.92" y2="178" stroke="#2563eb" stroke-width="2" marker-end="url(#p2563eb)"/>
+<rect x="170.95" y="153" width="103.94" height="20" fill="#f8fafc"/>
+<text x="222.92" y="168" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="600" fill="#1e293b" text-anchor="middle">mvn package</text>
+<line x1="337.92" y1="226" x2="564.92" y2="226" stroke="#2563eb" stroke-width="2" marker-end="url(#p2563eb)"/>
+<rect x="383.87" y="201" width="138.1" height="20" fill="#f8fafc"/>
+<text x="452.92" y="216" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="600" fill="#1e293b" text-anchor="middle">…y lo empaqueta</text>
+</svg>
