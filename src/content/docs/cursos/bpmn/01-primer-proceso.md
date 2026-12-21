@@ -200,13 +200,13 @@ Que el token las atraviesa sin esperar y la instancia termina enseguida. Camunda
 
 | Entrada | Qué hace |
 |---|---|
-| Círculo fino | Inicio: qué lo arranca |
-| Rectángulo | Tarea: un trabajo |
+| Inicio | Qué lo arranca |
+| Tarea | Un trabajo |
 | Flecha | Qué va después |
-| Círculo grueso | Fin: cómo acaba |
+| Fin | Cómo acaba |
 | Token | Por dónde va |
 | Instancia | Cada vez que se ejecuta |
-| Tarea sin tipo | Camunda pasa de largo |
+| Tarea sin tipo | Camunda no espera |
 
 ## Fuentes
 

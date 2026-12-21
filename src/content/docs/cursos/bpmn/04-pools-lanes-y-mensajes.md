@@ -182,10 +182,10 @@ Porque las flechas suben y bajan, se pierde el camino recto y cambiar el diagram
 | Pool | Un participante |
 | Pool cerrado | No se ve por dentro |
 | Lane | Quién se encarga |
-| Línea continua | Dentro de un pool |
-| Línea discontinua | Mensaje entre pools |
-| Inicio con sobre | Empieza con un mensaje |
-| En Camunda | Lanes: solo dibujo |
+| Secuencia | Dentro de un pool |
+| Mensaje | Entre dos pools |
+| Inicio | Empieza con un mensaje |
+| Camunda ignora | Lanes y flujos de mensaje |
 
 ## Fuentes
 

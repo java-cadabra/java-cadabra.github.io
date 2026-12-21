@@ -20,27 +20,27 @@
   <circle cx="6" cy="18" r="3" />
   <path d="M18 9a9 9 0 0 1-9 9" /></g>
 <text x="56.0" y="126.4" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#ff914d">GATEWAYS</text>
-<text x="27.0" y="166.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ff914d">›</text>
-<text x="43.0" y="166.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">X exclusivo</text>
-<text x="205.4" y="166.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Un solo camino</text>
-<text x="27.0" y="193.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ff914d">›</text>
-<text x="43.0" y="193.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">+ paralelo</text>
-<text x="205.4" y="193.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Todos a la vez</text>
-<text x="27.0" y="220.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ff914d">›</text>
-<text x="43.0" y="220.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">Círculo inclusivo</text>
-<text x="205.4" y="220.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Los que cumplan</text>
-<text x="27.0" y="247.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ff914d">›</text>
-<text x="43.0" y="247.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">Unir con +</text>
-<text x="205.4" y="247.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Espera a todos</text>
-<text x="27.0" y="274.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ff914d">›</text>
-<text x="43.0" y="274.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">Unir con X</text>
-<text x="205.4" y="274.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">No espera a nadie</text>
-<text x="27.0" y="301.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ff914d">›</text>
-<text x="43.0" y="301.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">Separa + y une X</text>
-<text x="205.4" y="301.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Se repite lo de después</text>
-<text x="27.0" y="328.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ff914d">›</text>
-<text x="43.0" y="328.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">Separa X y une +</text>
-<text x="205.4" y="328.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Se queda parado</text>
+<g transform="translate(39.3,150.9) scale(0.88)" color="#ff914d" fill="none" stroke="#ff914d" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M11 2L21 12L11 22L1 12Z"/><path stroke-width="2.4" d="M8 8.6l6 6.8m0 -6.8l-6 6.8"/></g>
+<text x="82.0" y="166.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">Exclusivo</text>
+<text x="226.8" y="166.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Un solo camino</text>
+<g transform="translate(39.3,177.9) scale(0.88)" color="#ff914d" fill="none" stroke="#ff914d" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M11 2L21 12L11 22L1 12Z"/><path stroke-width="2.4" d="M11 7.4v9.2M6.4 12h9.2"/></g>
+<text x="82.0" y="193.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">Paralelo</text>
+<text x="226.8" y="193.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Todos a la vez</text>
+<g transform="translate(39.3,204.9) scale(0.88)" color="#ff914d" fill="none" stroke="#ff914d" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M11 2L21 12L11 22L1 12Z"/><circle cx="11" cy="12" r="4.2" stroke-width="2.2"/></g>
+<text x="82.0" y="220.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">Inclusivo</text>
+<text x="226.8" y="220.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Los que cumplan</text>
+<g transform="translate(27.0,231.9) scale(0.88)" color="#ff914d" fill="none" stroke="#ff914d" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M1 3H15.5L24 8.2M1 21H15.5L24 15.8"/><path d="M27.659999999999997 3.4000000000000004L36.26 12L27.659999999999997 20.6L19.06 12Z"/><path stroke-width="2.4" d="M27.659999999999997 8.044v7.911999999999999M23.704 12h7.911999999999999"/><path d="M37.6 12H47"/><path d="M45 8.8L50 12L45 15.2Z" fill="currentColor"/></g>
+<text x="82.0" y="247.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">Unión paralela</text>
+<text x="226.8" y="247.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Espera a que lleguen todos</text>
+<g transform="translate(27.0,258.9) scale(0.88)" color="#ff914d" fill="none" stroke="#ff914d" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M1 3H15.5L24 8.2M1 21H15.5L24 15.8"/><path d="M27.659999999999997 3.4000000000000004L36.26 12L27.659999999999997 20.6L19.06 12Z"/><path stroke-width="2.4" d="M25.08 9.076l5.16 5.848m0 -5.848l-5.16 5.848"/><path d="M37.6 12H47"/><path d="M45 8.8L50 12L45 15.2Z" fill="currentColor"/></g>
+<text x="82.0" y="274.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">Unión exclusiva</text>
+<text x="226.8" y="274.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Deja pasar a cada uno</text>
+<g transform="translate(27.0,285.9) scale(0.88)" color="#ff914d" fill="none" stroke="#ff914d" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 7.5L18.5 3H31.5L35.5 7.5M14.5 16.5L18.5 21H31.5L35.5 16.5"/><path d="M9.459999999999999 3.4000000000000004L18.06 12L9.459999999999999 20.6L0.86 12Z"/><path stroke-width="2.4" d="M9.459999999999999 8.044v7.911999999999999M5.5040000000000004 12h7.911999999999999"/><path d="M40.56 3.4000000000000004L49.16 12L40.56 20.6L31.96 12Z"/><path stroke-width="2.4" d="M37.980000000000004 9.076l5.16 5.848m0 -5.848l-5.16 5.848"/></g>
+<text x="82.0" y="301.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">Se repite</text>
+<text x="226.8" y="301.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Paralelo con unión exclusiva</text>
+<g transform="translate(27.0,312.9) scale(0.88)" color="#ff914d" fill="none" stroke="#ff914d" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 7.5L18.5 3H31.5L35.5 7.5M14.5 16.5L18.5 21H31.5L35.5 16.5"/><path d="M9.459999999999999 3.4000000000000004L18.06 12L9.459999999999999 20.6L0.86 12Z"/><path stroke-width="2.4" d="M6.88 9.076l5.16 5.848m0 -5.848l-5.16 5.848"/><path d="M40.56 3.4000000000000004L49.16 12L40.56 20.6L31.96 12Z"/><path stroke-width="2.4" d="M40.56 8.044v7.911999999999999M36.604 12h7.911999999999999"/></g>
+<text x="82.0" y="328.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">Se atasca</text>
+<text x="226.8" y="328.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Exclusivo con unión paralela</text>
 <rect x="14" y="355.0" width="825" height="54" rx="10" fill="#071426" stroke="#385879"/>
 <g transform="translate(28,371.0) scale(.92)" fill="none" stroke="#fc7a3d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" /></g>
 <text x="54.0" y="377.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="12.00" font-weight="700" fill="#fc7a3d">TRUCO</text>

@@ -20,27 +20,27 @@
   <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
   <path d="M16 3.13a4 4 0 0 1 0 7.75" /></g>
 <text x="56.0" y="126.4" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#ad78ff">PARTICIPANTES</text>
-<text x="27.0" y="166.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ad78ff">›</text>
-<text x="43.0" y="166.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">Pool</text>
-<text x="205.4" y="166.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Un participante</text>
-<text x="27.0" y="193.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ad78ff">›</text>
-<text x="43.0" y="193.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">Pool cerrado</text>
-<text x="205.4" y="193.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">No se ve por dentro</text>
-<text x="27.0" y="220.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ad78ff">›</text>
-<text x="43.0" y="220.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">Lane</text>
-<text x="205.4" y="220.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Quién se encarga</text>
-<text x="27.0" y="247.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ad78ff">›</text>
-<text x="43.0" y="247.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">Línea continua</text>
-<text x="205.4" y="247.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Dentro de un pool</text>
-<text x="27.0" y="274.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ad78ff">›</text>
-<text x="43.0" y="274.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">Línea discontinua</text>
-<text x="205.4" y="274.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Mensaje entre pools</text>
-<text x="27.0" y="301.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ad78ff">›</text>
-<text x="43.0" y="301.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">Inicio con sobre</text>
-<text x="205.4" y="301.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Empieza con un mensaje</text>
+<g transform="translate(27.0,150.9) scale(0.88)" color="#ad78ff" fill="none" stroke="#ad78ff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M1 4h26v16H1zM7 4v16"/></g>
+<text x="62.6" y="166.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">Pool</text>
+<text x="198.7" y="166.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Un participante</text>
+<g transform="translate(27.0,177.9) scale(0.88)" color="#ad78ff" fill="none" stroke="#ad78ff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M1 7h26v10H1z"/></g>
+<text x="62.6" y="193.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">Pool cerrado</text>
+<text x="198.7" y="193.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">No se ve por dentro</text>
+<g transform="translate(27.0,204.9) scale(0.88)" color="#ad78ff" fill="none" stroke="#ad78ff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M1 3h26v18H1zM7 3v18M7 12h20"/></g>
+<text x="62.6" y="220.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">Lane</text>
+<text x="198.7" y="220.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Quién se encarga</text>
+<g transform="translate(27.9,231.9) scale(0.88)" color="#ad78ff" fill="none" stroke="#ad78ff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12H22"/><path d="M20 8.8L25 12L20 15.2Z" fill="currentColor"/></g>
+<text x="62.6" y="247.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">Secuencia</text>
+<text x="198.7" y="247.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Dentro de un pool</text>
+<g transform="translate(27.0,258.9) scale(0.88)" color="#ad78ff" fill="none" stroke="#ad78ff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="3" cy="12" r="2"/><path stroke-dasharray="3 3.4" stroke-linecap="butt" d="M5.5 12H21"/><path d="M21.5 8.8L27 12L21.5 15.2Z"/></g>
+<text x="62.6" y="274.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">Mensaje</text>
+<text x="198.7" y="274.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Entre dos pools</text>
+<g transform="translate(29.6,285.9) scale(0.88)" color="#ad78ff" fill="none" stroke="#ad78ff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="12" r="9.6" stroke-width="1.5"/><path stroke-width="1.4" d="M5.5 8.5h11v7h-11zl5.5 4l5.5-4"/></g>
+<text x="62.6" y="301.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">Inicio</text>
+<text x="198.7" y="301.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Empieza con un mensaje</text>
 <text x="27.0" y="328.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ad78ff">›</text>
-<text x="43.0" y="328.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">En Camunda</text>
-<text x="205.4" y="328.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Lanes: solo dibujo</text>
+<text x="62.6" y="328.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">Camunda ignora</text>
+<text x="198.7" y="328.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Lanes y flujos de mensaje</text>
 <rect x="14" y="355.0" width="825" height="54" rx="10" fill="#071426" stroke="#385879"/>
 <g transform="translate(28,371.0) scale(.92)" fill="none" stroke="#fc7a3d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" /></g>
 <text x="54.0" y="377.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="12.00" font-weight="700" fill="#fc7a3d">TRUCO</text>

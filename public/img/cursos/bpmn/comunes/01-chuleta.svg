@@ -18,27 +18,27 @@
 <g transform="translate(27.0,111.5) scale(.8)" fill="none" stroke="#54d88a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" />
   <polygon points="10 8 16 12 10 16 10 8" /></g>
 <text x="56.0" y="126.4" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#54d88a">PROCESO</text>
-<text x="27.0" y="166.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#54d88a">›</text>
-<text x="43.0" y="166.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">Círculo fino</text>
-<text x="179.1" y="166.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Inicio: qué lo arranca</text>
-<text x="27.0" y="193.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#54d88a">›</text>
-<text x="43.0" y="193.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">Rectángulo</text>
-<text x="179.1" y="193.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Tarea: un trabajo</text>
-<text x="27.0" y="220.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#54d88a">›</text>
-<text x="43.0" y="220.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">Flecha</text>
-<text x="179.1" y="220.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Qué va después</text>
-<text x="27.0" y="247.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#54d88a">›</text>
-<text x="43.0" y="247.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">Círculo grueso</text>
-<text x="179.1" y="247.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Fin: cómo acaba</text>
-<text x="27.0" y="274.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#54d88a">›</text>
-<text x="43.0" y="274.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">Token</text>
-<text x="179.1" y="274.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Por dónde va</text>
-<text x="27.0" y="301.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#54d88a">›</text>
-<text x="43.0" y="301.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">Instancia</text>
-<text x="179.1" y="301.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Cada vez que se ejecuta</text>
+<g transform="translate(28.8,150.9) scale(0.88)" color="#54d88a" fill="none" stroke="#54d88a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="12" r="9" stroke-width="1.5"/></g>
+<text x="60.9" y="166.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">Inicio</text>
+<text x="196.9" y="166.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Qué lo arranca</text>
+<g transform="translate(27.0,177.9) scale(0.88)" color="#54d88a" fill="none" stroke="#54d88a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="4" width="24" height="16" rx="3.5"/></g>
+<text x="60.9" y="193.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">Tarea</text>
+<text x="196.9" y="193.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Un trabajo</text>
+<g transform="translate(27.0,204.9) scale(0.88)" color="#54d88a" fill="none" stroke="#54d88a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12H22"/><path d="M20 8.8L25 12L20 15.2Z" fill="currentColor"/></g>
+<text x="60.9" y="220.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">Flecha</text>
+<text x="196.9" y="220.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Qué va después</text>
+<g transform="translate(28.8,231.9) scale(0.88)" color="#54d88a" fill="none" stroke="#54d88a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="12" r="8.2" stroke-width="3.6"/></g>
+<text x="60.9" y="247.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">Fin</text>
+<text x="196.9" y="247.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Cómo acaba</text>
+<g transform="translate(28.8,258.9) scale(0.88)" color="#54d88a" fill="none" stroke="#54d88a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="12" r="5.4" fill="#ff914d" stroke="none"/></g>
+<text x="60.9" y="274.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">Token</text>
+<text x="196.9" y="274.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Por dónde va</text>
+<g transform="translate(27.0,285.9) scale(0.88)" color="#54d88a" fill="none" stroke="#54d88a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="5" width="24" height="16" rx="3.5"/><circle cx="13" cy="5" r="3.6" fill="#ff914d" stroke="#07111f" stroke-width="1.4"/></g>
+<text x="60.9" y="301.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">Instancia</text>
+<text x="196.9" y="301.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Cada vez que se ejecuta</text>
 <text x="27.0" y="328.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#54d88a">›</text>
-<text x="43.0" y="328.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">Tarea sin tipo</text>
-<text x="179.1" y="328.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Camunda pasa de largo</text>
+<text x="60.9" y="328.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">Tarea sin tipo</text>
+<text x="196.9" y="328.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Camunda no espera</text>
 <rect x="14" y="355.0" width="825" height="54" rx="10" fill="#071426" stroke="#385879"/>
 <g transform="translate(28,371.0) scale(.92)" fill="none" stroke="#fc7a3d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" /></g>
 <text x="54.0" y="377.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="12.00" font-weight="700" fill="#fc7a3d">TRUCO</text>

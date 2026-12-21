@@ -211,13 +211,13 @@ No. Lo comprueba una tarea anterior. El gateway solo mira el resultado.
 
 | Entrada | Qué hace |
 |---|---|
-| X exclusivo | Un solo camino |
-| + paralelo | Todos a la vez |
-| Círculo inclusivo | Los que cumplan |
-| Unir con + | Espera a todos |
-| Unir con X | No espera a nadie |
-| Separa + y une X | Se repite lo de después |
-| Separa X y une + | Se queda parado |
+| Exclusivo | Un solo camino |
+| Paralelo | Todos a la vez |
+| Inclusivo | Los que cumplan |
+| Unión paralela | Espera a que lleguen todos |
+| Unión exclusiva | Deja pasar a cada uno |
+| Se repite | Paralelo con unión exclusiva |
+| Se atasca | Exclusivo con unión paralela |
 
 ## Fuentes
 
