@@ -40,7 +40,9 @@ En los cursos, las pestañas del original (`~~~tabs`, como Maven y Gradle) salen
 
 **Premio del curso**: en un curso con borradores, la chuleta completa sale como premio. El original la dibuja en `_img/premio.svg` (y `premio_2.svg`… si la chuleta tiene varias hojas), con lo escrito abierto y con candado las tarjetas de los capítulos que faltan. El exportador la copia a `public/img/cursos/<curso>/premio/`, añade a la presentación el apartado «Tu premio al terminar» y escribe `src/premios/<curso>/premio.json` (tarjetas, cuántas están abiertas e imágenes). La página de cursos lo anuncia en su entrada, a la mitad del ancho junto al saludo (uno debajo del otro en el móvil), con el conejo del trofeo. Con ese JSON, pone en la tarjeta del curso la miniatura de la primera hoja, la línea «Premio: su chuleta · N de M tarjetas abiertas» y una barra de avance. Sin borradores o sin `premio.svg` no sale, y el exportador lo dice.
 
-Carpetas generadas, que se borran y se rehacen al exportar: `src/content/blog`, `src/content/docs/cursos/<curso>`, `src/premios/<curso>`, `public/img/blog` y `public/img/cursos/<curso>`.
+**Prácticas para descargar**: con `"practicas": true` en el JSON del curso (hoy, el de Git), el exportador copia el `comprobaciones/NN/preparar.sh` de cada capítulo publicado a `public/practicas/<curso>/capNN.sh`. Monta el repositorio de partida de la práctica en la carpeta en la que se lanza.
+
+Carpetas generadas, que se borran y se rehacen al exportar: `src/content/blog`, `src/content/docs/cursos/<curso>`, `src/premios/<curso>`, `public/img/blog`, `public/img/cursos/<curso>` y `public/practicas/<curso>`.
 
 ## Imágenes
 

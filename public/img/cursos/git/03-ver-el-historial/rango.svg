@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="503.58" height="200" viewBox="0 0 503.58 200" role="img">
+<title>El rango HEAD~2..HEAD incluye los dos últimos commits, C y D, pero no B, que es HEAD~2</title>
+<defs><marker id="p64748b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#64748b"/></marker></defs>
+<rect x="1" y="1" width="501.58" height="198" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="24" y="42" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="16" font-weight="700" fill="#1e293b" text-anchor="start">HEAD~2..HEAD son C y D</text>
+<line x1="164.79" y1="126" x2="81.79" y2="126" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<line x1="294.79" y1="126" x2="211.79" y2="126" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<line x1="424.79" y1="126" x2="341.79" y2="126" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<circle cx="56.79" cy="126" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="56.79" y="131" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle">A</text>
+<circle cx="186.79" cy="126" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="186.79" y="131" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle">B</text>
+<text x="186.79" y="167" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">no entra</text>
+<line x1="186.79" y1="92" x2="186.79" y2="104" stroke="#64748b" stroke-width="2"/>
+<rect x="154" y="66" width="65.58" height="26" rx="6" fill="#e2e8f0" stroke="#475569" stroke-width="1.5"/><text x="186.79" y="84" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13" font-weight="600" fill="#475569" text-anchor="middle">HEAD~2</text>
+<circle cx="316.79" cy="126" r="22" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+<text x="316.79" y="131" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#c2410c" text-anchor="middle">C</text>
+<text x="316.79" y="167" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">entra</text>
+<circle cx="446.79" cy="126" r="22" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+<text x="446.79" y="131" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#c2410c" text-anchor="middle">D</text>
+<text x="446.79" y="167" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">entra</text>
+<line x1="446.79" y1="92" x2="446.79" y2="104" stroke="#64748b" stroke-width="2"/>
+<rect x="421.93" y="66" width="49.72" height="26" rx="6" fill="#e2e8f0" stroke="#475569" stroke-width="1.5"/><text x="446.79" y="84" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13" font-weight="600" fill="#475569" text-anchor="middle">HEAD</text>
+</svg>

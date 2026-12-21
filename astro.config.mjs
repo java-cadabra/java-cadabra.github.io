@@ -31,6 +31,7 @@ export default defineConfig({
       expressiveCode: { defaultProps: { overridesByLang: { text: { wrap: true } } }, shiki: { langs: [{ ...likec4, name: "likec4" }] } },
       sidebar: [
         // Plegados: solo se abre el curso que se está leyendo (src/componentes/Barra.astro)
+        { label: "Git", collapsed: true, items: [{ autogenerate: { directory: "cursos/git" } }] },
         { label: "LikeC4", collapsed: true, items: [{ autogenerate: { directory: "cursos/likec4" } }] },
         { label: "ArchUnit", collapsed: true, items: [{ autogenerate: { directory: "cursos/archunit" } }] },
         { label: "JUnit", collapsed: true, items: [{ autogenerate: { directory: "cursos/junit" } }] },

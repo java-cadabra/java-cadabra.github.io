@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="689.2" height="270" viewBox="0 0 689.2 270" role="img">
+<title>git restore --staged copia del último commit a lo preparado; git restore copia de lo preparado a la carpeta; git restore --source copia de cualquier commit a la carpeta</title>
+<defs><marker id="p15803d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#15803d"/></marker><marker id="pc2410c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c2410c"/></marker></defs>
+<rect x="1" y="1" width="687.2" height="268" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+<line x1="114.6" y1="82" x2="114.6" y2="246" stroke="#15803d" stroke-width="2" stroke-dasharray="4 5" opacity="0.6"/>
+<rect x="24" y="24" width="181.2" height="58" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="114.6" y="49" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="700" fill="#15803d" text-anchor="middle">Carpeta de trabajo</text>
+<text x="114.6" y="69" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">lo que editas</text>
+<line x1="344.6" y1="82" x2="344.6" y2="246" stroke="#c2410c" stroke-width="2" stroke-dasharray="4 5" opacity="0.6"/>
+<rect x="254" y="24" width="181.2" height="58" rx="8" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+<text x="344.6" y="49" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="700" fill="#c2410c" text-anchor="middle">Preparado</text>
+<text x="344.6" y="69" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">lo que irá en el commit</text>
+<line x1="574.6" y1="82" x2="574.6" y2="246" stroke="#2563eb" stroke-width="2" stroke-dasharray="4 5" opacity="0.6"/>
+<rect x="484" y="24" width="181.2" height="58" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="574.6" y="49" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="700" fill="#2563eb" text-anchor="middle">Historial</text>
+<text x="574.6" y="69" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">los commits guardados</text>
+<line x1="574.6" y1="130" x2="347.6" y2="130" stroke="#c2410c" stroke-width="2" marker-end="url(#pc2410c)"/>
+<rect x="369.2" y="105" width="180.8" height="20" fill="#f8fafc"/>
+<text x="459.6" y="120" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="600" fill="#1e293b" text-anchor="middle">git restore --staged</text>
+<line x1="344.6" y1="178" x2="117.6" y2="178" stroke="#15803d" stroke-width="2" marker-end="url(#p15803d)"/>
+<rect x="177.63" y="153" width="103.94" height="20" fill="#f8fafc"/>
+<text x="229.6" y="168" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="600" fill="#1e293b" text-anchor="middle">git restore</text>
+<line x1="574.6" y1="226" x2="117.6" y2="226" stroke="#15803d" stroke-width="2" marker-end="url(#p15803d)"/>
+<rect x="224.31" y="201" width="240.58" height="20" fill="#f8fafc"/>
+<text x="344.6" y="216" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="600" fill="#1e293b" text-anchor="middle">git restore --source=HEAD~2</text>
+</svg>

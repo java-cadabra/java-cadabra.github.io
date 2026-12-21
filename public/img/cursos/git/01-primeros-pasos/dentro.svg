@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="631.94" height="236" viewBox="0 0 631.94 236" role="img">
+<title>La carpeta recetario contiene tus archivos y la carpeta .git, donde Git guarda el historial</title>
+
+<rect x="1" y="1" width="629.94" height="234" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+<rect x="24" y="24" width="583.94" height="188" rx="10" fill="#fff" stroke="#64748b" stroke-width="2"/>
+<text x="44" y="54" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="16" font-weight="700" fill="#1e293b" text-anchor="start">recetario/</text>
+<rect x="44" y="70" width="259.97" height="122" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="59" y="98" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15" font-weight="700" fill="#15803d" text-anchor="start">tortilla.md</text>
+<text x="59" y="124" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">Tus archivos.</text>
+<text x="59" y="148" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">Los editas como siempre.</text>
+<rect x="327.97" y="70" width="259.97" height="122" rx="8" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+<text x="342.97" y="98" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15" font-weight="700" fill="#c2410c" text-anchor="start">.git/</text>
+<text x="342.97" y="124" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">Lo de Git: todos los commits,</text>
+<text x="342.97" y="148" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">las ramas y la configuración.</text>
+<text x="342.97" y="172" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">No se toca a mano.</text>
+</svg>

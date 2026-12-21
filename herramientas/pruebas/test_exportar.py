@@ -224,6 +224,18 @@ class Cursos(unittest.TestCase):
         self.assertEqual((datos["imagenes"][0]["width"], datos["imagenes"][0]["height"]), (853, 1080))
         self.assertIn("CURSO", (self.web / "public/img/cursos/x/premio/premio.svg").read_text())
 
+    def test_practicas_para_descargar(self):
+        for n in ("01", "02"):
+            (self.tutorial / "comprobaciones" / n).mkdir(parents=True)
+            (self.tutorial / "comprobaciones" / n / "preparar.sh").write_text("git init\n")
+        self.exportar()
+        self.assertFalse((self.web / "public/practicas").exists())   # sin "practicas" no sale
+        self.exportar(practicas=True)
+        self.assertEqual([p.name for p in (self.web / "public/practicas/x").iterdir()], ["cap01.sh"])  # solo lo publicado
+        (self.tutorial / "comprobaciones/01/preparar.sh").write_text("cd ~/Proyectos/x\n")
+        with self.assertRaises(exportar.ErrorExportacion):
+            self.exportar(practicas=True)
+
     def test_pestanas_como_apartados(self):
         uno = self.exportar()["01-uno"]
         self.assertNotIn("~~~", uno)

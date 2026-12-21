@@ -1,0 +1,14 @@
+Tutorial de Git - https://java-cadabra.github.io/cursos/git/
+
+El texto, los ejemplos y los diagramas de este curso son propios. No reproduce ninguna de sus fuentes: las usa para
+comprobar lo que explica y las enlaza al final de cada capítulo.
+
+Fuentes consultadas, con derechos de sus autores:
+
+- Manual de Git (https://git-scm.com/docs): licencia GPL-2.0.
+- Pro Git, segunda edición, de Scott Chacon y Ben Straub (https://git-scm.com/book/en/v2): licencia CC BY-NC-SA 3.0.
+
+Los mensajes y las salidas de los ejemplos son de ejecutar Git 2.56.1.
+
+Git es una marca registrada de Software Freedom Conservancy. El logo es de Jason Long (CC BY 3.0), en la versión de
+Simple Icons. Este curso no es oficial ni tiene relación con el proyecto Git.

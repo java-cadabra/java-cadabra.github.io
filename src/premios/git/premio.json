@@ -1,0 +1,24 @@
+{
+  "tarjetas": 14,
+  "abiertas": 4,
+  "imagenes": [
+    {
+      "src": "/img/cursos/git/premio/premio.svg",
+      "width": 853,
+      "height": 1080,
+      "alt": "Chuleta completa de Git, hoja 1"
+    },
+    {
+      "src": "/img/cursos/git/premio/premio-2.svg",
+      "width": 853,
+      "height": 1080,
+      "alt": "Chuleta completa de Git, hoja 2"
+    },
+    {
+      "src": "/img/cursos/git/premio/premio-3.svg",
+      "width": 853,
+      "height": 1080,
+      "alt": "Chuleta completa de Git, hoja 3"
+    }
+  ]
+}

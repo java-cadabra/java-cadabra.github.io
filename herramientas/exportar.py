@@ -529,6 +529,20 @@ BORRADOR = ('<div class="aviso ojo">\n<p class="aviso-titulo">Capítulo en borra
             "Todavía no está revisado: puede tener errores y cambiar.\n\n</div>\n\n")
 
 
+def practicas(nombre, origen, capitulos):
+    """Con "practicas" en el JSON: el guion que monta la práctica de cada capítulo publicado, para descargarlo."""
+    guiones = {}
+    for pagina in capitulos:
+        ruta = origen / "comprobaciones" / pagina[:2] / "preparar.sh"
+        if not ruta.is_file():
+            continue
+        texto = ruta.read_text(encoding="utf-8")
+        if x := PRIVADO.search(texto):
+            raise ErrorExportacion(f"algo privado llegaría a la web:\n  {ruta.name} del capítulo {pagina[:2]}: {x[0]}")
+        guiones[f"practicas/{nombre}/cap{pagina[:2]}.sh"] = texto.encode()
+    return guiones
+
+
 def curso(nombre, origen=None):
     conf = json.loads((WEB / "cursos" / f"{nombre}.json").read_text(encoding="utf-8"))
     origen = Path(origen or locales()["cursos"][nombre]).expanduser()
@@ -616,7 +630,9 @@ def curso(nombre, origen=None):
             "chuleta", entrada + chuleta)
 
     listas, destinos = preparar(paginas, imagenes)
-    escribir([docs, f"public/img/cursos/{nombre}", f"src/premios/{nombre}"], listas, destinos)
+    guiones = practicas(nombre, origen, capitulos) if conf.get("practicas") else {}
+    carpetas = [docs, f"public/img/cursos/{nombre}", f"src/premios/{nombre}"]
+    escribir(carpetas + ([f"public/practicas/{nombre}"] if guiones else []), listas, {**destinos, **guiones})
     print(f"Curso {nombre}: {len(capitulos)} capítulos, {len(destinos)} imágenes.")
 
 
