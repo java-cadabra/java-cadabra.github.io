@@ -51,6 +51,26 @@
         "con un commit en `practicas-java`.",
         "con un commit."
       ]
+    ],
+    "05": [
+      [
+        "Abre `~/Proyectos/practicas-java/java-fundamentos` y crea en `src/main/java`",
+        "En el proyecto Maven del capítulo 01, o en uno vacío con Java 25, crea en `src/main/java`"
+      ],
+      [
+        "con un commit en `practicas-java`.",
+        "con un commit."
+      ]
+    ],
+    "06": [
+      [
+        "Abre `~/Proyectos/practicas-java/java-fundamentos` y crea en `src/main/java`",
+        "En el proyecto Maven del capítulo 01, o en uno vacío con Java 25, crea en `src/main/java`"
+      ],
+      [
+        "con un commit en `practicas-java`.",
+        "con un commit."
+      ]
     ]
   },
   "cambios_svg": [

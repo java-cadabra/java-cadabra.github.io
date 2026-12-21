@@ -83,6 +83,7 @@ En la primera línea, `"Total: " + 1` ya es un texto, así que el 2 se pega detr
 | `x += 5` | `x = x + 5` |
 | `x -= 5` | `x = x - 5` |
 | `x *= 5` | `x = x * 5` |
+| `x /= 5` | `x = x / 5` |
 | `x %= 5` | `x = x % 5` |
 
 La equivalencia tiene letra pequeña cuando los tipos son distintos: es del capítulo siguiente.

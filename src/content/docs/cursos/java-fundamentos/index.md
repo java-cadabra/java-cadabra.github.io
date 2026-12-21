@@ -25,8 +25,8 @@ Los capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador�
 
 | N.º | Capítulo | Qué se aprende |
 |---|---|---|
-| 05 | Decidir <span class="chip chip-proximamente">próximamente</span> | `if`, sentencia `switch` y expresión `switch` |
-| 06 | Repetir y saltar <span class="chip chip-proximamente">próximamente</span> | bucles, etiquetas, `break` y `continue` |
+| 05 | [Decidir](/cursos/java-fundamentos/05-decidir/) <span class="chip chip-borrador">borrador</span> | `if`, sentencia `switch` y expresión `switch` |
+| 06 | [Repetir y saltar](/cursos/java-fundamentos/06-repetir-y-saltar/) <span class="chip chip-borrador">borrador</span> | bucles, etiquetas, `break` y `continue` |
 | 07 | Arrays <span class="chip chip-proximamente">próximamente</span> | crear, recorrer, copiar y filas desiguales |
 
 ## Parte 3 · Clases
@@ -47,7 +47,7 @@ Los capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador�
 
 ## Tu premio al terminar
 
-Al terminar el curso te llevas su chuleta completa: 15 tarjetas con la sintaxis de cada capítulo (Ejecutar, Programa, Tipos, Variables, Operadores, Conversiones, Decidir, Repetir, Arrays, Clases, Métodos, Constructores, Paquetes y acceso, Clases anidadas, Vida de un objeto). Ya hay 6 de 15 abiertas; las que llevan candado se abren al publicarse su capítulo. Lo visto hasta ahora, en tablas, está en la [chuleta](/cursos/java-fundamentos/chuleta/).
+Al terminar el curso te llevas su chuleta completa: 15 tarjetas con la sintaxis de cada capítulo (Ejecutar, Programa, Tipos, Variables, Operadores, Conversiones, Decidir, Repetir, Arrays, Clases, Métodos, Constructores, Paquetes y acceso, Clases anidadas, Vida de un objeto). Ya hay 8 de 15 abiertas; las que llevan candado se abren al publicarse su capítulo. Lo visto hasta ahora, en tablas, está en la [chuleta](/cursos/java-fundamentos/chuleta/).
 
 <div class="premio-hojas not-content"><a class="ampliar" href="/img/cursos/java-fundamentos/premio/premio.svg"><img src="/img/cursos/java-fundamentos/premio/premio.svg" alt="Chuleta completa de Java: fundamentos, hoja 1" width="853" height="1080" loading="lazy" /></a><a class="ampliar" href="/img/cursos/java-fundamentos/premio/premio-2.svg"><img src="/img/cursos/java-fundamentos/premio/premio-2.svg" alt="Chuleta completa de Java: fundamentos, hoja 2" width="853" height="1080" loading="lazy" /></a><a class="ampliar" href="/img/cursos/java-fundamentos/premio/premio-3.svg"><img src="/img/cursos/java-fundamentos/premio/premio-3.svg" alt="Chuleta completa de Java: fundamentos, hoja 3" width="853" height="1080" loading="lazy" /></a></div>
 
