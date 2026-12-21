@@ -1,0 +1,17 @@
+---
+import StarlightPage from "@astrojs/starlight/components/StarlightPage.astro";
+import Mapa from "../../componentes/Mapa.astro";
+import Personaje from "../../componentes/Personaje.astro";
+---
+
+<StarlightPage frontmatter={{ title: "Mapa de cursos", template: "splash", tableOfContents: false, description: "En qué orden hacer los cursos de JavaCadabra: los publicados y los que vienen." }}>
+  <div class="saludo mapa-saludo not-content">
+    <div>
+      <p class="lema mapa-escritorio">¿Por dónde empiezo? Cada flecha va de un curso al que conviene hacer después. Empieza por la izquierda y sigue tu itinerario; las tarjetas en gris son cursos que vienen.</p>
+      <p class="lema mapa-movil">¿Por dónde empiezo? Elige tu itinerario y síguelo paso a paso; si un itinerario necesita cursos de otro, lo dice arriba. Las tarjetas en gris son cursos que vienen.</p>
+      <p class="mapa-volver"><a href="/cursos/">← Todos los cursos, por itinerario</a></p>
+    </div>
+    <Personaje postura="mapa" alto={170} />
+  </div>
+  <Mapa />
+</StarlightPage>

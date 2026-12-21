@@ -1,0 +1,102 @@
+---
+// El mapa de cursos: franjas por itinerario, columnas por nivel y flechas por relación (src/mapa.ts). Las tarjetas son
+// HTML encima de un SVG con las franjas y las flechas, para que sean enlaces normales y lleven el logo de la web. En el
+// móvil (por debajo de 50rem) el grafo no cabe: en su lugar sale una lista por itinerario, con los cursos por pasos.
+import { lista, mapa, TARJETA } from "../mapa";
+import { cursos } from "../cursos";
+import Logo from "./Logo.astro";
+
+const { ancho, alto, franjas, tarjetas, flechas, cabeceras } = mapa();
+const icono = (id: string) => cursos.find((c) => c.id === id)?.icono ?? id;
+const MARGEN = 16;
+const LEYENDA = 64; // alto de la leyenda, encima de las columnas
+const itinerarios = lista();
+const TIPOS: Record<string, string> = { "conviene antes": "Conviene hacerlo antes", "ayuda antes": "Ayuda haberlo visto antes",
+  "sigue en": "Sigue en" };
+---
+
+<div class="mapa-marco not-content">
+  <div class="mapa" style={`width: ${ancho + 2 * MARGEN}px; height: ${alto + MARGEN + LEYENDA}px; --leyenda: ${LEYENDA}px; --ancho: ${TARJETA.ancho}px; --alto: ${TARJETA.alto}px`}>
+    <div class="mapa-leyenda" style={`left: ${MARGEN}px`}>
+      <span class="mapa-leyenda-titulo">Leyenda</span>
+      {[["conviene-antes", "Conviene hacerlo antes"], ["ayuda-antes", "Ayuda, pero no hace falta"], ["sigue-en", "Para seguir después"]].map(([clase, texto]) => (
+        <span class="mapa-leyenda-item">
+          <svg width="56" height="14" aria-hidden="true"><path class={`mapa-flecha ${clase}`} d="M2 7H48" marker-end="url(#punta)" /></svg>
+          {texto}
+        </span>
+      ))}
+      <span class="mapa-leyenda-item"><span class="mapa-muestra"></span>Curso publicado</span>
+      <span class="mapa-leyenda-item"><span class="mapa-muestra mapa-muestra-prevista"></span>Próximamente</span>
+    </div>
+    <svg class="mapa-fondo" width={ancho + 2 * MARGEN} height={alto + MARGEN} aria-hidden="true">
+      <defs>
+        <marker id="punta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <path d="M0 0L10 5L0 10z" fill="context-stroke" />
+        </marker>
+      </defs>
+      <g transform={`translate(${MARGEN} 0)`}>
+        {cabeceras.map(({ x, texto }) => <text class="mapa-columna" x={x + TARJETA.ancho / 2} y="22">{texto}</text>)}
+        {franjas.map(({ y, alto, color, titulo }) => (
+          <g>
+            <rect x={-MARGEN / 2} y={y} width={ancho + MARGEN} height={alto} rx="10" fill={color} fill-opacity=".07" stroke={color} stroke-opacity=".35" />
+            <text class="mapa-franja" x="0" y={y + 22} fill={color}>{titulo}</text>
+          </g>
+        ))}
+        {flechas.map(({ d, tipo, de, a }) => (
+          <path class={`mapa-flecha ${tipo.replace(/ /g, "-")}`} d={d} marker-end="url(#punta)"><title>{(TIPOS[tipo] ?? tipo) + `: ${de} → ${a}`}</title></path>
+        ))}
+      </g>
+    </svg>
+    {tarjetas.map((t) => {
+      const estilo = `left: ${t.x + MARGEN}px; top: ${t.y + LEYENDA}px; --color: ${t.color}`;
+      const interior = (
+        <Fragment>
+          <Logo tecnologia={icono(t.id)} lado={28} />
+          <span class="mapa-texto">
+            <strong>{t.titulo}</strong>
+            <span>{t.publicado ? (t.tipo === "articulo" ? "Artículo" : "Curso") : "Próximamente"}</span>
+          </span>
+        </Fragment>
+      );
+      return t.publicado
+        ? <a id={t.id} class="mapa-curso" href={t.href} style={estilo}>{interior}</a>
+        : <div id={t.id} class="mapa-curso mapa-previsto" style={estilo}>{interior}</div>;
+    })}
+  </div>
+</div>
+
+<div class="mapa-lista not-content">
+  {itinerarios.map(({ titulo, color, pasos, publicados, antes }) => (
+    <details class="mapa-itinerario" style={`--color: ${color}`} open={publicados > 0}>
+      <summary>{titulo}</summary>
+      {antes.length > 0 && <p class="mapa-antes">Antes de empezar: {antes.join(" · ")}</p>}
+      <ol>
+        {pasos.map(({ titulo, cursos }) => (
+          <li class="mapa-paso">
+            {titulo && <span class="mapa-paso-titulo">{titulo}</span>}
+            {cursos.map((t) => {
+              const interior = (
+                <Fragment>
+                  <Logo tecnologia={icono(t.id)} lado={28} />
+                  <span class="mapa-texto">
+                    <strong>{t.titulo}</strong>
+                    <span>{t.publicado ? (t.tipo === "articulo" ? "Artículo" : "Curso") : "Próximamente"}</span>
+                  </span>
+                </Fragment>
+              );
+              return (
+                <div class="mapa-lista-curso">
+                  {t.publicado
+                    ? <a class="mapa-curso" href={t.href} style={`--color: ${t.color}`}>{interior}</a>
+                    : <div class="mapa-curso mapa-previsto" style={`--color: ${t.color}`}>{interior}</div>}
+                  {t.antes.length > 0 && <p class="mapa-otros">Antes: {t.antes.join(" · ")}</p>}
+                  {t.despues.length > 0 && <p class="mapa-otros">Después: {t.despues.join(" · ")}</p>}
+                </div>
+              );
+            })}
+          </li>
+        ))}
+      </ol>
+    </details>
+  ))}
+</div>

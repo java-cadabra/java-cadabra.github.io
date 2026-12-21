@@ -38,7 +38,7 @@
     },
     {
       "id": "interfaz",
-      "titulo": "🖥️ Interfaz"
+      "titulo": "🖥️ Interfaces: pantallas y APIs"
     }
   ],
   "cursos": [
@@ -293,7 +293,7 @@
     {
       "id": "spring-batch",
       "titulo": "Spring Batch",
-      "itinerario": "procesos",
+      "itinerario": "spring",
       "tipo": "curso",
       "href": null,
       "publicado": false
@@ -317,7 +317,7 @@
     {
       "id": "springdoc-openapi",
       "titulo": "SpringDoc OpenAPI",
-      "itinerario": "integracion",
+      "itinerario": "interfaz",
       "tipo": "curso",
       "href": null,
       "publicado": false
@@ -478,11 +478,6 @@
       "tipo": "sigue en"
     },
     {
-      "de": "camunda",
-      "a": "spring-batch",
-      "tipo": "sigue en"
-    },
-    {
       "de": "sdkman",
       "a": "java-fundamentos",
       "tipo": "conviene antes"
@@ -546,6 +541,26 @@
       "de": "maven",
       "a": "micrometer",
       "tipo": "ayuda antes"
+    },
+    {
+      "de": "spring-boot",
+      "a": "spring-batch",
+      "tipo": "conviene antes"
+    },
+    {
+      "de": "spring-data-jpa",
+      "a": "spring-batch",
+      "tipo": "ayuda antes"
+    },
+    {
+      "de": "spring-boot",
+      "a": "springdoc-openapi",
+      "tipo": "conviene antes"
+    },
+    {
+      "de": "spring-boot",
+      "a": "vaadin",
+      "tipo": "conviene antes"
     }
   ]
 }
