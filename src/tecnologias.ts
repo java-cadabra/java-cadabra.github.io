@@ -7,6 +7,7 @@ const LOGOS: Record<string, SimpleIcon | string> = {
   likec4: "/logos/tecnologias/likec4.svg",
   lombok: "/logos/tecnologias/lombok.png",
   micrometer: "/logos/tecnologias/micrometer.svg",
+  bpmn: "/logos/tecnologias/bpmn.svg", // propio: BPMN no tiene un logo que se pueda usar
   camunda: si.siCamunda,
   "claude-code": si.siClaude,
   docker: si.siDocker,

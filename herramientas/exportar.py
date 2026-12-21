@@ -530,16 +530,20 @@ BORRADOR = ('<div class="aviso ojo">\n<p class="aviso-titulo">Capítulo en borra
 
 
 def practicas(nombre, origen, capitulos):
-    """Con "practicas" en el JSON: el guion que monta la práctica de cada capítulo publicado, para descargarlo."""
+    """Con "practicas" en el JSON: lo que hace falta para empezar la práctica de cada capítulo publicado, para descargarlo.
+
+    Es el guion que la monta (capNN.sh) o, si parte de un diagrama, el diagrama (capNN/viaje.bpmn)."""
     guiones = {}
     for pagina in capitulos:
-        ruta = origen / "comprobaciones" / pagina[:2] / "preparar.sh"
-        if not ruta.is_file():
-            continue
-        texto = ruta.read_text(encoding="utf-8")
-        if x := PRIVADO.search(texto):
-            raise ErrorExportacion(f"algo privado llegaría a la web:\n  {ruta.name} del capítulo {pagina[:2]}: {x[0]}")
-        guiones[f"practicas/{nombre}/cap{pagina[:2]}.sh"] = texto.encode()
+        carpeta, cap = origen / "comprobaciones" / pagina[:2], f"practicas/{nombre}/cap{pagina[:2]}"
+        archivos = {ruta: f"{cap}/{ruta.name}" for ruta in sorted(carpeta.glob("*.bpmn"))} or {carpeta / "preparar.sh": f"{cap}.sh"}
+        for ruta, destino in archivos.items():
+            if not ruta.is_file():
+                continue
+            texto = ruta.read_text(encoding="utf-8")
+            if x := PRIVADO.search(texto):
+                raise ErrorExportacion(f"algo privado llegaría a la web:\n  {ruta.name} del capítulo {pagina[:2]}: {x[0]}")
+            guiones[destino] = texto.encode()
     return guiones
 
 

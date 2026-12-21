@@ -1,0 +1,79 @@
+{
+  "titulo": "Tutorial de BPMN, DMN y FEEL",
+  "tema": "BPMN, DMN y FEEL",
+  "itinerario": "procesos",
+  "descripcion": "Aprende a dibujar procesos con BPMN, a ejecutarlos en Camunda 8.10, a tomar decisiones con tablas DMN y a escribir expresiones en FEEL.",
+  "presentacion": "Un curso práctico de **BPMN, DMN y FEEL**, con texto, ejemplos y diagramas propios, contrastado con la [documentación de Camunda 8](https://docs.camunda.io/docs/components/modeler/bpmn/). BPMN dibuja el proceso, DMN toma las decisiones y FEEL es el lenguaje de las expresiones. Cada capítulo explica un tema, propone una práctica con su solución y termina con preguntas de repaso.\n\nTodas las prácticas van de una agencia que reserva viajes, y no hace falta saber nada de procesos. Para la primera parte basta con [Camunda Modeler](https://camunda.com/download/modeler/), que es gratis.\n\nEl curso separa siempre lo que existe en la notación de lo que ejecuta **Camunda 8.10**.\n\nLos capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador» aún no están revisados. Lo que se ve en ellos se recoge en la [chuleta](/cursos/bpmn/chuleta/).",
+  "borradores": true,
+  "practicas": true,
+  "correccion": "Compara tu diagrama con la solución.",
+  "cambios": {
+    "01": [
+      [
+        "- [ ] Crea la carpeta:\n\n  ```bash\n  mkdir -p ~/Proyectos/practicas-bpmn/cap01\n  ```\n\n",
+        ""
+      ],
+      [
+        "y guárdalo en esa carpeta como `presupuesto.bpmn`",
+        "y guárdalo como `presupuesto.bpmn`"
+      ],
+      [
+        "- [ ] Cuando pase, borra la flecha que va de `Calcular precio` a `Enviar presupuesto`, guarda y corrige otra vez. Mira qué dice, deshazlo con `Ctrl+Z` y guarda.",
+        "- [ ] Borra la flecha que va de `Calcular precio` a `Enviar presupuesto` y sigue el token. ¿Hasta dónde llega? Deshazlo con `Ctrl+Z`."
+      ],
+      [
+        " El corrector se queja de las dos cosas.",
+        ""
+      ]
+    ],
+    "02": [
+      [
+        "- [ ] Prepara la práctica (la orden vale desde cualquier carpeta):\n\n  ```bash\n  python3 -I ~/Proyectos/forja-skills/herramientas/practica.py bpmn preparar 02\n  ```\n\n",
+        "- [ ] Descarga [`viaje.bpmn`](https://java-cadabra.github.io/practicas/bpmn/cap02/viaje.bpmn) y ábrelo en Camunda Modeler. Si el navegador lo enseña como texto, usa «Guardar enlace como…».\n"
+      ],
+      [
+        "- [ ] Abre `~/Proyectos/practicas-bpmn/cap02/viaje.bpmn` en Camunda Modeler y compáralo con el párrafo de arriba.",
+        "- [ ] Compáralo con el párrafo de arriba."
+      ],
+      [
+        " Es el que usa el corrector de este curso.",
+        ""
+      ],
+      [
+        "Tus nombres pueden ser otros: el corrector mira su forma y que hablen del vuelo, el hotel, el cobro y la confirmación, no que sean idénticos.",
+        "Tus nombres pueden ser otros. Lo que importa es que cada tarea diga qué se hace y con qué, y que el inicio y el fin digan cómo está el viaje."
+      ]
+    ],
+    "03": [
+      [
+        "- [ ] Prepara la práctica y abre `~/Proyectos/practicas-bpmn/cap03/viaje.bpmn`:\n\n  ```bash\n  python3 -I ~/Proyectos/forja-skills/herramientas/practica.py bpmn preparar 03\n  ```\n\n",
+        "- [ ] Descarga [`viaje.bpmn`](https://java-cadabra.github.io/practicas/bpmn/cap03/viaje.bpmn) y ábrelo en Camunda Modeler. Si el navegador lo enseña como texto, usa «Guardar enlace como…».\n"
+      ],
+      [
+        " El corrector no lo tiene en cuenta.",
+        ""
+      ]
+    ],
+    "04": [
+      [
+        "- [ ] Prepara la práctica y abre `~/Proyectos/practicas-bpmn/cap04/viaje.bpmn`:\n\n  ```bash\n  python3 -I ~/Proyectos/forja-skills/herramientas/practica.py bpmn preparar 04\n  ```\n\n",
+        "- [ ] Descarga [`viaje.bpmn`](https://java-cadabra.github.io/practicas/bpmn/cap04/viaje.bpmn) y ábrelo en Camunda Modeler. Si el navegador lo enseña como texto, usa «Guardar enlace como…».\n"
+      ]
+    ]
+  },
+  "cambios_svg": [
+    [
+      ">ACTUALIZAR<",
+      ">CURSO<"
+    ],
+    [
+      "Aquí solo sale lo estudiado: las tarjetas con candado se abren al estudiar su capítulo.",
+      "Las tarjetas con candado se abren al publicarse su capítulo."
+    ],
+    [
+      "estudio: estudiado → python3 -I herramientas/tutorial.py bpmn",
+      "java-cadabra.github.io/cursos/bpmn"
+    ]
+  ],
+  "licencia": "El texto, los ejemplos y los diagramas de este curso son propios. Los diagramas están dibujados con [bpmn-js](https://github.com/bpmn-io/bpmn-js), de [bpmn.io](https://bpmn.io), y por eso llevan su marca. Las fuentes de cada capítulo están enlazadas al final y son de sus autores ([detalle](/licencias/bpmn.txt)). No es un curso oficial ni tiene relación con Camunda ni con el Object Management Group. Camunda es una marca de Camunda Services GmbH, y BPMN y DMN, del Object Management Group."
+}

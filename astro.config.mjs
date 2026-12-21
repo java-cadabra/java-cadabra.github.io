@@ -38,6 +38,7 @@ export default defineConfig({
         { label: "Java: fundamentos", collapsed: true, items: [{ autogenerate: { directory: "cursos/java-fundamentos" } }] },
         { label: "Lombok", collapsed: true, items: [{ autogenerate: { directory: "cursos/lombok" } }] },
         { label: "Maven", collapsed: true, items: [{ autogenerate: { directory: "cursos/maven" } }] },
+        { label: "BPMN, DMN y FEEL", collapsed: true, items: [{ autogenerate: { directory: "cursos/bpmn" } }] },
         { label: "Micrometer", collapsed: true, items: [{ autogenerate: { directory: "cursos/micrometer" } }] },
       ],
       head: [

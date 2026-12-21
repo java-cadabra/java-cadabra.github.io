@@ -1,0 +1,15 @@
+Tutorial de BPMN, DMN y FEEL - https://java-cadabra.github.io/cursos/bpmn/
+
+El texto, los ejemplos y los diagramas de este curso son propios. No reproduce ninguna de sus fuentes: las usa para
+comprobar lo que explica y las enlaza al final de cada capítulo.
+
+Fuentes consultadas, con derechos de sus autores:
+
+- Documentación de Camunda 8 (https://docs.camunda.io/): Copyright (c) Camunda Services GmbH, licencia Creative
+  Commons Attribution-ShareAlike.
+
+Los diagramas de BPMN están dibujados con bpmn-js 18.33.1 (https://github.com/bpmn-io/bpmn-js), Copyright (c)
+2014-present Camunda Services GmbH. Su licencia pide que la marca de bpmn.io se vea en cada diagrama.
+
+Camunda es una marca de Camunda Services GmbH. BPMN y DMN son marcas del Object Management Group. El icono del curso
+es propio. Este curso no es oficial ni tiene relación con ninguno de los dos.

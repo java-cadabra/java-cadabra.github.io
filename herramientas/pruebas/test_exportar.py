@@ -236,6 +236,15 @@ class Cursos(unittest.TestCase):
         with self.assertRaises(exportar.ErrorExportacion):
             self.exportar(practicas=True)
 
+    def test_practica_que_parte_de_un_diagrama(self):
+        carpeta = self.tutorial / "comprobaciones/01"
+        carpeta.mkdir(parents=True)
+        (carpeta / "preparar.sh").write_text('cp "$(dirname "$0")/viaje.bpmn" .\n')
+        (carpeta / "viaje.bpmn").write_text("<definitions/>")
+        self.exportar(practicas=True)
+        publicado = [str(p.relative_to(self.web / "public/practicas/x")) for p in (self.web / "public/practicas/x").rglob("*") if p.is_file()]
+        self.assertEqual(publicado, ["cap01/viaje.bpmn"])   # el guion copiaría un archivo que no está
+
     def test_pestanas_como_apartados(self):
         uno = self.exportar()["01-uno"]
         self.assertNotIn("~~~", uno)
