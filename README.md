@@ -31,6 +31,7 @@ Los originales no son públicos. Para exportar hace falta un `origenes.local.jso
 ```json
 {
   "articulos": "~/ruta/de/los/articulos",
+  "academia": "~/ruta/del/plan/academia.json",
   "cursos": { "likec4": "~/ruta/del/tutorial" },
   "vetados": ["texto que nunca debe salir"]
 }
@@ -41,6 +42,10 @@ En los cursos, las pestañas del original (`~~~tabs`, como Maven y Gradle) salen
 **Premio del curso**: en un curso con borradores, la chuleta completa sale como premio. El original la dibuja en `_img/premio.svg` (y `premio_2.svg`… si la chuleta tiene varias hojas), con lo escrito abierto y con candado las tarjetas de los capítulos que faltan. El exportador la copia a `public/img/cursos/<curso>/premio/`, añade a la presentación el apartado «Tu premio al terminar» y escribe `src/premios/<curso>/premio.json` (tarjetas, cuántas están abiertas e imágenes). La página de cursos lo anuncia en su entrada, a la mitad del ancho junto al saludo (uno debajo del otro en el móvil), con el conejo del trofeo. Con ese JSON, pone en la tarjeta del curso la miniatura de la primera hoja, la línea «Premio: su chuleta · N de M tarjetas abiertas» y una barra de avance. Sin borradores o sin `premio.svg` no sale, y el exportador lo dice.
 
 **Prácticas para descargar**: con `"practicas": true` en el JSON del curso (hoy, los de Git, Maven y BPMN), el exportador copia el `comprobaciones/NN/preparar.sh` de cada capítulo publicado a `public/practicas/<curso>/capNN.sh`. Monta el repositorio de partida de la práctica en la carpeta en la que se lanza. Si la práctica parte de un diagrama (`comprobaciones/NN/*.bpmn`), copia el diagrama a `capNN/` en vez del guion.
+
+**Orden de los cursos**: `exportar.py rutas` (también lo hace `todo`) escribe `src/rutas.json` desde el plan de la academia (`academia` en `origenes.local.json`): los itinerarios, todos los cursos del plan, publicados (con su enlace) y previstos (sin él), y las relaciones entre ellos (`conviene antes`, `ayuda antes`, `sigue en`…). Del plan solo salen el id, el título, el itinerario y el tipo (curso o artículo): ni fechas ni notas. Las ideas marcadas como propuesta no salen. Un curso de `cursos/` que no esté en el plan para la exportación. Con él se hacen los itinerarios (`src/itinerarios.ts`), el mapa, la barra lateral de cada curso y sus avisos de antes y después.
+
+**Barra lateral dentro de un curso**: `src/routeData.ts` (el `routeMiddleware` de Starlight) la reordena en cada página de `/cursos/<curso>/`: primero ese curso, abierto; luego «Antes, conviene» (los `conviene antes` y, con la insignia «opcional», los `ayuda antes`) y «Después» (cualquier relación que sale del curso), con los publicados primero y como mucho dos previstos, en gris, con «próximamente» y sin poder pulsarse; y al final «Otros cursos», plegado y por itinerario, solo con los publicados. Un artículo publicado (como el de SDKMAN) sale con la insignia «artículo». Fuera de los cursos, la barra es la de `astro.config.mjs`. Los logos de los enlaces y el guion que deja abiertas solo las secciones del curso están en `src/componentes/Barra.astro`.
 
 Carpetas generadas, que se borran y se rehacen al exportar: `src/content/blog`, `src/content/docs/cursos/<curso>`, `src/premios/<curso>`, `public/img/blog`, `public/img/cursos/<curso>` y `public/practicas/<curso>`.
 
@@ -67,7 +72,7 @@ La propiedad `cabecera` de un artículo es el nombre de un SVG de 1280 × 640, c
 
 ## El conejo
 
-`src/componentes/Personaje.astro` pone el conejo de cuerpo entero en la postura que se le pida, en claro o en oscuro según el tema. Las posturas están en `public/logos/personaje`; son copias de los logos de la marca, y solo están las que se usan. La postura `trofeo` (el conejo levanta un trofeo lleno de chuletas) se hizo para la página de cursos a partir de `saluda` y todavía no está entre los logos de la marca.
+`src/componentes/Personaje.astro` pone el conejo de cuerpo entero en la postura que se le pida, en claro o en oscuro según el tema. Las posturas están en `public/logos/personaje`; son copias de los logos de la marca, y solo están las que se usan. Tres posturas se hicieron aquí a partir de `saluda` y todavía no están entre los logos de la marca: `trofeo` (levanta un trofeo lleno de chuletas), para la página de cursos; `mapa` (sostiene un mapa desplegado con una ruta hasta una ✕), para el mapa de cursos; y `senala` (señala con la varita, con destellos en la punta), para «Empieza aquí», el aviso de antes de empezar y la tarjeta del final de cada curso.
 
 `src/componentes/SigueLeyendo.astro` cierra cada artículo con otro que comparta etiquetas, el curso de su tecnología, si lo hay, y el RSS.
 
@@ -75,7 +80,7 @@ La propiedad `cabecera` de un artículo es el nombre de un SVG de 1280 × 640, c
 
 La portada es la de la chistera, en español (`src/pages/index.astro`) y en inglés (`src/pages/en/index.astro`). Es HTML propio, sin Starlight, con su estilo y su guion en `public/portada.css` y `public/portada.js`. Los cursos y los cuatro últimos artículos salen solos en la española. Las cifras de `forja` se copian a mano: al publicar una skill o volver a medirla, hay que actualizarlas en las dos. El resto de la web va solo en español.
 
-Cada curso dice su `itinerario` en `cursos/<curso>.json` (testing, arquitectura, codigo…, la lista y su orden en `src/itinerarios.ts`, los de la academia de forja-skills): la página de cursos los agrupa por él y no muestra los itinerarios sin cursos. Un itinerario que no está en la lista para la compilación.
+Cada curso dice su `itinerario` en `cursos/<curso>.json` (testing, arquitectura, codigo…, la lista y su orden salen de `src/rutas.json`, los de la academia de forja-skills): la página de cursos los agrupa por él y no muestra los itinerarios sin cursos. Un itinerario que no está en la lista para la compilación.
 
 Cada curso necesita la licencia de la documentación que adapta en `public/licencias/<curso>.txt` y su aviso en el campo `licencia` de `cursos/<curso>.json`. Sin el archivo, el exportador se para.
 

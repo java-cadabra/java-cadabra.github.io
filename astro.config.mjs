@@ -29,6 +29,8 @@ export default defineConfig({
       },
       // Los mensajes de error (bloques text) son líneas largas: se parten para leerlos enteros.
       expressiveCode: { defaultProps: { overridesByLang: { text: { wrap: true } } }, shiki: { langs: [{ ...likec4, name: "likec4" }] } },
+      // Dentro de un curso, la barra se reordena: ese curso, los de antes y después y el resto (src/routeData.ts)
+      routeMiddleware: "./src/routeData.ts",
       sidebar: [
         // Plegados: solo se abre el curso que se está leyendo (src/componentes/Barra.astro)
         { label: "Git", collapsed: true, items: [{ autogenerate: { directory: "cursos/git" } }] },

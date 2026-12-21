@@ -9,6 +9,7 @@ Uso (desde cualquier carpeta):
   python3 -I herramientas/exportar.py articulos [--borradores]   solo artículos (estado: publicado)
   python3 -I herramientas/exportar.py curso likec4               solo un curso (capítulos con estudio: estudiado;
                                                                  con "borradores" en su JSON, también los demás, avisados)
+  python3 -I herramientas/exportar.py rutas                       solo el orden de los cursos (src/rutas.json, desde academia.json)
   python3 -I herramientas/exportar.py ordenar-imagenes [--aplicar]
 
 Las rutas de los originales y los nombres que no pueden salir están en origenes.local.json, que no se versiona (ver README).
@@ -640,12 +641,61 @@ def curso(nombre, origen=None):
     print(f"Curso {nombre}: {len(capitulos)} capítulos, {len(destinos)} imágenes.")
 
 
+def rutas(academia=None, blog=None):
+    """El orden de los cursos para la web (ADR-0059 de forja-skills): src/rutas.json con los itinerarios, los cursos
+    (publicados y previstos) y sus relaciones, desde temas/academia.json. De lo privado del plan (fechas, notas, enlaces a
+    Obsidian) no sale nada: solo id, título, itinerario, si está publicado y adónde lleva."""
+    ruta = Path(academia or locales()["academia"]).expanduser()
+    plan = json.loads(ruta.read_text(encoding="utf-8"))
+    raiz = ruta.parent  # temas/ de forja-skills, donde están las fichas
+    blog = Path(blog).expanduser() if blog else carpeta_articulos()
+    cursos = []
+    for c in plan["cursos"]:
+        if c.get("propuesta"):  # 💡 por confirmar: no se anuncia
+            continue
+        tema = c.get("tema")
+        ident = c.get("id") or tema.split("/")[-1]
+        web = WEB / "cursos" / f"{ident}.json"
+        d = {"id": ident, "titulo": c.get("titulo") or ident, "itinerario": c["itinerario"], "tipo": "curso", "href": None}
+        if web.is_file():
+            d["titulo"], d["href"] = json.loads(web.read_text(encoding="utf-8"))["tema"], f"/cursos/{ident}/"
+        elif tema and not c.get("titulo") and (ficha := raiz / tema / f"{ident}.md").is_file():
+            d["titulo"] = leer_nota(ficha)[0].get("title") or ident
+        if c.get("formato") == "post":
+            d["tipo"] = "articulo"
+            nota = blog / f"{c.get('articulo')}.md"
+            if c.get("articulo") and nota.is_file():
+                props, _ = leer_nota(nota)
+                if props.get("estado") == "publicado":
+                    d["href"] = f"/blog/{props.get('slug') or slug(nota.stem)}/"
+        d["publicado"] = d["href"] is not None
+        cursos.append(d)
+    ids = {d["id"] for d in cursos}
+    sin_plan = sorted(p.stem for p in (WEB / "cursos").glob("*.json") if p.stem not in ids)
+    if sin_plan:
+        raise ErrorExportacion(f"cursos de la web que no están en academia.json: {', '.join(sin_plan)}")
+    itinerarios = [{"id": i["id"], "titulo": i["titulo"]} for i in plan["itinerarios"]]
+    for d in cursos:
+        if d["itinerario"] not in {i["id"] for i in itinerarios}:
+            raise ErrorExportacion(f"{d['id']}: itinerario desconocido «{d['itinerario']}»")
+    relaciones = [{"de": r["de"], "a": r["a"], "tipo": r["tipo"]} for r in plan.get("relaciones", [])
+                  if r["de"] in ids and r["a"] in ids]
+    datos = {"itinerarios": itinerarios, "cursos": cursos, "relaciones": relaciones}
+    texto = json.dumps(datos, ensure_ascii=False, indent=2) + "\n"
+    if PRIVADO.search(texto):
+        raise ErrorExportacion(f"src/rutas.json llevaría algo privado: {PRIVADO.search(texto)[0]}")
+    (WEB / "src" / "rutas.json").write_text(texto, encoding="utf-8")
+    publicados = sum(d["publicado"] for d in cursos)
+    print(f"Rutas: {len(cursos)} cursos ({publicados} publicados), {len(relaciones)} relaciones.")
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = p.add_subparsers(dest="orden", required=True)
     for orden in ("todo", "articulos"):
         sub.add_parser(orden).add_argument("--borradores", action="store_true", help="solo para verlos en local")
     sub.add_parser("curso").add_argument("nombre")
+    sub.add_parser("rutas")
     sub.add_parser("ordenar-imagenes").add_argument("--aplicar", action="store_true")
     a = p.parse_args()
     try:
@@ -655,6 +705,8 @@ def main():
         if a.orden == "todo":
             for conf in sorted((WEB / "cursos").glob("*.json")):
                 curso(conf.stem)
+        if a.orden in ("todo", "rutas"):
+            rutas()
         if a.orden == "curso":
             curso(a.nombre)
         if a.orden == "ordenar-imagenes":

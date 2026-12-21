@@ -1,26 +1,32 @@
 ---
-// La barra lateral de Starlight, con el logo de cada curso junto a su nombre. Starlight no admite iconos en los grupos:
-// se ponen con CSS, y cada grupo se reconoce por los enlaces que contiene.
+// La barra lateral de Starlight, con el logo de cada curso junto a su nombre. Starlight no admite iconos en los grupos ni
+// en los enlaces: se ponen con CSS. Cada grupo de curso se reconoce por los enlaces que contiene; los enlaces a cursos
+// de «Antes, conviene», «Después» y «Otros cursos» (src/routeData.ts), por su dirección.
 import Default from "@astrojs/starlight/components/Sidebar.astro";
 import { cursos } from "../cursos";
+import rutas from "../rutas.json";
 import { legible, logo } from "../tecnologias";
 
-const estilos = cursos.flatMap(({ icono, href }) => {
+const fondo = (url: string) => `{ content: ""; background-image: url("${url}"); }`;
+const svg = (dibujo: { hex: string; path: string }, tema: "claro" | "oscuro") => "data:image/svg+xml," + encodeURIComponent(
+  `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="${legible(dibujo.hex, tema)}"><path d="${dibujo.path}"/></svg>`);
+const reglas = (selector: string, icono: string) => {
   const dibujo = logo(icono);
   if (!dibujo) return [];
-  const grupo = `.top-level > li > details:has(a[href^="${href}"]) > summary .group-label::before`;
-  const fondo = (url: string) => `{ content: ""; background-image: url("${url}"); }`;
-  if (typeof dibujo === "string") return [grupo + fondo(dibujo)];
-  const svg = (tema: "claro" | "oscuro") => "data:image/svg+xml," + encodeURIComponent(
-    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="${legible(dibujo.hex, tema)}"><path d="${dibujo.path}"/></svg>`);
-  return [grupo + fondo(svg("oscuro")), `:root[data-theme="light"] ${grupo}${fondo(svg("claro"))}`];
-}).join("\n");
+  if (typeof dibujo === "string") return [selector + fondo(dibujo)];
+  return [selector + fondo(svg(dibujo, "oscuro")), `:root[data-theme="light"] ${selector}${fondo(svg(dibujo, "claro"))}`];
+};
+const icono = (id: string) => cursos.find((c) => c.id === id)?.icono ?? id;
+const estilos = [
+  ...cursos.flatMap(({ icono, href }) => reglas(`.top-level > li > details:has(a[href^="${href}"]):not(:has(a:is(.curso-relacion, .curso-otro))) > summary .group-label::before`, icono)),
+  ...rutas.cursos.flatMap((c) => reglas(`.sidebar-content a:is(.curso-relacion, .curso-otro)[href="${c.href ?? `/cursos/mapa/#${c.id}`}"]::before`, icono(c.id))),
+].join("\n");
 // El guion del final: Starlight recuerda en la sesión los grupos que se abren o cierran a mano; así, al cambiar de
-// página, solo queda abierto el curso que se lee.
+// página, solo quedan abiertos el curso que se lee y sus secciones de antes y después.
 ---
 
 <style is:inline set:html={estilos} />
 <Default />
 <script is:inline>
-  document.querySelectorAll(".top-level > li > details").forEach((d) => { d.open = !!d.querySelector('[aria-current="page"]'); });
+  document.querySelectorAll(".top-level > li > details").forEach((d) => { d.open = !!d.querySelector('[aria-current="page"], a.curso-relacion'); });
 </script>

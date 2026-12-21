@@ -1,6 +1,7 @@
 import contextlib
 import importlib.util
 import io
+import json
 import tempfile
 import unittest
 from pathlib import Path
@@ -265,6 +266,65 @@ class Cursos(unittest.TestCase):
         ruta.write_text(ruta.read_text() + "\n- [Métricas](../../../spring/spring-boot/docs/4/m.md) (nota) · [oficial](https://x.org/m)\n")
         self.assertIn("- [Métricas](https://x.org/m) (nota)", self.exportar()["01-uno"])
 
+
+
+class Rutas(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        raiz = Path(tmp.name)
+        self.web, self.temas, self.blog = raiz / "web", raiz / "temas", raiz / "blog"
+        for c in (self.web / "cursos", self.web / "src", self.temas / "testing/assertj", self.blog):
+            c.mkdir(parents=True)
+        original = exportar.WEB
+        exportar.WEB = self.web
+        self.addCleanup(setattr, exportar, "WEB", original)
+        (self.web / "cursos/junit.json").write_text('{"tema": "JUnit"}', encoding="utf-8")
+        (self.temas / "testing/assertj/assertj.md").write_text("---\ntitle: AssertJ\n---\n", encoding="utf-8")
+        (self.blog / "SDKMAN.md").write_text("---\nestado: publicado\nslug: varios-jdk\n---\n", encoding="utf-8")
+        self.plan = {
+            "itinerarios": [{"id": "testing", "titulo": "🧪 Testing"}, {"id": "codigo", "titulo": "☕ Código"}],
+            "cursos": [
+                {"tema": "testing/junit", "itinerario": "testing"},
+                {"tema": "testing/assertj", "itinerario": "testing", "columna": "siguiente", "cuando": "2027-T1"},
+                {"id": "sdkman", "titulo": "SDKMAN", "itinerario": "codigo", "formato": "post", "articulo": "SDKMAN",
+                 "nota": "privada"},
+                {"id": "idea", "titulo": "Idea", "itinerario": "codigo", "propuesta": True},
+                {"id": "docker", "titulo": "Docker", "itinerario": "codigo",
+                 "enlace": "obsidian://open?vault=cerebro-digital"},
+            ],
+            "relaciones": [{"de": "junit", "a": "assertj", "tipo": "conviene antes"},
+                           {"de": "sdkman", "a": "junit", "tipo": "ayuda antes"},
+                           {"de": "junit", "a": "lejano", "tipo": "sigue en"},
+                           {"de": "idea", "a": "junit", "tipo": "sigue en"}],
+        }
+
+    def rutas(self):
+        plan = self.temas / "academia.json"
+        plan.write_text(json.dumps(self.plan), encoding="utf-8")
+        with contextlib.redirect_stdout(io.StringIO()):
+            exportar.rutas(academia=plan, blog=self.blog)
+        return json.loads((self.web / "src/rutas.json").read_text(encoding="utf-8"))
+
+    def test_publicados_previstos_y_articulos(self):
+        cursos = {c["id"]: c for c in self.rutas()["cursos"]}
+        self.assertEqual(cursos["junit"], {"id": "junit", "titulo": "JUnit", "itinerario": "testing", "tipo": "curso",
+                                           "href": "/cursos/junit/", "publicado": True})
+        self.assertEqual((cursos["assertj"]["titulo"], cursos["assertj"]["publicado"]), ("AssertJ", False))
+        self.assertEqual((cursos["sdkman"]["tipo"], cursos["sdkman"]["href"]), ("articulo", "/blog/varios-jdk/"))
+        self.assertNotIn("idea", cursos)
+
+    def test_nada_privado_y_solo_relaciones_entre_cursos_del_plan(self):
+        datos = self.rutas()
+        texto = json.dumps(datos, ensure_ascii=False)
+        for privado in ("2027-T1", "privada", "obsidian://", "siguiente"):
+            self.assertNotIn(privado, texto)
+        self.assertEqual([(r["de"], r["a"]) for r in datos["relaciones"]], [("junit", "assertj"), ("sdkman", "junit")])
+
+    def test_curso_de_la_web_fuera_del_plan(self):
+        (self.web / "cursos/lombok.json").write_text('{"tema": "Lombok"}', encoding="utf-8")
+        with self.assertRaisesRegex(exportar.ErrorExportacion, "lombok"):
+            self.rutas()
 
 if __name__ == "__main__":
     unittest.main()

@@ -1,0 +1,551 @@
+{
+  "itinerarios": [
+    {
+      "id": "herramientas",
+      "titulo": "🧰 Herramientas y despliegue"
+    },
+    {
+      "id": "testing",
+      "titulo": "🧪 Testing"
+    },
+    {
+      "id": "arquitectura",
+      "titulo": "🏛️ Arquitectura y DDD"
+    },
+    {
+      "id": "codigo",
+      "titulo": "☕ Código Java"
+    },
+    {
+      "id": "construccion",
+      "titulo": "🔧 Construcción"
+    },
+    {
+      "id": "spring",
+      "titulo": "🌱 Spring y persistencia"
+    },
+    {
+      "id": "procesos",
+      "titulo": "⚙️ Procesos"
+    },
+    {
+      "id": "integracion",
+      "titulo": "🔗 Integración y resiliencia"
+    },
+    {
+      "id": "observabilidad",
+      "titulo": "📈 Observabilidad"
+    },
+    {
+      "id": "interfaz",
+      "titulo": "🖥️ Interfaz"
+    }
+  ],
+  "cursos": [
+    {
+      "id": "git",
+      "titulo": "Git",
+      "itinerario": "herramientas",
+      "tipo": "curso",
+      "href": "/cursos/git/",
+      "publicado": true
+    },
+    {
+      "id": "github-actions",
+      "titulo": "GitHub Actions",
+      "itinerario": "herramientas",
+      "tipo": "curso",
+      "href": null,
+      "publicado": false
+    },
+    {
+      "id": "docker",
+      "titulo": "Docker",
+      "itinerario": "herramientas",
+      "tipo": "curso",
+      "href": null,
+      "publicado": false
+    },
+    {
+      "id": "podman",
+      "titulo": "Podman",
+      "itinerario": "herramientas",
+      "tipo": "articulo",
+      "href": null,
+      "publicado": false
+    },
+    {
+      "id": "junit",
+      "titulo": "JUnit",
+      "itinerario": "testing",
+      "tipo": "curso",
+      "href": "/cursos/junit/",
+      "publicado": true
+    },
+    {
+      "id": "assertj",
+      "titulo": "AssertJ",
+      "itinerario": "testing",
+      "tipo": "curso",
+      "href": null,
+      "publicado": false
+    },
+    {
+      "id": "mockito",
+      "titulo": "Mockito",
+      "itinerario": "testing",
+      "tipo": "curso",
+      "href": null,
+      "publicado": false
+    },
+    {
+      "id": "testcontainers",
+      "titulo": "Testcontainers",
+      "itinerario": "testing",
+      "tipo": "curso",
+      "href": null,
+      "publicado": false
+    },
+    {
+      "id": "datafaker",
+      "titulo": "DataFaker",
+      "itinerario": "testing",
+      "tipo": "curso",
+      "href": null,
+      "publicado": false
+    },
+    {
+      "id": "instancio",
+      "titulo": "Instancio",
+      "itinerario": "testing",
+      "tipo": "curso",
+      "href": null,
+      "publicado": false
+    },
+    {
+      "id": "likec4",
+      "titulo": "LikeC4",
+      "itinerario": "arquitectura",
+      "tipo": "curso",
+      "href": "/cursos/likec4/",
+      "publicado": true
+    },
+    {
+      "id": "archunit",
+      "titulo": "ArchUnit",
+      "itinerario": "arquitectura",
+      "tipo": "curso",
+      "href": "/cursos/archunit/",
+      "publicado": true
+    },
+    {
+      "id": "jmolecules",
+      "titulo": "jMolecules",
+      "itinerario": "arquitectura",
+      "tipo": "curso",
+      "href": null,
+      "publicado": false
+    },
+    {
+      "id": "spring-modulith",
+      "titulo": "Spring Modulith",
+      "itinerario": "arquitectura",
+      "tipo": "curso",
+      "href": null,
+      "publicado": false
+    },
+    {
+      "id": "axon",
+      "titulo": "Axon",
+      "itinerario": "arquitectura",
+      "tipo": "curso",
+      "href": null,
+      "publicado": false
+    },
+    {
+      "id": "lombok",
+      "titulo": "Lombok",
+      "itinerario": "codigo",
+      "tipo": "curso",
+      "href": "/cursos/lombok/",
+      "publicado": true
+    },
+    {
+      "id": "mapstruct",
+      "titulo": "MapStruct",
+      "itinerario": "codigo",
+      "tipo": "curso",
+      "href": null,
+      "publicado": false
+    },
+    {
+      "id": "java-fundamentos",
+      "titulo": "Java: fundamentos",
+      "itinerario": "codigo",
+      "tipo": "curso",
+      "href": "/cursos/java-fundamentos/",
+      "publicado": true
+    },
+    {
+      "id": "java",
+      "titulo": "Java",
+      "itinerario": "codigo",
+      "tipo": "curso",
+      "href": null,
+      "publicado": false
+    },
+    {
+      "id": "sdkman",
+      "titulo": "SDKMAN",
+      "itinerario": "codigo",
+      "tipo": "articulo",
+      "href": "/blog/varios-jdk-con-sdkman/",
+      "publicado": true
+    },
+    {
+      "id": "java-money",
+      "titulo": "Java Money (JSR 354)",
+      "itinerario": "codigo",
+      "tipo": "curso",
+      "href": null,
+      "publicado": false
+    },
+    {
+      "id": "graalvm",
+      "titulo": "GraalVM",
+      "itinerario": "construccion",
+      "tipo": "curso",
+      "href": null,
+      "publicado": false
+    },
+    {
+      "id": "gradle",
+      "titulo": "Gradle",
+      "itinerario": "construccion",
+      "tipo": "curso",
+      "href": null,
+      "publicado": false
+    },
+    {
+      "id": "maven",
+      "titulo": "Maven",
+      "itinerario": "construccion",
+      "tipo": "curso",
+      "href": "/cursos/maven/",
+      "publicado": true
+    },
+    {
+      "id": "spring-boot",
+      "titulo": "Spring Boot",
+      "itinerario": "spring",
+      "tipo": "curso",
+      "href": null,
+      "publicado": false
+    },
+    {
+      "id": "spring-data-jpa",
+      "titulo": "Spring Data JPA",
+      "itinerario": "spring",
+      "tipo": "curso",
+      "href": null,
+      "publicado": false
+    },
+    {
+      "id": "flyway",
+      "titulo": "Flyway",
+      "itinerario": "spring",
+      "tipo": "curso",
+      "href": null,
+      "publicado": false
+    },
+    {
+      "id": "hibernate",
+      "titulo": "Hibernate ORM",
+      "itinerario": "spring",
+      "tipo": "curso",
+      "href": null,
+      "publicado": false
+    },
+    {
+      "id": "spring-framework",
+      "titulo": "Spring Framework",
+      "itinerario": "spring",
+      "tipo": "curso",
+      "href": null,
+      "publicado": false
+    },
+    {
+      "id": "spring-security",
+      "titulo": "Spring Security",
+      "itinerario": "spring",
+      "tipo": "curso",
+      "href": null,
+      "publicado": false
+    },
+    {
+      "id": "camunda",
+      "titulo": "Camunda",
+      "itinerario": "procesos",
+      "tipo": "curso",
+      "href": null,
+      "publicado": false
+    },
+    {
+      "id": "spring-batch",
+      "titulo": "Spring Batch",
+      "itinerario": "procesos",
+      "tipo": "curso",
+      "href": null,
+      "publicado": false
+    },
+    {
+      "id": "bpmn",
+      "titulo": "BPMN, DMN y FEEL",
+      "itinerario": "procesos",
+      "tipo": "curso",
+      "href": "/cursos/bpmn/",
+      "publicado": true
+    },
+    {
+      "id": "resilience4j",
+      "titulo": "Resilience4j",
+      "itinerario": "integracion",
+      "tipo": "curso",
+      "href": null,
+      "publicado": false
+    },
+    {
+      "id": "springdoc-openapi",
+      "titulo": "SpringDoc OpenAPI",
+      "itinerario": "integracion",
+      "tipo": "curso",
+      "href": null,
+      "publicado": false
+    },
+    {
+      "id": "spring-cloud-stream",
+      "titulo": "Spring Cloud Stream",
+      "itinerario": "integracion",
+      "tipo": "curso",
+      "href": null,
+      "publicado": false
+    },
+    {
+      "id": "micrometer",
+      "titulo": "Micrometer",
+      "itinerario": "observabilidad",
+      "tipo": "curso",
+      "href": "/cursos/micrometer/",
+      "publicado": true
+    },
+    {
+      "id": "opentelemetry",
+      "titulo": "OpenTelemetry",
+      "itinerario": "observabilidad",
+      "tipo": "curso",
+      "href": null,
+      "publicado": false
+    },
+    {
+      "id": "vaadin",
+      "titulo": "Vaadin",
+      "itinerario": "interfaz",
+      "tipo": "curso",
+      "href": null,
+      "publicado": false
+    },
+    {
+      "id": "mongodb",
+      "titulo": "MongoDB",
+      "itinerario": "spring",
+      "tipo": "curso",
+      "href": null,
+      "publicado": false
+    },
+    {
+      "id": "neo4j",
+      "titulo": "Neo4j",
+      "itinerario": "spring",
+      "tipo": "curso",
+      "href": null,
+      "publicado": false
+    }
+  ],
+  "relaciones": [
+    {
+      "de": "junit",
+      "a": "assertj",
+      "tipo": "conviene antes"
+    },
+    {
+      "de": "assertj",
+      "a": "mockito",
+      "tipo": "conviene antes"
+    },
+    {
+      "de": "mockito",
+      "a": "testcontainers",
+      "tipo": "conviene antes"
+    },
+    {
+      "de": "junit",
+      "a": "archunit",
+      "tipo": "conviene antes"
+    },
+    {
+      "de": "likec4",
+      "a": "archunit",
+      "tipo": "del diagrama a la regla"
+    },
+    {
+      "de": "archunit",
+      "a": "jmolecules",
+      "tipo": "sigue en"
+    },
+    {
+      "de": "jmolecules",
+      "a": "spring-modulith",
+      "tipo": "sigue en"
+    },
+    {
+      "de": "lombok",
+      "a": "mapstruct",
+      "tipo": "sigue en"
+    },
+    {
+      "de": "micrometer",
+      "a": "opentelemetry",
+      "tipo": "sigue en"
+    },
+    {
+      "de": "spring-boot",
+      "a": "spring-data-jpa",
+      "tipo": "conviene antes"
+    },
+    {
+      "de": "spring-data-jpa",
+      "a": "flyway",
+      "tipo": "sigue en"
+    },
+    {
+      "de": "spring-boot",
+      "a": "camunda",
+      "tipo": "conviene antes"
+    },
+    {
+      "de": "java-fundamentos",
+      "a": "java",
+      "tipo": "sigue en"
+    },
+    {
+      "de": "java-fundamentos",
+      "a": "lombok",
+      "tipo": "conviene antes"
+    },
+    {
+      "de": "maven",
+      "a": "gradle",
+      "tipo": "sigue en"
+    },
+    {
+      "de": "spring-framework",
+      "a": "spring-boot",
+      "tipo": "conviene antes"
+    },
+    {
+      "de": "hibernate",
+      "a": "spring-data-jpa",
+      "tipo": "conviene antes"
+    },
+    {
+      "de": "spring-boot",
+      "a": "spring-security",
+      "tipo": "sigue en"
+    },
+    {
+      "de": "assertj",
+      "a": "datafaker",
+      "tipo": "sigue en"
+    },
+    {
+      "de": "datafaker",
+      "a": "instancio",
+      "tipo": "sigue en"
+    },
+    {
+      "de": "spring-cloud-stream",
+      "a": "resilience4j",
+      "tipo": "sigue en"
+    },
+    {
+      "de": "camunda",
+      "a": "spring-batch",
+      "tipo": "sigue en"
+    },
+    {
+      "de": "sdkman",
+      "a": "java-fundamentos",
+      "tipo": "conviene antes"
+    },
+    {
+      "de": "java",
+      "a": "java-money",
+      "tipo": "sigue en"
+    },
+    {
+      "de": "git",
+      "a": "github-actions",
+      "tipo": "conviene antes"
+    },
+    {
+      "de": "docker",
+      "a": "podman",
+      "tipo": "sigue en"
+    },
+    {
+      "de": "docker",
+      "a": "testcontainers",
+      "tipo": "conviene antes"
+    },
+    {
+      "de": "jmolecules",
+      "a": "axon",
+      "tipo": "sigue en"
+    },
+    {
+      "de": "bpmn",
+      "a": "camunda",
+      "tipo": "conviene antes"
+    },
+    {
+      "de": "java-fundamentos",
+      "a": "junit",
+      "tipo": "conviene antes"
+    },
+    {
+      "de": "java-fundamentos",
+      "a": "maven",
+      "tipo": "conviene antes"
+    },
+    {
+      "de": "java-fundamentos",
+      "a": "micrometer",
+      "tipo": "conviene antes"
+    },
+    {
+      "de": "maven",
+      "a": "junit",
+      "tipo": "ayuda antes"
+    },
+    {
+      "de": "maven",
+      "a": "lombok",
+      "tipo": "ayuda antes"
+    },
+    {
+      "de": "maven",
+      "a": "micrometer",
+      "tipo": "ayuda antes"
+    }
+  ]
+}

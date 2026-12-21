@@ -159,3 +159,10 @@ pre.mermaid:not([data-processed]) { visibility: hidden; }
 /* ── Listas de tareas ── */
 .sl-markdown-content ul:has(> li > input[type="checkbox"]) { list-style: none; padding-inline-start: 0; }
 .sl-markdown-content li > input[type="checkbox"] { margin-inline-end: .4rem; }
+
+/* Barra lateral dentro de un curso (src/routeData.ts): logos en los enlaces a otros cursos y los previstos, en gris y sin poder pulsarse */
+.sidebar-content a:is(.curso-relacion, .curso-otro)::before { flex: none; width: 1rem; height: 1rem; margin-inline-end: .5rem; background: center / contain no-repeat; }
+.sidebar-content a:is(.curso-relacion, .curso-otro) { display: flex; align-items: center; }
+.sidebar-content a.curso-previsto { opacity: .55; pointer-events: none; cursor: default; }
+.sidebar-content a.curso-previsto .sl-badge { background: transparent; color: inherit; border: 1px dashed currentColor; border-radius: 999px; font-family: var(--sl-font); font-weight: 500; padding: .05rem .5rem; }
+.sidebar-content a.curso-relacion .sl-badge.note { background: transparent; color: inherit; border: 1px solid currentColor; border-radius: 999px; font-family: var(--sl-font); font-weight: 500; padding: .05rem .5rem; opacity: .8; }
