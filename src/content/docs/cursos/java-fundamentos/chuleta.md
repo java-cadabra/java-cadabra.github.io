@@ -13,3 +13,11 @@ Todavía no hay capítulos revisados: aquí está la sintaxis de cada capítulo 
 ### [02 · Variables y tipos](/cursos/java-fundamentos/02-variables-y-tipos/)
 
 <img src="/img/cursos/java-fundamentos/comunes/02-chuleta.svg" alt="Chuleta del capítulo 02" width="853" height="326" loading="lazy" />
+
+### [03 · Operadores](/cursos/java-fundamentos/03-operadores/)
+
+<img src="/img/cursos/java-fundamentos/comunes/03-chuleta.svg" alt="Chuleta del capítulo 03" width="853" height="407" loading="lazy" />
+
+### [04 · Conversiones](/cursos/java-fundamentos/04-conversiones/)
+
+<img src="/img/cursos/java-fundamentos/comunes/04-chuleta.svg" alt="Chuleta del capítulo 04" width="853" height="353" loading="lazy" />

@@ -1,6 +1,6 @@
 {
   "tarjetas": 15,
-  "abiertas": 4,
+  "abiertas": 6,
   "imagenes": [
     {
       "src": "/img/cursos/java-fundamentos/premio/premio.svg",
@@ -13,6 +13,12 @@
       "width": 853,
       "height": 1080,
       "alt": "Chuleta completa de Java: fundamentos, hoja 2"
+    },
+    {
+      "src": "/img/cursos/java-fundamentos/premio/premio-3.svg",
+      "width": 853,
+      "height": 1080,
+      "alt": "Chuleta completa de Java: fundamentos, hoja 3"
     }
   ]
 }
