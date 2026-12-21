@@ -1,0 +1,16 @@
+Tutorial de Java: fundamentos - https://java-cadabra.github.io/cursos/java-fundamentos/
+
+El texto y los ejemplos de este curso son propios. No reproduce ninguna de sus fuentes: las usa para comprobar lo que
+explica y las enlaza al final de cada capítulo.
+
+Fuentes consultadas, con derechos de sus autores:
+
+- dev.java (https://dev.java/learn/): Copyright (c) Oracle and/or its affiliates.
+- JEP, JDK Enhancement Proposals (https://openjdk.org/jeps/0): Copyright (c) Oracle and/or its affiliates.
+- The Java Language Specification, Java SE 25 Edition, y la documentación del JDK 25 (https://docs.oracle.com/):
+  Copyright (c) Oracle and/or its affiliates.
+
+Los mensajes de error y las salidas de los ejemplos son de ejecutar el JDK 25 (Eclipse Temurin).
+
+Java es una marca registrada de Oracle y sus filiales. El logo es el de OpenJDK, de Simple Icons (CC0).
+Este curso no es oficial ni tiene relación con Oracle ni con OpenJDK.

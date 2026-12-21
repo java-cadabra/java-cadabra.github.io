@@ -34,6 +34,7 @@ export default defineConfig({
         { label: "LikeC4", collapsed: true, items: [{ autogenerate: { directory: "cursos/likec4" } }] },
         { label: "ArchUnit", collapsed: true, items: [{ autogenerate: { directory: "cursos/archunit" } }] },
         { label: "JUnit", collapsed: true, items: [{ autogenerate: { directory: "cursos/junit" } }] },
+        { label: "Java: fundamentos", collapsed: true, items: [{ autogenerate: { directory: "cursos/java-fundamentos" } }] },
         { label: "Lombok", collapsed: true, items: [{ autogenerate: { directory: "cursos/lombok" } }] },
         { label: "Micrometer", collapsed: true, items: [{ autogenerate: { directory: "cursos/micrometer" } }] },
       ],

@@ -1,0 +1,15 @@
+---
+title: "Chuleta de Java: fundamentos"
+description: "La sintaxis de Java: fundamentos vista hasta ahora en el curso."
+sidebar: {"order": 99, "label": "Chuleta", "attrs": {"class": "icono icono-chuleta"}}
+---
+
+Todavía no hay capítulos revisados: aquí está la sintaxis de cada capítulo en borrador.
+
+### [01 · Primeros pasos con Java](/cursos/java-fundamentos/01-primeros-pasos/)
+
+<img src="/img/cursos/java-fundamentos/comunes/01-chuleta.svg" alt="Chuleta del capítulo 01" width="853" height="299" loading="lazy" />
+
+### [02 · Variables y tipos](/cursos/java-fundamentos/02-variables-y-tipos/)
+
+<img src="/img/cursos/java-fundamentos/comunes/02-chuleta.svg" alt="Chuleta del capítulo 02" width="853" height="326" loading="lazy" />
