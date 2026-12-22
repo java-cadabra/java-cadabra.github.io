@@ -274,13 +274,11 @@ Porque ya estaba en el historial. Hay que quitarlo con `git rm --cached datos.db
 
 ## Para la chuleta
 
-<img src="/img/cursos/git/comunes/02-chuleta.svg" alt="Lo que añade el capítulo 02 a la chuleta" width="700" height="290" loading="lazy" />
+<img src="/img/cursos/git/comunes/02-chuleta.svg" alt="Lo que añade el capítulo 02 a la chuleta" width="700" height="245" loading="lazy" />
 
 | Entrada | Qué hace |
 |---|---|
-| `git add archivo` | Prepara el cambio |
 | `git add -p` | Elige trozo a trozo |
-| `git commit -m "…"` | Guarda lo preparado |
 | `git status -s` | Estado en corto |
 | `git diff` | Lo que falta por preparar |
 | `git diff --staged` | Lo que va a entrar |
@@ -293,6 +291,6 @@ Porque ya estaba en el historial. Hay que quitarlo con `git rm --cached datos.db
 
 - Manual de Git, en inglés: [git-add](https://git-scm.com/docs/git-add), [git-commit](https://git-scm.com/docs/git-commit), [git-status](https://git-scm.com/docs/git-status), [git-diff](https://git-scm.com/docs/git-diff), [gitignore](https://git-scm.com/docs/gitignore) y [git-rm](https://git-scm.com/docs/git-rm).
 - *Pro Git*, en inglés: [guardar cambios](https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository).
-- Comprobado con Git 2.56.1: las órdenes, sus salidas y los mensajes de error.
+- Comprobado con Git 2.98.0: las órdenes, sus salidas y los mensajes de error.
 
 </details>

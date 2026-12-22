@@ -13,7 +13,7 @@
 <text x="91.0" y="53.0" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="29.00" font-weight="800" fill="url(#tit)">GIT</text>
 <text x="92.0" y="76.0" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.50" font-weight="500" fill="#a9bdd7">Chuleta 1 de 3  •  Lo de cada día  •  Diciembre de 2026</text>
 <rect x="742.8" y="40" width="82.2" height="25" rx="12.5" fill="#f05133" fill-opacity=".13" stroke="#f05133" stroke-opacity=".7"/>
-<text x="783.9" y="57.0" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="12.50" font-weight="700" fill="#f05133" text-anchor="middle">Git 2.56</text>
+<text x="783.9" y="57.0" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="12.50" font-weight="700" fill="#f05133" text-anchor="middle">Git 2.98</text>
 <rect x="14.0" y="101.0" width="407.0" height="243.0" rx="11" fill="#07111f"/>
 <path d="M14.0 141.0 V112.0 a11 11 0 0 1 11 -11 H410.0 a11 11 0 0 1 11 11 V141.0 Z" fill="url(#g0)"/>
 <path d="M14.0 141.0 H421.0" stroke="#ff914d" stroke-opacity=".5"/>
@@ -29,7 +29,7 @@
 <text x="240.6" y="193.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.10" font-weight="400" fill="#c3d0e2">Configura para todos</text>
 <text x="27.0" y="220.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ff914d">›</text>
 <text x="43.0" y="220.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">git config list</text>
-<text x="240.6" y="220.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.10" font-weight="400" fill="#c3d0e2">Lo que tienes puesto</text>
+<text x="240.6" y="220.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.10" font-weight="400" fill="#c3d0e2">Lo que tienes configurado</text>
 <text x="27.0" y="247.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ff914d">›</text>
 <text x="43.0" y="247.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">git status</text>
 <text x="240.6" y="247.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.10" font-weight="400" fill="#c3d0e2">En qué situación estás</text>
@@ -45,11 +45,11 @@
 <text x="461.0" y="166.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">git add archivo</text>
 <text x="623.4" y="166.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.10" font-weight="400" fill="#c3d0e2">Prepara el cambio</text>
 <text x="445.0" y="193.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#54d88a">›</text>
-<text x="461.0" y="193.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">git add -p</text>
-<text x="623.4" y="193.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.10" font-weight="400" fill="#c3d0e2">Elige trozo a trozo</text>
+<text x="461.0" y="193.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">git commit -m "…"</text>
+<text x="623.4" y="193.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.10" font-weight="400" fill="#c3d0e2">Guarda lo preparado</text>
 <text x="445.0" y="220.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#54d88a">›</text>
-<text x="461.0" y="220.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">git commit -m "…"</text>
-<text x="623.4" y="220.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.10" font-weight="400" fill="#c3d0e2">Guarda lo preparado</text>
+<text x="461.0" y="220.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">git add -p</text>
+<text x="623.4" y="220.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.10" font-weight="400" fill="#c3d0e2">Elige trozo a trozo</text>
 <text x="445.0" y="247.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#54d88a">›</text>
 <text x="461.0" y="247.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">git status -s</text>
 <text x="623.4" y="247.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.10" font-weight="400" fill="#c3d0e2">Estado en corto</text>

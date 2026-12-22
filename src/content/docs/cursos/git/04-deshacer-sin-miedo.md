@@ -268,6 +268,6 @@ Los que nunca llegaron a un commit. Si alguna vez los preparaste queda un rastro
 
 - Manual de Git, en inglés: [git-restore](https://git-scm.com/docs/git-restore), [git-commit](https://git-scm.com/docs/git-commit), [git-revert](https://git-scm.com/docs/git-revert) y [git-clean](https://git-scm.com/docs/git-clean).
 - *Pro Git*, en inglés: [deshacer cosas](https://git-scm.com/book/en/v2/Git-Basics-Undoing-Things).
-- Comprobado con Git 2.56.1: las órdenes, sus salidas y los mensajes de error.
+- Comprobado con Git 2.98.0: las órdenes, sus salidas y los mensajes de error.
 
 </details>

@@ -3,15 +3,23 @@
   "tema": "Git",
   "itinerario": "herramientas",
   "descripcion": "Aprende Git desde el primer commit hasta salir de los líos: guardar cambios, ramas y trabajo con otros, con diagramas y prácticas.",
-  "presentacion": "Un curso práctico de **Git 2.56**, con texto, ejemplos y diagramas propios, contrastado con el [manual oficial](https://git-scm.com/docs). Cada capítulo explica un tema, propone una práctica con su solución y termina con preguntas de repaso.\n\nCada práctica tiene su propio repositorio, con una situación ya montada: un script pequeño lo prepara en una carpeta nueva, así que puedes romperlo sin miedo. Solo hacen falta Git y una terminal; en Windows, Git Bash, que se instala con Git.\n\nLas órdenes son `git switch` y `git restore`, las de hoy, y se explica `git checkout` para entenderlo cuando salga en otros sitios. Los mensajes de Git aparecen en español: si tu Git está en inglés, dicen lo mismo.\n\nLos capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador» aún no están revisados. Lo que se ve en ellos se recoge en la [chuleta](/cursos/git/chuleta/).",
+  "presentacion": "Un curso práctico de **Git 2.98**, con texto, ejemplos y diagramas propios, contrastado con el [manual oficial](https://git-scm.com/docs). Cada capítulo explica un tema, propone una práctica con su solución y termina con preguntas de repaso.\n\nCada práctica tiene su propio repositorio, con una situación ya montada: un script pequeño lo prepara en una carpeta nueva, así que puedes romperlo sin miedo. Solo hacen falta Git y una terminal; en Windows, Git Bash, que se instala con Git.\n\nLas órdenes son `git switch` y `git restore`, las de hoy, y se explica `git checkout` para entenderlo cuando salga en otros sitios. Los mensajes de Git aparecen en español: si tu Git está en inglés, dicen lo mismo.\n\nLos capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador» aún no están revisados. Lo que se ve en ellos se recoge en la [chuleta](/cursos/git/chuleta/).",
   "borradores": true,
   "practicas": true,
   "correccion": "Compara el resultado con la solución: `git status` y `git log --oneline` enseñan cómo ha quedado el repositorio.",
   "cambios": {
     "01": [
       [
-        "Crea la carpeta con `mkdir -p ~/Proyectos/practicas-git/cap01`, entra en ella",
-        "Crea una carpeta con `mkdir cap01`, entra en ella"
+        "  mkdir -p ~/Proyectos/practicas-git/cap01\n  cd ~/Proyectos/practicas-git/cap01\n",
+        "  mkdir -p ~/practicas-git/cap01\n  cd ~/practicas-git/cap01\n"
+      ],
+      [
+        "Si ya tienes una carpeta `Proyectos`, no pasa nada: `mkdir -p` solo crea lo que falta.",
+        "`mkdir -p` crea las carpetas que faltan y no toca las que ya tienes."
+      ],
+      [
+        "es una abreviatura de tu carpeta de usuario: `/home/ana` en Linux o `/Users/ana` en macOS.",
+        "es una abreviatura de tu carpeta de usuario: la que lleva tu nombre dentro de `/home`, en Linux, o de `/Users`, en macOS."
       ],
       [
         "/home/ana/",

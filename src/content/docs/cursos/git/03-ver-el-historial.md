@@ -296,6 +296,6 @@ El último commit que la cambió, con su autor y su fecha.
 
 - Manual de Git, en inglés: [git-log](https://git-scm.com/docs/git-log), [git-show](https://git-scm.com/docs/git-show), [git-blame](https://git-scm.com/docs/git-blame) y [gitrevisions](https://git-scm.com/docs/gitrevisions).
 - *Pro Git*, en inglés: [ver el historial](https://git-scm.com/book/en/v2/Git-Basics-Viewing-the-Commit-History) y [nombrar commits](https://git-scm.com/book/en/v2/Git-Tools-Revision-Selection).
-- Comprobado con Git 2.56.1: las órdenes, sus salidas y los mensajes de error.
+- Comprobado con Git 2.98.0: las órdenes, sus salidas y los mensajes de error.
 
 </details>
