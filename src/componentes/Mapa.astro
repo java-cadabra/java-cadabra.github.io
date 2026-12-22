@@ -5,14 +5,25 @@
 import { lista, mapa, TARJETA } from "../mapa";
 import { cursos } from "../cursos";
 import Logo from "./Logo.astro";
+import rutas from "../rutas.json";
 
 const { ancho, alto, franjas, tarjetas, flechas, cabeceras } = mapa();
 const icono = (id: string) => cursos.find((c) => c.id === id)?.icono ?? id;
 const MARGEN = 16;
 const LEYENDA = 64; // alto de la leyenda, encima de las columnas
 const itinerarios = lista();
-const TIPOS: Record<string, string> = { "conviene antes": "Conviene hacerlo antes", "ayuda antes": "Ayuda haberlo visto antes",
-  "sigue en": "Sigue en" };
+// Avance de cada itinerario: publicados de los que tiene en el plan
+const avance = (id: string) => {
+  const suyos = rutas.cursos.filter((c) => c.itinerario === id);
+  return `${suyos.filter((c) => c.publicado).length} de ${suyos.length} publicados`;
+};
+// Lo que dice cada flecha, con los nombres de los cursos
+const nombre = (id: string) => rutas.cursos.find((c) => c.id === id)?.titulo ?? id;
+const frase = (tipo: string, de: string, a: string) => ({
+  "conviene antes": `Conviene hacer ${nombre(de)} antes de ${nombre(a)}`,
+  "ayuda antes": `${nombre(de)} ayuda antes de ${nombre(a)}, pero no hace falta`,
+  "sigue en": `Después de ${nombre(de)}, sigue con ${nombre(a)}`,
+}[tipo] ?? `${nombre(de)} → ${nombre(a)}`);
 ---
 
 <div class="mapa-marco not-content">
@@ -36,14 +47,17 @@ const TIPOS: Record<string, string> = { "conviene antes": "Conviene hacerlo ante
       </defs>
       <g transform={`translate(${MARGEN} 0)`}>
         {cabeceras.map(({ x, texto }) => <text class="mapa-columna" x={x + TARJETA.ancho / 2} y="22">{texto}</text>)}
-        {franjas.map(({ y, alto, color, titulo }) => (
+        {franjas.map(({ id, y, alto, color, titulo }) => (
           <g>
             <rect x={-MARGEN / 2} y={y} width={ancho + MARGEN} height={alto} rx="10" fill={color} fill-opacity=".07" stroke={color} stroke-opacity=".35" />
-            <text class="mapa-franja" x="0" y={y + 22} fill={color}>{titulo}</text>
+            <text class="mapa-franja" x="0" y={y + 22} fill={color}>{titulo}<tspan class="mapa-avance" dx="10">· {avance(id)}</tspan></text>
           </g>
         ))}
         {flechas.map(({ d, tipo, de, a }) => (
-          <path class={`mapa-flecha ${tipo.replace(/ /g, "-")}`} d={d} marker-end="url(#punta)"><title>{(TIPOS[tipo] ?? tipo) + `: ${de} → ${a}`}</title></path>
+          <path class={`mapa-flecha ${tipo.replace(/ /g, "-")}`} d={d} marker-end="url(#punta)" data-de={de} data-a={a} />
+        ))}
+        {flechas.map(({ d, tipo, de, a }) => (
+          <path class="mapa-zona" d={d} data-de={de} data-a={a} data-texto={frase(tipo, de, a)} aria-label={frase(tipo, de, a)} />
         ))}
       </g>
     </svg>
@@ -60,10 +74,66 @@ const TIPOS: Record<string, string> = { "conviene antes": "Conviene hacerlo ante
       );
       return t.publicado
         ? <a id={t.id} class="mapa-curso" href={t.href} style={estilo}>{interior}</a>
-        : <div id={t.id} class="mapa-curso mapa-previsto" style={estilo}>{interior}</div>;
+        : <div id={t.id} class="mapa-curso mapa-previsto" style={estilo} tabindex="0">{interior}</div>;
     })}
+    <div class="mapa-etiqueta" role="tooltip" hidden></div>
   </div>
 </div>
+
+<script>
+  // Resalta el camino de un curso: lo que conviene antes (hacia atrás, entero) y lo que sigue (hacia delante, entero).
+  // Al pasar el ratón o con el foco del teclado; al soltar, vuelve al del ancla (/cursos/mapa/#maven) si la hay.
+  const mapa = document.querySelector<HTMLElement>(".mapa");
+  if (mapa) {
+    const flechas = [...mapa.querySelectorAll<SVGPathElement>(".mapa-flecha[data-de]")];
+    const tarjetas = new Map([...mapa.querySelectorAll<HTMLElement>(".mapa-curso")].map((t) => [t.id, t]));
+    const recorrer = (id: string, desde: "de" | "a", hacia: "de" | "a", vistos: Set<string>) => {
+      for (const f of flechas) if (f.dataset[desde] === id && !vistos.has(f.dataset[hacia]!)) {
+        vistos.add(f.dataset[hacia]!);
+        recorrer(f.dataset[hacia]!, desde, hacia, vistos);
+      }
+      return vistos;
+    };
+    const enfocar = (id: string | null) => {
+      if (!id || !tarjetas.has(id)) {
+        mapa.classList.remove("mapa-enfoque");
+        mapa.querySelectorAll(".activo, .elegido").forEach((e) => e.classList.remove("activo", "elegido"));
+        return;
+      }
+      const camino = new Set([id, ...recorrer(id, "a", "de", new Set()), ...recorrer(id, "de", "a", new Set())]);
+      mapa.classList.add("mapa-enfoque");
+      tarjetas.forEach((t, k) => { t.classList.toggle("activo", camino.has(k)); t.classList.toggle("elegido", k === id); });
+      flechas.forEach((f) => f.classList.toggle("activo", camino.has(f.dataset.de!) && camino.has(f.dataset.a!)));
+    };
+    const delAncla = () => decodeURIComponent(location.hash.slice(1)) || null;
+    // Al pasar por una flecha: ella y sus dos tarjetas, con una etiqueta que dice qué significa
+    const etiqueta = mapa.querySelector<HTMLElement>(".mapa-etiqueta")!;
+    mapa.querySelectorAll<SVGPathElement>(".mapa-zona").forEach((z) => {
+      const { de, a, texto } = z.dataset;
+      z.addEventListener("mouseenter", () => {
+        mapa.classList.add("mapa-enfoque");
+        tarjetas.forEach((t, k) => { t.classList.toggle("activo", k === de || k === a); t.classList.remove("elegido"); });
+        flechas.forEach((f) => f.classList.toggle("activo", f.dataset.de === de && f.dataset.a === a));
+        etiqueta.textContent = texto ?? "";
+        etiqueta.hidden = false;
+      });
+      z.addEventListener("mousemove", (e) => {
+        const caja = mapa.getBoundingClientRect();
+        etiqueta.style.left = `${e.clientX - caja.left + 14}px`;
+        etiqueta.style.top = `${e.clientY - caja.top + 14}px`;
+      });
+      z.addEventListener("mouseleave", () => { etiqueta.hidden = true; enfocar(delAncla()); });
+    });
+    tarjetas.forEach((t, id) => {
+      t.addEventListener("mouseenter", () => enfocar(id));
+      t.addEventListener("focus", () => enfocar(id));
+      t.addEventListener("mouseleave", () => enfocar(delAncla()));
+      t.addEventListener("blur", () => enfocar(delAncla()));
+    });
+    addEventListener("hashchange", () => enfocar(delAncla()));
+    enfocar(delAncla());
+  }
+</script>
 
 <div class="mapa-lista not-content">
   {itinerarios.map(({ titulo, color, pasos, publicados, antes }) => (
