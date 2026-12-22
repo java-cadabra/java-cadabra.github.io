@@ -76,7 +76,7 @@ La propiedad `cabecera` de un artículo es el nombre de un SVG de 1280 × 640, c
 
 ## El conejo
 
-`src/componentes/Personaje.astro` pone el conejo de cuerpo entero en la postura que se le pida, en claro o en oscuro según el tema. Las posturas están en `public/logos/personaje`; son copias de los logos de la marca, y solo están las que se usan. Tres posturas se hicieron aquí a partir de `saluda` y todavía no están entre los logos de la marca: `trofeo` (levanta un trofeo lleno de chuletas), para la página de cursos; `mapa` (sostiene un mapa desplegado con una ruta hasta una ✕), para el mapa de cursos; y `senala` (señala con la varita, con destellos en la punta), para «Empieza aquí», el aviso de antes de empezar y la tarjeta del final de cada curso.
+`src/componentes/Personaje.astro` pone el conejo de cuerpo entero en la postura que se le pida, en claro o en oscuro según el tema. Las posturas están en `public/logos/personaje`; son copias de los logos de la marca, y solo están las que se usan. Cuatro posturas se hicieron aquí a partir de `saluda` y todavía no están entre los logos de la marca: `trofeo` (levanta un trofeo lleno de chuletas), para la página de cursos; `mapa` (sostiene un mapa desplegado con una ruta hasta una ✕), para el mapa de cursos; `lee` (con gafas redondas y un libro abierto), para «Sigue leyendo» al final de los artículos; y `senala` (señala con la varita, con destellos en la punta), para «Empieza aquí», el aviso de antes de empezar y la tarjeta del final de cada curso.
 
 `src/componentes/SigueLeyendo.astro` cierra cada artículo con otro que comparta etiquetas, el curso de su tecnología, si lo hay, y el RSS.
 
