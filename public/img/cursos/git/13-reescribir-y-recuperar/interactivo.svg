@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="641.51" height="382" viewBox="0 0 641.51 382" role="img">
+<title>Rebase interactivo. Antes, ofertas tiene cuatro commits, de A a D. Después tiene tres nuevos: AB, que junta A con su arreglo B; C2; y D2, con otro mensaje</title>
+<defs><marker id="p64748b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#64748b"/></marker></defs>
+<rect x="1" y="1" width="639.51" height="380" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="24" y="42" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="16" font-weight="700" fill="#1e293b" text-anchor="start">Antes</text>
+<line x1="168.755" y1="126" x2="85.755" y2="126" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<line x1="298.755" y1="126" x2="215.755" y2="126" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<line x1="428.755" y1="126" x2="345.755" y2="126" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<line x1="558.755" y1="126" x2="475.755" y2="126" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<circle cx="60.755" cy="126" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="60.755" y="131" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle">M</text>
+<line x1="60.755" y1="92" x2="60.755" y2="104" stroke="#64748b" stroke-width="2"/>
+<rect x="35.895" y="66" width="49.72" height="26" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/><text x="60.755" y="84" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13" font-weight="600" fill="#15803d" text-anchor="middle">main</text>
+<circle cx="190.755" cy="126" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="190.755" y="131" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle">A</text>
+<circle cx="320.755" cy="126" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="320.755" y="131" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle">B</text>
+<text x="320.755" y="167" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">arreglo</text>
+<circle cx="450.755" cy="126" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="450.755" y="131" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle">C</text>
+<circle cx="580.755" cy="126" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="580.755" y="131" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle">D</text>
+<text x="580.755" y="167" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">wip</text>
+<line x1="580.755" y1="92" x2="580.755" y2="104" stroke="#64748b" stroke-width="2"/>
+<rect x="544" y="66" width="73.51" height="26" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/><text x="580.755" y="84" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13" font-weight="600" fill="#15803d" text-anchor="middle">ofertas</text>
+<text x="24" y="224" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="16" font-weight="700" fill="#1e293b" text-anchor="start">Después: fixup en B y reword en D</text>
+<line x1="175.68" y1="308" x2="92.68" y2="308" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<line x1="305.68" y1="308" x2="222.68" y2="308" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<line x1="435.68" y1="308" x2="352.68" y2="308" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<circle cx="67.68" cy="308" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="67.68" y="313" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle">M</text>
+<line x1="67.68" y1="274" x2="67.68" y2="286" stroke="#64748b" stroke-width="2"/>
+<rect x="42.82" y="248" width="49.72" height="26" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/><text x="67.68" y="266" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13" font-weight="600" fill="#15803d" text-anchor="middle">main</text>
+<circle cx="197.68" cy="308" r="22" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+<text x="197.68" y="313" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#c2410c" text-anchor="middle">AB</text>
+<text x="197.68" y="349" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">A + B</text>
+<circle cx="327.68" cy="308" r="22" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+<text x="327.68" y="313" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#c2410c" text-anchor="middle">C2</text>
+<circle cx="457.68" cy="308" r="22" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+<text x="457.68" y="313" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#c2410c" text-anchor="middle">D2</text>
+<text x="457.68" y="349" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">otro mensaje</text>
+<line x1="457.68" y1="274" x2="457.68" y2="286" stroke="#64748b" stroke-width="2"/>
+<rect x="420.925" y="248" width="73.51" height="26" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/><text x="457.68" y="266" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13" font-weight="600" fill="#15803d" text-anchor="middle">ofertas</text>
+</svg>

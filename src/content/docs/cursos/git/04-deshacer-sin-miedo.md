@@ -103,7 +103,7 @@ Parece que el commit se ha editado, pero no: Git ha hecho **otro** y ha movido `
 
 <img src="/img/cursos/git/04-deshacer-sin-miedo/amend.svg" alt="Antes y después de amend: main pasa de B a un commit nuevo, B2" width="400" height="535" loading="lazy" />
 
-*B se queda fuera de la rama. Git lo guarda un tiempo, y en el capítulo 12 verás cómo recuperarlo.*
+*B se queda fuera de la rama. Git lo guarda un tiempo, y en el capítulo 13 verás cómo recuperarlo.*
 
 <div class="aviso ojo">
 <p class="aviso-titulo">Ojo</p>

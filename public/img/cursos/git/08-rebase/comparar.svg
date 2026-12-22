@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="635.16" height="458" viewBox="0 0 635.16 458" role="img">
+<title>El mismo trabajo, juntado de dos formas. Con merge, main acaba en un commit de fusión M con dos padres, B y E. Con rebase y avance rápido, main es una línea recta: A, B, D2 y E2</title>
+<defs><marker id="p64748b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#64748b"/></marker></defs>
+<rect x="1" y="1" width="633.16" height="456" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="24" y="42" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="16" font-weight="700" fill="#1e293b" text-anchor="start">Con merge</text>
+<line x1="230.58" y1="126" x2="147.58" y2="126" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<line x1="236.414" y1="231.078" x2="140.95" y2="142.957" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<line x1="360.58" y1="246" x2="277.58" y2="246" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<line x1="490.58" y1="126" x2="277.58" y2="126" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<line x1="496.414" y1="140.922" x2="400.95" y2="229.043" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<circle cx="122.58" cy="126" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="122.58" y="131" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle">A</text>
+<circle cx="252.58" cy="126" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="252.58" y="131" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle">B</text>
+<circle cx="252.58" cy="246" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="252.58" y="251" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle">D</text>
+<circle cx="382.58" cy="246" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="382.58" y="251" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle">E</text>
+<circle cx="512.58" cy="126" r="22" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+<text x="512.58" y="131" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#c2410c" text-anchor="middle">M</text>
+<line x1="512.58" y1="92" x2="512.58" y2="104" stroke="#64748b" stroke-width="2"/>
+<rect x="414" y="66" width="49.72" height="26" rx="6" fill="#e2e8f0" stroke="#475569" stroke-width="1.5"/><text x="438.86" y="84" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13" font-weight="600" fill="#475569" text-anchor="middle">HEAD</text>
+<line x1="463.72" y1="79" x2="485.72" y2="79" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<rect x="487.72" y="66" width="49.72" height="26" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/><text x="512.58" y="84" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13" font-weight="600" fill="#15803d" text-anchor="middle">main</text>
+<text x="24" y="322" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="16" font-weight="700" fill="#1e293b" text-anchor="start">Con rebase y avance rápido</text>
+<line x1="230.58" y1="406" x2="147.58" y2="406" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<line x1="360.58" y1="406" x2="277.58" y2="406" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<line x1="490.58" y1="406" x2="407.58" y2="406" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<circle cx="122.58" cy="406" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="122.58" y="411" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle">A</text>
+<circle cx="252.58" cy="406" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="252.58" y="411" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle">B</text>
+<circle cx="382.58" cy="406" r="22" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+<text x="382.58" y="411" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#c2410c" text-anchor="middle">D2</text>
+<circle cx="512.58" cy="406" r="22" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+<text x="512.58" y="411" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#c2410c" text-anchor="middle">E2</text>
+<line x1="512.58" y1="372" x2="512.58" y2="384" stroke="#64748b" stroke-width="2"/>
+<rect x="414" y="346" width="49.72" height="26" rx="6" fill="#e2e8f0" stroke="#475569" stroke-width="1.5"/><text x="438.86" y="364" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13" font-weight="600" fill="#475569" text-anchor="middle">HEAD</text>
+<line x1="463.72" y1="359" x2="485.72" y2="359" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<rect x="487.72" y="346" width="49.72" height="26" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/><text x="512.58" y="364" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13" font-weight="600" fill="#15803d" text-anchor="middle">main</text>
+</svg>

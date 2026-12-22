@@ -3,11 +3,55 @@
   "tema": "Git",
   "itinerario": "herramientas",
   "descripcion": "Aprende Git desde el primer commit hasta salir de los líos: guardar cambios, ramas y trabajo con otros, con diagramas y prácticas.",
-  "presentacion": "Un curso práctico de **Git 2.98**, con texto, ejemplos y diagramas propios, contrastado con el [manual oficial](https://git-scm.com/docs). Cada capítulo explica un tema, propone una práctica con su solución y termina con preguntas de repaso.\n\nCada práctica tiene su propio repositorio, con una situación ya montada: un script pequeño lo prepara en una carpeta nueva, así que puedes romperlo sin miedo. Solo hacen falta Git y una terminal; en Windows, Git Bash, que se instala con Git.\n\nLas órdenes son `git switch` y `git restore`, las de hoy, y se explica `git checkout` para entenderlo cuando salga en otros sitios. Los mensajes de Git aparecen en español: si tu Git está en inglés, dicen lo mismo.\n\nLos capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador» aún no están revisados. Lo que se ve en ellos se recoge en la [chuleta](/cursos/git/chuleta/).",
+  "presentacion": "Un curso práctico de **Git 2.98**, con texto, ejemplos y diagramas propios, contrastado con el [manual oficial](https://git-scm.com/docs). Cada capítulo explica un tema, propone una práctica con su solución y termina con preguntas de repaso.\n\nCada práctica tiene su propio repositorio, con una situación ya montada: un script pequeño lo prepara en una carpeta nueva, así que puedes romperlo sin miedo. Solo hacen falta Git y una terminal; en Windows, Git Bash, que se instala con Git.\n\nLas órdenes son `git switch` y `git restore`, las de hoy, y se explica `git checkout` para entenderlo cuando salga en otros sitios. Los mensajes de Git aparecen en español: si tu Git está en inglés, dicen lo mismo.\n\nEstán los 15 capítulos; los que llevan la etiqueta «Borrador» aún no están revisados. Lo que se ve en ellos se recoge en la [chuleta](/cursos/git/chuleta/).",
   "borradores": true,
   "practicas": true,
   "correccion": "Compara el resultado con la solución: `git status` y `git log --oneline` enseñan cómo ha quedado el repositorio.",
   "cambios": {
+    "10": [
+      [
+        "- [ ] Prepara la práctica (la orden vale desde cualquier carpeta) y entra en `~/Proyectos/practicas-git/cap10/tienda`. Ya está clonada; el servidor es la carpeta de al lado, `servidor.git`:\n\n  ```bash\n  python3 -I ~/Proyectos/forja-skills/herramientas/practica.py git preparar 10\n  ```\n",
+        "- [ ] Descarga el [script que monta el repositorio](https://java-cadabra.github.io/practicas/git/cap10.sh), échale un vistazo y lánzalo dentro de una carpeta nueva y vacía:\n\n  ```bash\n  curl -fLO https://java-cadabra.github.io/practicas/git/cap10.sh\n  mkdir cap10 && cd cap10 && bash ../cap10.sh\n  cd tienda\n  ```\n\n  La tienda ya está clonada, en `tienda`; el servidor es la carpeta de al lado, `servidor.git`.\n\n  En Windows, usa Git Bash. Deja el script fuera de `cap10`, para no guardarlo en un commit sin querer.\n"
+      ],
+      [
+        "haz también este recorrido; el corrector no lo mira.",
+        "haz también este recorrido."
+      ]
+    ],
+    "11": [
+      [
+        "- [ ] Prepara la práctica (la orden vale desde cualquier carpeta) y entra en `~/Proyectos/practicas-git/cap11/tienda`:\n\n  ```bash\n  python3 -I ~/Proyectos/forja-skills/herramientas/practica.py git preparar 11\n  ```\n",
+        "- [ ] Descarga el [script que monta el repositorio](https://java-cadabra.github.io/practicas/git/cap11.sh), échale un vistazo y lánzalo dentro de una carpeta nueva y vacía:\n\n  ```bash\n  curl -fLO https://java-cadabra.github.io/practicas/git/cap11.sh\n  mkdir cap11 && cd cap11 && bash ../cap11.sh\n  cd tienda\n  ```\n\n  En Windows, usa Git Bash. Deja el script fuera de `cap11`, para no guardarlo en un commit sin querer.\n"
+      ]
+    ],
+    "12": [
+      [
+        "- [ ] Prepara la práctica (la orden vale desde cualquier carpeta) y entra en `~/Proyectos/practicas-git/cap12`:\n\n  ```bash\n  python3 -I ~/Proyectos/forja-skills/herramientas/practica.py git preparar 12\n  ```\n",
+        "- [ ] Descarga el [script que monta el repositorio](https://java-cadabra.github.io/practicas/git/cap12.sh), échale un vistazo y lánzalo dentro de una carpeta nueva y vacía:\n\n  ```bash\n  curl -fLO https://java-cadabra.github.io/practicas/git/cap12.sh\n  mkdir cap12 && cd cap12 && bash ../cap12.sh\n  ```\n\n  En Windows, usa Git Bash. Deja el script fuera de `cap12`, para no guardarlo en un commit sin querer.\n"
+      ]
+    ],
+    "13": [
+      [
+        "- [ ] Prepara la práctica (la orden vale desde cualquier carpeta) y entra en `~/Proyectos/practicas-git/cap13`:\n\n  ```bash\n  python3 -I ~/Proyectos/forja-skills/herramientas/practica.py git preparar 13\n  ```\n",
+        "- [ ] Descarga el [script que monta el repositorio](https://java-cadabra.github.io/practicas/git/cap13.sh), échale un vistazo y lánzalo dentro de una carpeta nueva y vacía:\n\n  ```bash\n  curl -fLO https://java-cadabra.github.io/practicas/git/cap13.sh\n  mkdir cap13 && cd cap13 && bash ../cap13.sh\n  ```\n\n  En Windows, usa Git Bash. Deja el script fuera de `cap13`, para no guardarlo en un commit sin querer.\n"
+      ]
+    ],
+    "14": [
+      [
+        "- [ ] Prepara la práctica (la orden vale desde cualquier carpeta) y entra en `~/Proyectos/practicas-git/cap14/tienda`:\n\n  ```bash\n  python3 -I ~/Proyectos/forja-skills/herramientas/practica.py git preparar 14\n  ```\n",
+        "- [ ] Descarga el [script que monta el repositorio](https://java-cadabra.github.io/practicas/git/cap14.sh), échale un vistazo y lánzalo dentro de una carpeta nueva y vacía:\n\n  ```bash\n  curl -fLO https://java-cadabra.github.io/practicas/git/cap14.sh\n  mkdir cap14 && cd cap14 && bash ../cap14.sh\n  cd tienda\n  ```\n\n  En Windows, usa Git Bash. Deja el script fuera de `cap14`, para no guardarlo en un commit sin querer.\n"
+      ],
+      [
+        "'/home/ana/ofertas'",
+        "'/Users/ana/ofertas'"
+      ]
+    ],
+    "15": [
+      [
+        "- [ ] Prepara la práctica (la orden vale desde cualquier carpeta) y entra en `~/Proyectos/practicas-git/cap15`:\n\n  ```bash\n  python3 -I ~/Proyectos/forja-skills/herramientas/practica.py git preparar 15\n  ```\n",
+        "- [ ] Descarga el [script que monta el repositorio](https://java-cadabra.github.io/practicas/git/cap15.sh), échale un vistazo y lánzalo dentro de una carpeta nueva y vacía:\n\n  ```bash\n  curl -fLO https://java-cadabra.github.io/practicas/git/cap15.sh\n  mkdir cap15 && cd cap15 && bash ../cap15.sh\n  ```\n\n  En Windows, usa Git Bash. Deja el script fuera de `cap15`, para no guardarlo en un commit sin querer.\n"
+      ]
+    ],
     "01": [
       [
         "  mkdir -p ~/Proyectos/practicas-git/cap01\n  cd ~/Proyectos/practicas-git/cap01\n",
@@ -42,6 +86,36 @@
       [
         "- [ ] Prepara el repositorio (la orden vale desde cualquier carpeta) y entra en `~/Proyectos/practicas-git/cap04`:\n\n  ```bash\n  python3 -I ~/Proyectos/forja-skills/herramientas/practica.py git preparar 04\n  ```\n",
         "- [ ] Descarga el [script que monta el repositorio](https://java-cadabra.github.io/practicas/git/cap04.sh), échale un vistazo y lánzalo dentro de una carpeta nueva y vacía:\n\n  ```bash\n  curl -fLO https://java-cadabra.github.io/practicas/git/cap04.sh\n  mkdir cap04 && cd cap04 && bash ../cap04.sh\n  ```\n\n  En Windows, usa Git Bash. Deja el script fuera de `cap04`, para no guardarlo en un commit sin querer.\n"
+      ]
+    ],
+    "05": [
+      [
+        "- [ ] Prepara el repositorio (la orden vale desde cualquier carpeta) y entra en `~/Proyectos/practicas-git/cap05`:\n\n  ```bash\n  python3 -I ~/Proyectos/forja-skills/herramientas/practica.py git preparar 05\n  ```\n",
+        "- [ ] Descarga el [script que monta el repositorio](https://java-cadabra.github.io/practicas/git/cap05.sh), échale un vistazo y lánzalo dentro de una carpeta nueva y vacía:\n\n  ```bash\n  curl -fLO https://java-cadabra.github.io/practicas/git/cap05.sh\n  mkdir cap05 && cd cap05 && bash ../cap05.sh\n  ```\n\n  En Windows, usa Git Bash. Deja el script fuera de `cap05`, para no guardarlo en un commit sin querer.\n"
+      ]
+    ],
+    "06": [
+      [
+        "- [ ] Prepara el repositorio (la orden vale desde cualquier carpeta) y entra en `~/Proyectos/practicas-git/cap06`:\n\n  ```bash\n  python3 -I ~/Proyectos/forja-skills/herramientas/practica.py git preparar 06\n  ```\n",
+        "- [ ] Descarga el [script que monta el repositorio](https://java-cadabra.github.io/practicas/git/cap06.sh), échale un vistazo y lánzalo dentro de una carpeta nueva y vacía:\n\n  ```bash\n  curl -fLO https://java-cadabra.github.io/practicas/git/cap06.sh\n  mkdir cap06 && cd cap06 && bash ../cap06.sh\n  ```\n\n  En Windows, usa Git Bash. Deja el script fuera de `cap06`, para no guardarlo en un commit sin querer.\n"
+      ]
+    ],
+    "07": [
+      [
+        "- [ ] Prepara el repositorio (la orden vale desde cualquier carpeta) y entra en `~/Proyectos/practicas-git/cap07`:\n\n  ```bash\n  python3 -I ~/Proyectos/forja-skills/herramientas/practica.py git preparar 07\n  ```\n",
+        "- [ ] Descarga el [script que monta el repositorio](https://java-cadabra.github.io/practicas/git/cap07.sh), échale un vistazo y lánzalo dentro de una carpeta nueva y vacía:\n\n  ```bash\n  curl -fLO https://java-cadabra.github.io/practicas/git/cap07.sh\n  mkdir cap07 && cd cap07 && bash ../cap07.sh\n  ```\n\n  En Windows, usa Git Bash. Deja el script fuera de `cap07`, para no guardarlo en un commit sin querer.\n"
+      ]
+    ],
+    "08": [
+      [
+        "- [ ] Prepara el repositorio (la orden vale desde cualquier carpeta) y entra en `~/Proyectos/practicas-git/cap08`:\n\n  ```bash\n  python3 -I ~/Proyectos/forja-skills/herramientas/practica.py git preparar 08\n  ```\n",
+        "- [ ] Descarga el [script que monta el repositorio](https://java-cadabra.github.io/practicas/git/cap08.sh), échale un vistazo y lánzalo dentro de una carpeta nueva y vacía:\n\n  ```bash\n  curl -fLO https://java-cadabra.github.io/practicas/git/cap08.sh\n  mkdir cap08 && cd cap08 && bash ../cap08.sh\n  ```\n\n  En Windows, usa Git Bash. Deja el script fuera de `cap08`, para no guardarlo en un commit sin querer.\n"
+      ]
+    ],
+    "09": [
+      [
+        "- [ ] Prepara la práctica (la orden vale desde cualquier carpeta) y entra en `~/Proyectos/practicas-git/cap09`:\n\n  ```bash\n  python3 -I ~/Proyectos/forja-skills/herramientas/practica.py git preparar 09\n  ```\n",
+        "- [ ] Descarga el [script que monta el repositorio](https://java-cadabra.github.io/practicas/git/cap09.sh), échale un vistazo y lánzalo dentro de una carpeta nueva y vacía:\n\n  ```bash\n  curl -fLO https://java-cadabra.github.io/practicas/git/cap09.sh\n  mkdir cap09 && cd cap09 && bash ../cap09.sh\n  ```\n\n  En Windows, usa Git Bash. Deja el script fuera de `cap09`, para no guardarlo en un commit sin querer.\n"
       ]
     ]
   },

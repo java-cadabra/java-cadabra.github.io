@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="696" height="366" viewBox="0 0 696 366" role="img">
+<title>git clone copia el servidor entero a tu ordenador. git commit guarda en tu repositorio y git push lo sube al servidor. git fetch trae lo nuevo del servidor a tu repositorio, sin tocar tus archivos, y git pull lo lleva además a tu rama y a tus archivos</title>
+<defs><marker id="p2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2563eb"/></marker><marker id="p6d28d9" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6d28d9"/></marker></defs>
+<rect x="1" y="1" width="694" height="364" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+<line x1="118" y1="82" x2="118" y2="342" stroke="#15803d" stroke-width="2" stroke-dasharray="4 5" opacity="0.6"/>
+<rect x="24" y="24" width="188" height="58" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="118" y="49" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="700" fill="#15803d" text-anchor="middle">Tus archivos</text>
+<text x="118" y="69" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">lo que editas</text>
+<line x1="348" y1="82" x2="348" y2="342" stroke="#2563eb" stroke-width="2" stroke-dasharray="4 5" opacity="0.6"/>
+<rect x="254" y="24" width="188" height="58" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="348" y="49" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="700" fill="#2563eb" text-anchor="middle">Tu repositorio</text>
+<text x="348" y="69" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">tus commits y origin/main</text>
+<line x1="578" y1="82" x2="578" y2="342" stroke="#6d28d9" stroke-width="2" stroke-dasharray="4 5" opacity="0.6"/>
+<rect x="484" y="24" width="188" height="58" rx="8" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+<text x="578" y="49" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="700" fill="#6d28d9" text-anchor="middle">Servidor</text>
+<text x="578" y="69" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">GitHub u otro</text>
+<line x1="578" y1="130" x2="121" y2="130" stroke="#6d28d9" stroke-width="2" marker-end="url(#p6d28d9)"/>
+<rect x="261.87" y="105" width="172.26" height="20" fill="#f8fafc"/>
+<text x="348" y="120" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="600" fill="#1e293b" text-anchor="middle">git clone (una vez)</text>
+<line x1="118" y1="178" x2="345" y2="178" stroke="#2563eb" stroke-width="2" marker-end="url(#p2563eb)"/>
+<rect x="185.3" y="153" width="95.4" height="20" fill="#f8fafc"/>
+<text x="233" y="168" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="600" fill="#1e293b" text-anchor="middle">git commit</text>
+<line x1="348" y1="226" x2="575" y2="226" stroke="#2563eb" stroke-width="2" marker-end="url(#p2563eb)"/>
+<rect x="423.84" y="201" width="78.32" height="20" fill="#f8fafc"/>
+<text x="463" y="216" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="600" fill="#1e293b" text-anchor="middle">git push</text>
+<line x1="578" y1="274" x2="351" y2="274" stroke="#6d28d9" stroke-width="2" marker-end="url(#p6d28d9)"/>
+<rect x="419.57" y="249" width="86.86" height="20" fill="#f8fafc"/>
+<text x="463" y="264" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="600" fill="#1e293b" text-anchor="middle">git fetch</text>
+<line x1="578" y1="322" x2="121" y2="322" stroke="#6d28d9" stroke-width="2" marker-end="url(#p6d28d9)"/>
+<rect x="308.84" y="297" width="78.32" height="20" fill="#f8fafc"/>
+<text x="348" y="312" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="600" fill="#1e293b" text-anchor="middle">git pull</text>
+</svg>

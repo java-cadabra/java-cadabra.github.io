@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="519.44" height="638" viewBox="0 0 519.44 638" role="img">
+<title>git cherry-pick copia un solo commit. Antes, arreglos tiene C y D. Después, main tiene C2, una copia de C, y D sigue solo en arreglos</title>
+<defs><marker id="p64748b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#64748b"/></marker></defs>
+<rect x="1" y="1" width="517.44" height="636" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="24" y="42" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="16" font-weight="700" fill="#1e293b" text-anchor="start">Antes</text>
+<line x1="172.72" y1="126" x2="89.72" y2="126" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<line x1="308.554" y1="231.078" x2="213.09" y2="142.957" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<line x1="432.72" y1="246" x2="349.72" y2="246" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<circle cx="64.72" cy="126" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="64.72" y="131" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle">A</text>
+<circle cx="194.72" cy="126" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="194.72" y="131" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle">B</text>
+<line x1="194.72" y1="92" x2="194.72" y2="104" stroke="#64748b" stroke-width="2"/>
+<rect x="169.86" y="66" width="49.72" height="26" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/><text x="194.72" y="84" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13" font-weight="600" fill="#15803d" text-anchor="middle">main</text>
+<circle cx="324.72" cy="246" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="324.72" y="251" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle">C</text>
+<text x="324.72" y="287" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">el arreglo</text>
+<circle cx="454.72" cy="246" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="454.72" y="251" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle">D</text>
+<rect x="414" y="278" width="81.44" height="26" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/><text x="454.72" y="296" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13" font-weight="600" fill="#15803d" text-anchor="middle">arreglos</text>
+<text x="24" y="352" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="16" font-weight="700" fill="#1e293b" text-anchor="start">Después de git cherry-pick C</text>
+<line x1="172.72" y1="436" x2="89.72" y2="436" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<line x1="302.72" y1="436" x2="219.72" y2="436" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<line x1="308.554" y1="541.078" x2="213.09" y2="452.957" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<line x1="432.72" y1="556" x2="349.72" y2="556" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<circle cx="64.72" cy="436" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="64.72" y="441" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle">A</text>
+<circle cx="194.72" cy="436" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="194.72" y="441" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle">B</text>
+<circle cx="324.72" cy="436" r="22" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+<text x="324.72" y="441" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#c2410c" text-anchor="middle">C2</text>
+<line x1="324.72" y1="402" x2="324.72" y2="414" stroke="#64748b" stroke-width="2"/>
+<rect x="299.86" y="376" width="49.72" height="26" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/><text x="324.72" y="394" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13" font-weight="600" fill="#15803d" text-anchor="middle">main</text>
+<circle cx="324.72" cy="556" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="324.72" y="561" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle">C</text>
+<circle cx="454.72" cy="556" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="454.72" y="561" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle">D</text>
+<rect x="414" y="588" width="81.44" height="26" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/><text x="454.72" y="606" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13" font-weight="600" fill="#15803d" text-anchor="middle">arreglos</text>
+</svg>

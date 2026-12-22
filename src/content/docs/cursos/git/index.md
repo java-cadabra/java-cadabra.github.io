@@ -10,7 +10,7 @@ Cada práctica tiene su propio repositorio, con una situación ya montada: un sc
 
 Las órdenes son `git switch` y `git restore`, las de hoy, y se explica `git checkout` para entenderlo cuando salga en otros sitios. Los mensajes de Git aparecen en español: si tu Git está en inglés, dicen lo mismo.
 
-Los capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador» aún no están revisados. Lo que se ve en ellos se recoge en la [chuleta](/cursos/git/chuleta/).
+Están los 15 capítulos; los que llevan la etiqueta «Borrador» aún no están revisados. Lo que se ve en ellos se recoge en la [chuleta](/cursos/git/chuleta/).
 
 ## Parte 1 · Lo de cada día
 
@@ -25,30 +25,31 @@ Los capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador�
 
 | N.º | Capítulo | Qué se aprende |
 |---|---|---|
-| 05 | Ramas <span class="chip chip-proximamente">próximamente</span> | `switch`, `branch` y `checkout` para entenderlo en otros sitios |
-| 06 | Fusionar <span class="chip chip-proximamente">próximamente</span> | `merge`, avance rápido y commit de fusión |
-| 07 | Conflictos <span class="chip chip-proximamente">próximamente</span> | por qué salen, leer las marcas, resolver o abortar |
-| 08 | Rebase <span class="chip chip-proximamente">próximamente</span> | cuándo usarlo, cuándo no, y en qué se diferencia de `merge` |
+| 05 | [Ramas](/cursos/git/05-ramas/) <span class="chip chip-borrador">borrador</span> | `switch`, `branch` y `checkout` para entenderlo en otros sitios |
+| 06 | [Fusionar](/cursos/git/06-fusionar/) <span class="chip chip-borrador">borrador</span> | `merge`, avance rápido y commit de fusión |
+| 07 | [Conflictos](/cursos/git/07-conflictos/) <span class="chip chip-borrador">borrador</span> | por qué salen, leer las marcas, resolver o abortar |
+| 08 | [Rebase](/cursos/git/08-rebase/) <span class="chip chip-borrador">borrador</span> | cuándo usarlo, cuándo no, y en qué se diferencia de `merge` |
 
 ## Parte 3 · Con otros
 
 | N.º | Capítulo | Qué se aprende |
 |---|---|---|
-| 09 | Repositorios remotos <span class="chip chip-proximamente">próximamente</span> | `clone`, `fetch`, `pull`, `push`, SSH y tokens |
-| 10 | Pull requests <span class="chip chip-proximamente">próximamente</span> | ramas cortas, revisión y las tres formas de fusionar en GitHub |
-| 11 | Etiquetas y versiones <span class="chip chip-proximamente">próximamente</span> | `tag`, versiones y mensajes de commit útiles |
+| 09 | [Repositorios remotos](/cursos/git/09-repositorios-remotos/) <span class="chip chip-borrador">borrador</span> | `clone`, `fetch`, `pull`, `push`, SSH y tokens |
+| 10 | [Pull requests](/cursos/git/10-pull-requests/) <span class="chip chip-borrador">borrador</span> | ramas cortas, revisión y las tres formas de fusionar en GitHub |
+| 11 | [Etiquetas y versiones](/cursos/git/11-etiquetas-y-versiones/) <span class="chip chip-borrador">borrador</span> | `tag`, versiones y mensajes de commit útiles |
+| 12 | [Flujos de trabajo en equipo](/cursos/git/12-flujos-de-trabajo/) <span class="chip chip-borrador">borrador</span> | GitHub Flow, trunk-based, Gitflow y los entornos |
 
 ## Parte 4 · Cuando se complica
 
 | N.º | Capítulo | Qué se aprende |
 |---|---|---|
-| 12 | Reescribir y recuperar <span class="chip chip-proximamente">próximamente</span> | `reset`, `rebase -i` y `reflog` |
-| 13 | Herramientas útiles <span class="chip chip-proximamente">próximamente</span> | `stash`, `cherry-pick`, `worktree` y `bisect` |
-| 14 | Git por dentro <span class="chip chip-proximamente">próximamente</span> | objetos, referencias, `gc` y `maintenance` |
+| 13 | [Reescribir y recuperar](/cursos/git/13-reescribir-y-recuperar/) <span class="chip chip-borrador">borrador</span> | `reset`, `rebase -i`, `git history` y `reflog` |
+| 14 | [Herramientas útiles](/cursos/git/14-herramientas-utiles/) <span class="chip chip-borrador">borrador</span> | `stash`, `cherry-pick`, `worktree` y `bisect` |
+| 15 | [Git por dentro](/cursos/git/15-git-por-dentro/) <span class="chip chip-borrador">borrador</span> | objetos, referencias, `gc` y `maintenance` |
 
 ## Tu premio al terminar
 
-Al terminar el curso te llevas su chuleta completa: 14 tarjetas con la sintaxis de cada capítulo (Empezar, Guardar, Historial, Deshacer, Ramas, Fusionar, Conflictos, Rebase, Remotos, Pull requests, Etiquetas, Recuperar, Útiles, Por dentro). Ya hay 4 de 14 abiertas; las que llevan candado se abren al publicarse su capítulo. Lo visto hasta ahora, en tablas, está en la [chuleta](/cursos/git/chuleta/).
+Al terminar el curso te llevas su chuleta completa: 15 tarjetas con la sintaxis de cada capítulo (Empezar, Guardar, Historial, Deshacer, Ramas, Fusionar, Conflictos, Rebase, Remotos, Pull requests, Etiquetas, Flujos, Recuperar, Útiles, Por dentro). Ya están todas abiertas. Lo visto hasta ahora, en tablas, está en la [chuleta](/cursos/git/chuleta/).
 
 <div class="premio-hojas not-content"><a class="ampliar" href="/img/cursos/git/premio/premio.svg"><img src="/img/cursos/git/premio/premio.svg" alt="Chuleta completa de Git, hoja 1" width="853" height="1080" loading="lazy" /></a><a class="ampliar" href="/img/cursos/git/premio/premio-2.svg"><img src="/img/cursos/git/premio/premio-2.svg" alt="Chuleta completa de Git, hoja 2" width="853" height="1080" loading="lazy" /></a><a class="ampliar" href="/img/cursos/git/premio/premio-3.svg"><img src="/img/cursos/git/premio/premio-3.svg" alt="Chuleta completa de Git, hoja 3" width="853" height="1080" loading="lazy" /></a></div>
 

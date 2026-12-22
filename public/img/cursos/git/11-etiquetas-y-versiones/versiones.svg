@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="765.16" height="200" viewBox="0 0 765.16 200" role="img">
+<title>Cinco commits en main. La etiqueta v1.0.0 está en el segundo, v1.0.1 en el tercero y v1.1.0 en el quinto, donde también está main. Al hacer más commits, main avanza y las etiquetas se quedan</title>
+<defs><marker id="p64748b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#64748b"/></marker></defs>
+<rect x="1" y="1" width="763.16" height="198" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+<line x1="230.58" y1="126" x2="147.58" y2="126" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<line x1="360.58" y1="126" x2="277.58" y2="126" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<line x1="490.58" y1="126" x2="407.58" y2="126" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<line x1="620.58" y1="126" x2="537.58" y2="126" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<circle cx="122.58" cy="126" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="122.58" y="131" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle">A</text>
+<text x="122.58" y="167" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">precio</text>
+<circle cx="252.58" cy="126" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="252.58" y="131" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle">B</text>
+<text x="252.58" y="167" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">carrito</text>
+<line x1="252.58" y1="92" x2="252.58" y2="104" stroke="#64748b" stroke-width="2"/>
+<rect x="219.79" y="66" width="65.58" height="26" rx="6" fill="#fef3c7" stroke="#a16207" stroke-width="1.5"/><text x="252.58" y="84" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13" font-weight="600" fill="#a16207" text-anchor="middle">v1.0.0</text>
+<circle cx="382.58" cy="126" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="382.58" y="131" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle">C</text>
+<text x="382.58" y="167" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">corrección</text>
+<line x1="382.58" y1="92" x2="382.58" y2="104" stroke="#64748b" stroke-width="2"/>
+<rect x="349.79" y="66" width="65.58" height="26" rx="6" fill="#fef3c7" stroke="#a16207" stroke-width="1.5"/><text x="382.58" y="84" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13" font-weight="600" fill="#a16207" text-anchor="middle">v1.0.1</text>
+<circle cx="512.58" cy="126" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="512.58" y="131" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle">D</text>
+<text x="512.58" y="167" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">envíos</text>
+<circle cx="642.58" cy="126" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="642.58" y="131" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle">E</text>
+<text x="642.58" y="167" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">50 €</text>
+<line x1="642.58" y1="92" x2="642.58" y2="104" stroke="#64748b" stroke-width="2"/>
+<rect x="609.79" y="66" width="65.58" height="26" rx="6" fill="#fef3c7" stroke="#a16207" stroke-width="1.5"/><text x="642.58" y="84" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13" font-weight="600" fill="#a16207" text-anchor="middle">v1.1.0</text>
+<rect x="544" y="32" width="49.72" height="26" rx="6" fill="#e2e8f0" stroke="#475569" stroke-width="1.5"/><text x="568.86" y="50" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13" font-weight="600" fill="#475569" text-anchor="middle">HEAD</text>
+<line x1="593.72" y1="45" x2="615.72" y2="45" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<rect x="617.72" y="32" width="49.72" height="26" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/><text x="642.58" y="50" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13" font-weight="600" fill="#15803d" text-anchor="middle">main</text>
+</svg>

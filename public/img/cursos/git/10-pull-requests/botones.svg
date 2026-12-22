@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="502" height="950" viewBox="0 0 502 950" role="img">
+<title>Las tres formas de fusionar un pull request con dos commits, C y D. Antes, la rama envios sale de A y main está en B. Con Merge pull request, main acaba en un commit de fusión, M, con dos padres: B y D. Con Squash and merge, main tiene un solo commit nuevo, S, con todos los cambios. Con Rebase and merge, main tiene dos commits nuevos en línea recta, C2 y D2</title>
+<defs><marker id="p64748b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#64748b"/></marker></defs>
+<rect x="1" y="1" width="500" height="948" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="24" y="42" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="16" font-weight="700" fill="#1e293b" text-anchor="start">Antes</text>
+<line x1="164.79" y1="126" x2="81.79" y2="126" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<line x1="170.624" y1="231.078" x2="75.1601" y2="142.957" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<line x1="294.79" y1="246" x2="211.79" y2="246" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<circle cx="56.79" cy="126" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="56.79" y="131" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle">A</text>
+<circle cx="186.79" cy="126" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="186.79" y="131" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle">B</text>
+<line x1="186.79" y1="92" x2="186.79" y2="104" stroke="#64748b" stroke-width="2"/>
+<rect x="161.93" y="66" width="49.72" height="26" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/><text x="186.79" y="84" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13" font-weight="600" fill="#15803d" text-anchor="middle">main</text>
+<circle cx="186.79" cy="246" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="186.79" y="251" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle">C</text>
+<circle cx="316.79" cy="246" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="316.79" y="251" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle">D</text>
+<rect x="284" y="278" width="65.58" height="26" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/><text x="316.79" y="296" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13" font-weight="600" fill="#15803d" text-anchor="middle">envios</text>
+<text x="24" y="352" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="16" font-weight="700" fill="#1e293b" text-anchor="start">Merge pull request</text>
+<line x1="164" y1="436" x2="81" y2="436" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<line x1="169.834" y1="541.078" x2="74.3701" y2="452.957" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<line x1="294" y1="556" x2="211" y2="556" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<line x1="424" y1="436" x2="211" y2="436" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<line x1="429.834" y1="450.922" x2="334.37" y2="539.043" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<circle cx="56" cy="436" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="56" y="441" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle">A</text>
+<circle cx="186" cy="436" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="186" y="441" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle">B</text>
+<circle cx="186" cy="556" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="186" y="561" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle">C</text>
+<circle cx="316" cy="556" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="316" y="561" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle">D</text>
+<circle cx="446" cy="436" r="22" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+<text x="446" y="441" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#c2410c" text-anchor="middle">M</text>
+<text x="446" y="477" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">fusión</text>
+<line x1="446" y1="402" x2="446" y2="414" stroke="#64748b" stroke-width="2"/>
+<rect x="421.14" y="376" width="49.72" height="26" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/><text x="446" y="394" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13" font-weight="600" fill="#15803d" text-anchor="middle">main</text>
+<text x="24" y="632" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="16" font-weight="700" fill="#1e293b" text-anchor="start">Squash and merge</text>
+<line x1="164" y1="716" x2="81" y2="716" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<line x1="294" y1="716" x2="211" y2="716" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<circle cx="56" cy="716" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="56" y="721" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle">A</text>
+<circle cx="186" cy="716" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="186" y="721" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle">B</text>
+<circle cx="316" cy="716" r="22" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+<text x="316" y="721" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#c2410c" text-anchor="middle">S</text>
+<text x="316" y="757" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">C + D</text>
+<line x1="316" y1="682" x2="316" y2="694" stroke="#64748b" stroke-width="2"/>
+<rect x="291.14" y="656" width="49.72" height="26" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/><text x="316" y="674" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13" font-weight="600" fill="#15803d" text-anchor="middle">main</text>
+<text x="24" y="814" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="16" font-weight="700" fill="#1e293b" text-anchor="start">Rebase and merge</text>
+<line x1="164" y1="898" x2="81" y2="898" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<line x1="294" y1="898" x2="211" y2="898" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<line x1="424" y1="898" x2="341" y2="898" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<circle cx="56" cy="898" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="56" y="903" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle">A</text>
+<circle cx="186" cy="898" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="186" y="903" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle">B</text>
+<circle cx="316" cy="898" r="22" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+<text x="316" y="903" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#c2410c" text-anchor="middle">C2</text>
+<circle cx="446" cy="898" r="22" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+<text x="446" y="903" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#c2410c" text-anchor="middle">D2</text>
+<line x1="446" y1="864" x2="446" y2="876" stroke="#64748b" stroke-width="2"/>
+<rect x="421.14" y="838" width="49.72" height="26" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/><text x="446" y="856" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13" font-weight="600" fill="#15803d" text-anchor="middle">main</text>
+</svg>

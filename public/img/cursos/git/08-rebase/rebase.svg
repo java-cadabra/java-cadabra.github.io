@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="651.02" height="608" viewBox="0 0 651.02 608" role="img">
+<title>Rebase. Antes, envios tiene D y E, que salen de A, y main tiene B. Después de git rebase main, Git copia D y E detrás de B como D2 y E2, y envios pasa a E2. Los originales quedan fuera de la rama</title>
+<defs><marker id="p64748b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#64748b"/></marker></defs>
+<rect x="1" y="1" width="649.02" height="606" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="24" y="42" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="16" font-weight="700" fill="#1e293b" text-anchor="start">Antes</text>
+<line x1="238.51" y1="126" x2="155.51" y2="126" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<line x1="244.344" y1="231.078" x2="148.88" y2="142.957" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<line x1="368.51" y1="246" x2="285.51" y2="246" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<circle cx="130.51" cy="126" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="130.51" y="131" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle">A</text>
+<circle cx="260.51" cy="126" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="260.51" y="131" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle">B</text>
+<line x1="260.51" y1="92" x2="260.51" y2="104" stroke="#64748b" stroke-width="2"/>
+<rect x="235.65" y="66" width="49.72" height="26" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/><text x="260.51" y="84" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13" font-weight="600" fill="#15803d" text-anchor="middle">main</text>
+<circle cx="260.51" cy="246" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="260.51" y="251" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle">D</text>
+<circle cx="390.51" cy="246" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="390.51" y="251" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle">E</text>
+<rect x="284" y="278" width="49.72" height="26" rx="6" fill="#e2e8f0" stroke="#475569" stroke-width="1.5"/><text x="308.86" y="296" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13" font-weight="600" fill="#475569" text-anchor="middle">HEAD</text>
+<line x1="333.72" y1="291" x2="355.72" y2="291" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<rect x="357.72" y="278" width="65.58" height="26" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/><text x="390.51" y="296" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13" font-weight="600" fill="#15803d" text-anchor="middle">envios</text>
+<text x="24" y="352" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="16" font-weight="700" fill="#1e293b" text-anchor="start">Después de git rebase main</text>
+<line x1="238.51" y1="436" x2="155.51" y2="436" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<line x1="368.51" y1="436" x2="285.51" y2="436" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<line x1="498.51" y1="436" x2="415.51" y2="436" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<line x1="244.344" y1="541.078" x2="148.88" y2="452.957" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)" stroke-dasharray="5 4"/>
+<line x1="368.51" y1="556" x2="285.51" y2="556" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)" stroke-dasharray="5 4"/>
+<circle cx="130.51" cy="436" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="130.51" y="441" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle">A</text>
+<circle cx="260.51" cy="436" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="260.51" y="441" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle">B</text>
+<line x1="260.51" y1="402" x2="260.51" y2="414" stroke="#64748b" stroke-width="2"/>
+<rect x="235.65" y="376" width="49.72" height="26" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/><text x="260.51" y="394" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13" font-weight="600" fill="#15803d" text-anchor="middle">main</text>
+<circle cx="390.51" cy="436" r="22" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+<text x="390.51" y="441" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#c2410c" text-anchor="middle">D2</text>
+<circle cx="520.51" cy="436" r="22" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+<text x="520.51" y="441" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#c2410c" text-anchor="middle">E2</text>
+<line x1="520.51" y1="402" x2="520.51" y2="414" stroke="#64748b" stroke-width="2"/>
+<rect x="414" y="376" width="49.72" height="26" rx="6" fill="#e2e8f0" stroke="#475569" stroke-width="1.5"/><text x="438.86" y="394" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13" font-weight="600" fill="#475569" text-anchor="middle">HEAD</text>
+<line x1="463.72" y1="389" x2="485.72" y2="389" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<rect x="487.72" y="376" width="65.58" height="26" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/><text x="520.51" y="394" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13" font-weight="600" fill="#15803d" text-anchor="middle">envios</text>
+<circle cx="260.51" cy="556" r="22" fill="#e2e8f0" stroke="#475569" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="260.51" y="561" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#475569" text-anchor="middle">D</text>
+<circle cx="390.51" cy="556" r="22" fill="#e2e8f0" stroke="#475569" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="390.51" y="561" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="700" fill="#475569" text-anchor="middle">E</text>
+</svg>
