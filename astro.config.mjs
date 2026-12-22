@@ -26,6 +26,7 @@ export default defineConfig({
         PageTitle: "./src/componentes/Titulo.astro",
         Footer: "./src/componentes/Pie.astro",
         Sidebar: "./src/componentes/Barra.astro",
+        MarkdownContent: "./src/componentes/Contenido.astro",
       },
       // Los mensajes de error (bloques text) son líneas largas: se parten para leerlos enteros.
       expressiveCode: { defaultProps: { overridesByLang: { text: { wrap: true } } }, shiki: { langs: [{ ...likec4, name: "likec4" }] } },

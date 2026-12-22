@@ -1,0 +1,61 @@
+---
+// Sustituye al contenido de Starlight para añadir, en los cursos (ADR-0059 de forja-skills):
+// - en la portada, el aviso «Antes de empezar» con lo que conviene haber hecho (o «Empieza aquí» si no necesita nada);
+// - al final del último capítulo publicado, la tarjeta «¿Y ahora?» con los cursos que siguen.
+// Todo sale de src/rutas.json; los previstos van sin enlace, como «próximamente».
+import Default from "@astrojs/starlight/components/MarkdownContent.astro";
+import { getCollection } from "astro:content";
+import rutas from "../rutas.json";
+import Personaje from "./Personaje.astro";
+
+type Curso = (typeof rutas.cursos)[number];
+const porId = new Map(rutas.cursos.map((c) => [c.id, c]));
+const [, id, pagina] = Astro.url.pathname.match(/^\/cursos\/([^/]+)\/(?:([^/]+)\/)?$/) ?? [];
+const curso = id ? porId.get(id) : undefined;
+
+let antes: { curso: Curso; opcional: boolean }[] = [];
+let despues: Curso[] = [];
+let portada = false, ultimo = false;
+if (curso) {
+  portada = !pagina;
+  const capitulos = (await getCollection("docs", (e) => e.id.startsWith(`cursos/${id}/`)))
+    .map((e) => e.id.split("/").pop()!).filter((n) => /^\d\d-/.test(n)).sort();
+  ultimo = !!pagina && pagina === capitulos.at(-1);
+  antes = rutas.relaciones.filter((r) => r.a === id && porId.has(r.de))
+    .map((r) => ({ curso: porId.get(r.de)!, opcional: r.tipo === "ayuda antes" }));
+  // Los publicados primero y, de los que vienen, como mucho dos (como en la barra lateral)
+  const siguen = rutas.relaciones.filter((r) => r.de === id && porId.has(r.a)).map((r) => porId.get(r.a)!);
+  despues = [...siguen.filter((c) => c.publicado), ...siguen.filter((c) => !c.publicado).slice(0, 2)];
+}
+const necesarios = antes.filter((a) => !a.opcional), opcionales = antes.filter((a) => a.opcional);
+---
+
+{portada && (
+  <aside class="curso-antes not-content" aria-label="Antes de empezar">
+    {antes.length === 0
+      ? <p><strong>Empieza aquí.</strong> Este curso no necesita ningún otro antes.</p>
+      : <Fragment>
+          <p><strong>Antes de empezar</strong></p>
+          <ul>
+            {necesarios.map(({ curso: c }) => <li>Conviene haber hecho {c.publicado ? <a href={c.href}>{c.titulo}</a> : <span class="curso-que-viene">{c.titulo} <span class="chip chip-proximamente">próximamente</span></span>}.</li>)}
+            {opcionales.map(({ curso: c }) => <li>Ayuda haber visto {c.publicado ? <a href={c.href}>{c.titulo}</a> : <span class="curso-que-viene">{c.titulo} <span class="chip chip-proximamente">próximamente</span></span>}, pero no hace falta.</li>)}
+          </ul>
+        </Fragment>}
+    <p class="curso-mapa"><a href={`/cursos/mapa/#${id}`}>Ver dónde está este curso en el mapa →</a></p>
+  </aside>
+)}
+<Default><slot /></Default>
+{ultimo && (
+  <aside id="y-ahora" class="curso-ahora not-content" aria-label="¿Y ahora?">
+    <Personaje postura="senala" alto={110} />
+    <div>
+      <p><strong>¿Y ahora?</strong> Este es el último capítulo publicado del curso; los siguientes llegan poco a poco.{despues.length > 0 ? " Mientras, puedes seguir con:" : " Mientras, los demás cursos están en el mapa."}</p>
+      {despues.length > 0 && (
+        <ul>
+          {despues.map((c) => <li>{c.publicado ? <a href={c.href}>{c.titulo}</a> : <span class="curso-que-viene">{c.titulo} <span class="chip chip-proximamente">próximamente</span></span>}</li>)}
+        </ul>
+      )}
+      <p class="curso-mapa"><a href={`/cursos/mapa/#${id}`}>Ver el camino en el mapa →</a></p>
+    </div>
+  </aside>
+)}
