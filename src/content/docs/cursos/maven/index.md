@@ -10,7 +10,7 @@ Cada práctica es un proyecto pequeño, y algunos ya vienen rotos: hay que leer 
 
 Avisa de lo que cambia respecto a Maven 3.9, y el último capítulo mira a Maven 4.
 
-Los capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador» aún no están revisados. Lo que se ve en ellos se recoge en la [chuleta](/cursos/maven/chuleta/).
+Están los 12 capítulos; los que llevan la etiqueta «Borrador» aún no están revisados. Lo que se ve en ellos se recoge en la [chuleta](/cursos/maven/chuleta/).
 
 ## Parte 1 · Lo de cada día
 
@@ -25,23 +25,23 @@ Los capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador�
 
 | N.º | Capítulo | Qué se aprende |
 |---|---|---|
-| 05 | Conflictos de versiones <span class="chip chip-proximamente">próximamente</span> | dependencias transitivas, `dependency:tree` y exclusiones |
-| 06 | Plugins <span class="chip chip-proximamente">próximamente</span> | *goals*, configuración y ejecuciones |
-| 07 | Tests <span class="chip chip-proximamente">próximamente</span> | Surefire, Failsafe, y lanzar o saltar tests |
-| 08 | Recursos y perfiles <span class="chip chip-proximamente">próximamente</span> | filtrado y configuración por entorno |
+| 05 | [Conflictos de versiones](/cursos/maven/05-conflictos-de-versiones/) <span class="chip chip-borrador">borrador</span> | dependencias transitivas, `dependency:tree` y exclusiones |
+| 06 | [Plugins](/cursos/maven/06-plugins/) <span class="chip chip-borrador">borrador</span> | *goals*, configuración y ejecuciones |
+| 07 | [Tests](/cursos/maven/07-tests/) <span class="chip chip-borrador">borrador</span> | Surefire, Failsafe, y lanzar o saltar tests |
+| 08 | [Recursos y perfiles](/cursos/maven/08-recursos-y-perfiles/) <span class="chip chip-borrador">borrador</span> | filtrado y configuración por entorno |
 
 ## Parte 3 · Proyectos grandes
 
 | N.º | Capítulo | Qué se aprende |
 |---|---|---|
-| 09 | Herencia y BOM <span class="chip chip-proximamente">próximamente</span> | `parent`, `dependencyManagement` y el caso de Spring Boot |
-| 10 | Varios módulos <span class="chip chip-proximamente">próximamente</span> | reactor, orden y compilar solo una parte |
-| 11 | Publicar y automatizar <span class="chip chip-proximamente">próximamente</span> | `settings.xml`, `deploy` y CI |
-| 12 | Hacia Maven 4 <span class="chip chip-proximamente">próximamente</span> | qué cambia y cómo prepararse |
+| 09 | [Herencia y BOM](/cursos/maven/09-herencia-y-bom/) <span class="chip chip-borrador">borrador</span> | `parent`, `dependencyManagement` y el caso de Spring Boot |
+| 10 | [Varios módulos](/cursos/maven/10-varios-modulos/) <span class="chip chip-borrador">borrador</span> | reactor, orden y compilar solo una parte |
+| 11 | [Publicar y automatizar](/cursos/maven/11-publicar-y-automatizar/) <span class="chip chip-borrador">borrador</span> | `settings.xml`, `deploy` y CI |
+| 12 | [Hacia Maven 4](/cursos/maven/12-hacia-maven-4/) <span class="chip chip-borrador">borrador</span> | qué cambia y cómo prepararse |
 
 ## Tu premio al terminar
 
-Al terminar el curso te llevas su chuleta completa: 12 tarjetas con la sintaxis de cada capítulo (Empezar, Pom, Ciclo de vida, Dependencias, Conflictos, Plugins, Tests, Recursos y perfiles, Herencia y bom, Módulos, Publicar, Maven 4). Ya hay 4 de 12 abiertas; las que llevan candado se abren al publicarse su capítulo. Lo visto hasta ahora, en tablas, está en la [chuleta](/cursos/maven/chuleta/).
+Al terminar el curso te llevas su chuleta completa: 12 tarjetas con la sintaxis de cada capítulo (Empezar, Pom, Ciclo de vida, Dependencias, Conflictos, Plugins, Tests, Recursos y perfiles, Herencia y bom, Módulos, Publicar, Maven 4). Ya están todas abiertas. Lo visto hasta ahora, en tablas, está en la [chuleta](/cursos/maven/chuleta/).
 
 <div class="premio-hojas not-content"><a class="ampliar" href="/img/cursos/maven/premio/premio.svg"><img src="/img/cursos/maven/premio/premio.svg" alt="Chuleta completa de Maven, hoja 1" width="853" height="1080" loading="lazy" /></a><a class="ampliar" href="/img/cursos/maven/premio/premio-2.svg"><img src="/img/cursos/maven/premio/premio-2.svg" alt="Chuleta completa de Maven, hoja 2" width="853" height="1080" loading="lazy" /></a><a class="ampliar" href="/img/cursos/maven/premio/premio-3.svg"><img src="/img/cursos/maven/premio/premio-3.svg" alt="Chuleta completa de Maven, hoja 3" width="853" height="1080" loading="lazy" /></a></div>
 

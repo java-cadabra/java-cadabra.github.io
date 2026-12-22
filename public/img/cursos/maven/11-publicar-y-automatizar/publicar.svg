@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="647.2" height="222" viewBox="0 0 647.2 222" role="img">
+<title>mvn install copia tu biblioteca a ~/.m2, que solo ves tú. mvn deploy la publica en el repositorio del equipo, de donde la toman otros proyectos</title>
+<defs><marker id="p2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2563eb"/></marker><marker id="pc2410c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c2410c"/></marker></defs>
+<rect x="1" y="1" width="645.2" height="220" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+<line x1="93.6" y1="82" x2="93.6" y2="198" stroke="#c2410c" stroke-width="2" stroke-dasharray="4 5" opacity="0.6"/>
+<rect x="24" y="24" width="139.2" height="58" rx="8" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+<text x="93.6" y="49" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="700" fill="#c2410c" text-anchor="middle">~/.m2</text>
+<text x="93.6" y="69" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">solo para ti</text>
+<line x1="323.6" y1="82" x2="323.6" y2="198" stroke="#15803d" stroke-width="2" stroke-dasharray="4 5" opacity="0.6"/>
+<rect x="254" y="24" width="139.2" height="58" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="323.6" y="49" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="700" fill="#15803d" text-anchor="middle">Tu biblioteca</text>
+<text x="323.6" y="69" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">moneda</text>
+<line x1="553.6" y1="82" x2="553.6" y2="198" stroke="#2563eb" stroke-width="2" stroke-dasharray="4 5" opacity="0.6"/>
+<rect x="484" y="24" width="139.2" height="58" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="553.6" y="49" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="700" fill="#2563eb" text-anchor="middle">Repositorio</text>
+<text x="553.6" y="69" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">para el equipo</text>
+<line x1="323.6" y1="130" x2="96.6" y2="130" stroke="#c2410c" stroke-width="2" marker-end="url(#pc2410c)"/>
+<rect x="156.63" y="105" width="103.94" height="20" fill="#f8fafc"/>
+<text x="208.6" y="120" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="600" fill="#1e293b" text-anchor="middle">mvn install</text>
+<line x1="323.6" y1="178" x2="550.6" y2="178" stroke="#2563eb" stroke-width="2" marker-end="url(#p2563eb)"/>
+<rect x="390.9" y="153" width="95.4" height="20" fill="#f8fafc"/>
+<text x="438.6" y="168" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="600" fill="#1e293b" text-anchor="middle">mvn deploy</text>
+</svg>

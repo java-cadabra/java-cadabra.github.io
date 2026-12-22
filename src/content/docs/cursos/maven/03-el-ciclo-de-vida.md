@@ -220,7 +220,7 @@ No: pueden estar apagados. Hay que ver `Tests run:` con el número que esperas.
 | `mvn verify` | Eso, el JAR y lo extra |
 | `mvn install` | Copia el JAR a ~/.m2 |
 | `mvn clean package` | Empaqueta desde cero |
-| `-DskipTests` | No ejecuta los tests |
+| `-DskipTests` | Salta los tests unitarios |
 | `-q` | Solo los errores |
 | `-o` | Sin conexión |
 

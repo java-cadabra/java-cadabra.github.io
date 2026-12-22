@@ -8,8 +8,12 @@ Fuentes consultadas, con derechos de sus autores:
 - Documentación de Apache Maven (https://maven.apache.org/): Copyright (c) The Apache Software Foundation,
   licencia Apache-2.0.
 - Documentación de Exec Maven Plugin (https://www.mojohaus.org/exec-maven-plugin/), de MojoHaus.
+- Documentación de Spring Boot (https://docs.spring.io/spring-boot/): licencia Apache-2.0.
+- Documentación de GitHub (https://docs.github.com): licencia CC BY 4.0.
+- Documentación de setup-java (https://github.com/actions/setup-java): licencia MIT.
+- Documentación de SLF4J (https://www.slf4j.org) y de Maven Central (https://central.sonatype.org).
 
-Los mensajes y las salidas de los ejemplos son de ejecutar Maven 3.10.3 con el JDK 25.
+Los mensajes y las salidas de los ejemplos son de ejecutar Maven 3.10.3 con el JDK 25; los del capítulo 12, también Maven 4.0.0-rc-7.
 
 Apache Maven y Maven son marcas de The Apache Software Foundation. El logo es el de Simple Icons (CC0).
 Este curso no es oficial ni tiene relación con The Apache Software Foundation.

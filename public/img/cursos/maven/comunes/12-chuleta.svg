@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="853" height="353" viewBox="0 0 853 353" role="img">
+<title>MAVEN: Capítulo 12  •  Hacia Maven 4</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#071021"/><stop offset="1" stop-color="#020611"/></linearGradient><linearGradient id="tit" gradientUnits="userSpaceOnUse" x1="90" y1="0" x2="179" y2="0"><stop offset=".15" stop-color="#f6f8ff"/><stop offset="1" stop-color="#ff5a72"/></linearGradient>
+<linearGradient id="g0" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#45d6e7" stop-opacity=".2"/><stop offset="1" stop-color="#45d6e7" stop-opacity=".03"/></linearGradient>
+</defs>
+<rect width="853" height="1080" fill="url(#bg)"/>
+<rect x="14" y="14" width="825" height="76" rx="13" fill="#071426" stroke="#344d70" stroke-width="1.2"/>
+<rect x="27" y="27" width="50" height="50" rx="10" fill="#ff5a72" fill-opacity=".13" stroke="#ff5a72" stroke-width="1.5"/>
+<g transform="translate(37,37) scale(1.25)" fill="#ff5a72"><g fill="none" stroke="#ff5a72" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.24 12.24a6 6 0 0 0-8.49-8.49L5 10.5V19h8.5z"/><line x1="16" y1="8" x2="2" y2="22"/><line x1="17.5" y1="15" x2="9" y2="15"/></g></g>
+<text x="91.0" y="53.0" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="29.00" font-weight="800" fill="url(#tit)">MAVEN</text>
+<text x="92.0" y="76.0" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.50" font-weight="500" fill="#a9bdd7">Capítulo 12  •  Hacia Maven 4</text>
+<rect x="727.7" y="40" width="97.3" height="25" rx="12.5" fill="#ff5a72" fill-opacity=".13" stroke="#ff5a72" stroke-opacity=".7"/>
+<text x="776.4" y="57.0" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="12.50" font-weight="700" fill="#ff5a72" text-anchor="middle">Maven 3.10</text>
+<rect x="14.0" y="101.0" width="825.0" height="243.0" rx="11" fill="#07111f"/>
+<path d="M14.0 141.0 V112.0 a11 11 0 0 1 11 -11 H828.0 a11 11 0 0 1 11 11 V141.0 Z" fill="url(#g0)"/>
+<path d="M14.0 141.0 H839.0" stroke="#45d6e7" stroke-opacity=".5"/>
+<rect x="14.0" y="101.0" width="825.0" height="243.0" rx="11" fill="none" stroke="#45d6e7" stroke-opacity=".7" stroke-width="1.2"/>
+<g transform="translate(27.0,111.5) scale(.8)" fill="none" stroke="#45d6e7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></g>
+<text x="56.0" y="126.4" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#45d6e7">MAVEN 4</text>
+<text x="27.0" y="166.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#45d6e7">›</text>
+<text x="43.0" y="166.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">-Dmaven=4.0.0-rc-7</text>
+<text x="214.2" y="166.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Con wrapper:wrapper</text>
+<text x="27.0" y="193.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#45d6e7">›</text>
+<text x="43.0" y="193.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">${project.version}</text>
+<text x="214.2" y="193.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Nunca pom.version</text>
+<text x="27.0" y="220.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#45d6e7">›</text>
+<text x="43.0" y="220.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">-P?empresa</text>
+<text x="214.2" y="220.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Perfil opcional</text>
+<text x="27.0" y="247.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#45d6e7">›</text>
+<text x="43.0" y="247.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">-fos WARN</text>
+<text x="214.2" y="247.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Falla si hay avisos</text>
+<text x="27.0" y="274.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#45d6e7">›</text>
+<text x="43.0" y="274.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">mvn verify -r</text>
+<text x="214.2" y="274.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Sigue donde falló</text>
+<text x="27.0" y="301.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#45d6e7">›</text>
+<text x="43.0" y="301.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">mvnup check</text>
+<text x="214.2" y="301.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Revisa el proyecto</text>
+<text x="27.0" y="328.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#45d6e7">›</text>
+<text x="43.0" y="328.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">&lt;subprojects&gt;</text>
+<text x="214.2" y="328.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Los módulos, en 4.1.0</text>
+<rect x="14" y="355.0" width="825" height="54" rx="10" fill="#071426" stroke="#385879"/>
+<g transform="translate(28,371.0) scale(.92)" fill="none" stroke="#ff5a72" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" /></g>
+<text x="54.0" y="377.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="12.00" font-weight="700" fill="#ff5a72">TRUCO</text>
+<text x="116.0" y="377.5" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.40" font-weight="400" fill="#dbe5f2">Las tarjetas con candado se abren al publicarse su capítulo.</text>
+<text x="54.0" y="397.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="12.00" font-weight="700" fill="#8ba1bd">CURSO</text>
+<text x="138.2" y="397.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="11.60" font-weight="400" fill="#a9bdd7">java-cadabra.github.io/cursos/maven</text>
+</svg>
