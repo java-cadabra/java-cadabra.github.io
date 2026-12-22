@@ -118,9 +118,9 @@ const frase = (tipo: string, de: string, a: string) => ({
         etiqueta.hidden = false;
       });
       z.addEventListener("mousemove", (e) => {
-        const caja = mapa.getBoundingClientRect();
-        etiqueta.style.left = `${e.clientX - caja.left + 14}px`;
-        etiqueta.style.top = `${e.clientY - caja.top + 14}px`;
+        const caja = mapa.getBoundingClientRect(), zoom = Number(mapa.style.zoom) || 1;
+        etiqueta.style.left = `${(e.clientX - caja.left) / zoom + 14}px`;
+        etiqueta.style.top = `${(e.clientY - caja.top) / zoom + 14}px`;
       });
       z.addEventListener("mouseleave", () => { etiqueta.hidden = true; enfocar(delAncla()); });
     });
@@ -131,6 +131,14 @@ const frase = (tipo: string, de: string, a: string) => ({
       t.addEventListener("blur", () => enfocar(delAncla()));
     });
     addEventListener("hashchange", () => enfocar(delAncla()));
+    // En pantallas medianas, el mapa se encoge hasta caber (como mucho al 70 %; más pequeño, barra horizontal)
+    const marco = mapa.parentElement!, natural = parseFloat(mapa.style.width);
+    const ajustar = () => {
+      const z = Math.min(1, Math.max(0.7, (marco.clientWidth - 32) / natural));
+      mapa.style.zoom = z < 1 ? z.toFixed(3) : "";
+    };
+    addEventListener("resize", ajustar);
+    ajustar();
     enfocar(delAncla());
   }
 </script>
