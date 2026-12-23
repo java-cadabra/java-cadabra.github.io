@@ -1,0 +1,25 @@
+{
+  "titulo": "Tutorial de Claude Code",
+  "tema": "Claude Code",
+  "itinerario": "ia",
+  "descripcion": "Aprende a usar Claude Code desde cero: la primera sesión, los permisos, la memoria, las skills, los hooks y la automatización.",
+  "presentacion": "Un curso práctico de **Claude Code** para quien empieza, con texto y ejemplos propios, contrastado con la [documentación oficial](https://code.claude.com/docs). Solo hace falta saber moverse por una terminal, una idea básica de Git y una cuenta de Claude de pago. Cada capítulo explica un tema, propone una práctica con su solución y termina con preguntas de repaso.\n\nAquí se aprende a **usar** cada pieza: skills, hooks, MCP, plugins. A hacerlas bien se dedicarán otros dos cursos.\n\nClaude Code cambia cada semana: cada capítulo dice con qué versión se probó. De momento está el primero de los 14, en borrador. Lo que se ve en él se recoge en la [chuleta](/cursos/claude-code/chuleta/).",
+  "borradores": true,
+  "correccion": null,
+  "cambios": {},
+  "cambios_svg": [
+    [
+      ">ACTUALIZAR<",
+      ">CURSO<"
+    ],
+    [
+      "Aquí solo sale lo estudiado: las tarjetas con candado se abren al estudiar su capítulo.",
+      "Las tarjetas con candado se abren al publicarse su capítulo."
+    ],
+    [
+      "estudio: estudiado → python3 -I herramientas/tutorial.py claude-code",
+      "java-cadabra.github.io/cursos/claude-code"
+    ]
+  ],
+  "licencia": "El texto y los ejemplos de este curso son propios. Las fuentes de cada capítulo están enlazadas al final y son de sus autores ([detalle](/licencias/claude-code.txt)). No es un curso oficial ni tiene relación con Anthropic. Claude y Claude Code son marcas de Anthropic."
+}

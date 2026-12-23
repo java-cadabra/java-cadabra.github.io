@@ -10,7 +10,7 @@ const ENTRE_COLUMNAS = 56, ENTRE_FILAS = 26, ENTRE_FRANJAS = 28, TITULO_FRANJA =
 
 /** Color de cada itinerario (borde de sus tarjetas y franja). */
 export const COLORES: Record<string, string> = {
-  herramientas: "#e07a2f", testing: "#17a2a2", arquitectura: "#3d7fd1", codigo: "#c0392b", construccion: "#a67c1a",
+  herramientas: "#e07a2f", ia: "#4756d6", testing: "#17a2a2", arquitectura: "#3d7fd1", codigo: "#c0392b", construccion: "#a67c1a",
   spring: "#6db33f", procesos: "#c2307a", integracion: "#7c4dcc", observabilidad: "#d4a017", interfaz: "#e0567a",
 };
 

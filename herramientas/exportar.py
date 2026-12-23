@@ -468,11 +468,12 @@ def capitulo(cuerpo, regla, nombre, correccion):
         cuerpo = cuerpo.replace(antes, despues)
     cuerpo = re.sub(r"^# .+\n", "", cuerpo, count=1, flags=re.M)
     cuerpo = re.sub(r"\n---\n\n\[Índice del tutorial\].*\Z", "\n", cuerpo, flags=re.S)
+    # Sin "correccion" (null), el curso no tiene corrector: el capítulo ya dice cómo comprobar la práctica.
     # «Corrige la práctica» o «Guarda los archivos y corrige la práctica»: se queda lo de guardar
     cuerpo, n = re.subn(
         r"^- \[[ x]\] (?:(Guarda[^\n.]*?) y c|C)orrige la práctica.*?(?=^- \[|^>|^#)",
         lambda m: f"- [ ] {m[1] + '. ' if m[1] else ''}{correccion}\n",
-        cuerpo, flags=re.S | re.M)
+        cuerpo, flags=re.S | re.M) if correccion else (cuerpo, 1)
     if n != 1:
         raise ErrorExportacion(f"{nombre}: no encuentro el paso «Corrige la práctica»")
     # Fuentes: «[Página](../docs/…) (nota) · [oficial](url)» → «[Página](url) (nota)»

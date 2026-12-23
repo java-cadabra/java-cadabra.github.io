@@ -1,0 +1,11 @@
+Tutorial de Claude Code - https://java-cadabra.github.io/cursos/claude-code/
+
+El texto y los ejemplos de este curso son propios. No reproduce ninguna de sus fuentes: las usa para comprobar lo que
+explica y las enlaza al final de cada capítulo.
+
+Fuente consultada, con derechos de su autor:
+
+- Documentación de Claude Code (https://code.claude.com/docs): Copyright (c) Anthropic.
+
+Claude y Claude Code son marcas de Anthropic. El logo es el de Simple Icons. Este curso no es oficial ni tiene relación
+con Anthropic.

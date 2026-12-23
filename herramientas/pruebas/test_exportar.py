@@ -261,6 +261,14 @@ class Cursos(unittest.TestCase):
         ruta.write_text(ruta.read_text().replace("- [ ] Corrige la práctica:", "- [ ] Guarda los dos archivos y corrige la práctica:"))
         self.assertIn("- [ ] Guarda los dos archivos. Compara.", self.exportar()["01-uno"])
 
+    def test_curso_sin_corrector(self):
+        ruta = self.tutorial / "01-uno.md"
+        texto = ruta.read_text()
+        ruta.write_text(texto[:texto.index("- [ ] Corrige la práctica:")] + "- [ ] Compruébalo tú.\n")
+        with self.assertRaises(exportar.ErrorExportacion):   # con corrector, el paso es obligatorio
+            self.exportar()
+        self.assertIn("- [ ] Compruébalo tú.", self.exportar(correccion=None)["01-uno"])
+
     def test_fuentes_de_otro_tema(self):
         ruta = self.tutorial / "01-uno.md"
         ruta.write_text(ruta.read_text() + "\n- [Métricas](../../../spring/spring-boot/docs/4/m.md) (nota) · [oficial](https://x.org/m)\n")

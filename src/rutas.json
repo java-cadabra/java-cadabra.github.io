@@ -5,6 +5,10 @@
       "titulo": "🧰 Herramientas y despliegue"
     },
     {
+      "id": "ia",
+      "titulo": "🤖 Desarrollo con IA"
+    },
+    {
       "id": "testing",
       "titulo": "🧪 Testing"
     },
@@ -71,6 +75,30 @@
       "titulo": "Podman",
       "itinerario": "herramientas",
       "tipo": "articulo",
+      "href": null,
+      "publicado": false
+    },
+    {
+      "id": "claude-code",
+      "titulo": "Claude Code",
+      "itinerario": "ia",
+      "tipo": "curso",
+      "href": "/cursos/claude-code/",
+      "publicado": true
+    },
+    {
+      "id": "skills",
+      "titulo": "Skills: crear, medir y compartir",
+      "itinerario": "ia",
+      "tipo": "curso",
+      "href": null,
+      "publicado": false
+    },
+    {
+      "id": "claude-code-avanzado",
+      "titulo": "Claude Code avanzado",
+      "itinerario": "ia",
+      "tipo": "curso",
       "href": null,
       "publicado": false
     },
@@ -372,6 +400,26 @@
     }
   ],
   "relaciones": [
+    {
+      "de": "git",
+      "a": "claude-code",
+      "tipo": "ayuda antes"
+    },
+    {
+      "de": "claude-code",
+      "a": "skills",
+      "tipo": "conviene antes"
+    },
+    {
+      "de": "claude-code",
+      "a": "claude-code-avanzado",
+      "tipo": "conviene antes"
+    },
+    {
+      "de": "skills",
+      "a": "claude-code-avanzado",
+      "tipo": "ayuda antes"
+    },
     {
       "de": "junit",
       "a": "assertj",

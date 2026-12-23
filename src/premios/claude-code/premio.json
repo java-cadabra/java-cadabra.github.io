@@ -1,0 +1,24 @@
+{
+  "tarjetas": 16,
+  "abiertas": 3,
+  "imagenes": [
+    {
+      "src": "/img/cursos/claude-code/premio/premio.svg",
+      "width": 853,
+      "height": 1080,
+      "alt": "Chuleta completa de Claude Code, hoja 1"
+    },
+    {
+      "src": "/img/cursos/claude-code/premio/premio-2.svg",
+      "width": 853,
+      "height": 1080,
+      "alt": "Chuleta completa de Claude Code, hoja 2"
+    },
+    {
+      "src": "/img/cursos/claude-code/premio/premio-3.svg",
+      "width": 853,
+      "height": 1080,
+      "alt": "Chuleta completa de Claude Code, hoja 3"
+    }
+  ]
+}
