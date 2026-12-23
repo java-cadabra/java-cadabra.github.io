@@ -4,7 +4,7 @@
   "itinerario": "codigo",
   "icono": "java",
   "descripcion": "Aprende los fundamentos de Java 25, desde el primer programa hasta el ciclo de vida de los objetos, y qué parte entra en el examen 1Z0-830.",
-  "presentacion": "Un curso práctico de los fundamentos de **Java 25**, con [dev.java](https://dev.java/learn/), los [JEP](https://openjdk.org/jeps/0) (las propuestas con las que cambia Java) y la [especificación del lenguaje](https://docs.oracle.com/javase/specs/jls/se25/html/index.html) como fuentes. Cada capítulo explica un tema, propone una práctica con su solución y termina con preguntas de repaso.\n\nNo hay un proyecto común: cada capítulo tiene su propio escenario, en su paquete, y se puede hacer suelto. Solo hace falta el JDK 25 y un proyecto Maven vacío.\n\nTambién sirve para preparar el examen **1Z0-830**, que es de Java 21: cada capítulo avisa de lo que es posterior y no entra. No es un curso oficial de preparación.\n\nLos capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador» aún no están revisados. Lo que se ve en ellos se recoge en la [chuleta](/cursos/java-fundamentos/chuleta/).",
+  "presentacion": "Un curso práctico de los fundamentos de **Java 25**, con [dev.java](https://dev.java/learn/), los [JEP](https://openjdk.org/jeps/0) (las propuestas con las que cambia Java) y la [especificación del lenguaje](https://docs.oracle.com/javase/specs/jls/se25/html/index.html) como fuentes. Cada capítulo explica un tema, propone una práctica con su solución y termina con preguntas de repaso.\n\nNo hay un proyecto común: cada capítulo tiene su propio escenario, en su paquete, y se puede hacer suelto. Solo hace falta el JDK 25 y un proyecto Maven vacío.\n\nTambién sirve para preparar el examen **1Z0-830**, que es de Java 21: cada capítulo avisa de lo que es posterior y no entra. No es un curso oficial de preparación.\n\nEstán los 13 capítulos; los que llevan la etiqueta «Borrador» aún no están revisados. Lo que se ve en ellos se recoge en la [chuleta](/cursos/java-fundamentos/chuleta/).",
   "borradores": true,
   "correccion": "Comprueba que sale lo que pide la práctica (a los métodos sin `main`, llámalos desde uno). Después, compara tu código con la solución.",
   "cambios": {
@@ -63,6 +63,76 @@
       ]
     ],
     "06": [
+      [
+        "Abre `~/Proyectos/practicas-java/java-fundamentos` y crea en `src/main/java`",
+        "En el proyecto Maven del capítulo 01, o en uno vacío con Java 25, crea en `src/main/java`"
+      ],
+      [
+        "con un commit en `practicas-java`.",
+        "con un commit."
+      ]
+    ],
+    "07": [
+      [
+        "Abre `~/Proyectos/practicas-java/java-fundamentos` y crea en `src/main/java`",
+        "En el proyecto Maven del capítulo 01, o en uno vacío con Java 25, crea en `src/main/java`"
+      ],
+      [
+        "con un commit en `practicas-java`.",
+        "con un commit."
+      ]
+    ],
+    "08": [
+      [
+        "Abre `~/Proyectos/practicas-java/java-fundamentos` y crea en `src/main/java`",
+        "En el proyecto Maven del capítulo 01, o en uno vacío con Java 25, crea en `src/main/java`"
+      ],
+      [
+        "con un commit en `practicas-java`.",
+        "con un commit."
+      ]
+    ],
+    "09": [
+      [
+        "Abre `~/Proyectos/practicas-java/java-fundamentos` y crea en `src/main/java`",
+        "En el proyecto Maven del capítulo 01, o en uno vacío con Java 25, crea en `src/main/java`"
+      ],
+      [
+        "con un commit en `practicas-java`.",
+        "con un commit."
+      ]
+    ],
+    "10": [
+      [
+        "Abre `~/Proyectos/practicas-java/java-fundamentos` y crea en `src/main/java`",
+        "En el proyecto Maven del capítulo 01, o en uno vacío con Java 25, crea en `src/main/java`"
+      ],
+      [
+        "con un commit en `practicas-java`.",
+        "con un commit."
+      ]
+    ],
+    "11": [
+      [
+        "Abre `~/Proyectos/practicas-java/java-fundamentos` y crea en `src/main/java`",
+        "En el proyecto Maven del capítulo 01, o en uno vacío con Java 25, crea en `src/main/java`"
+      ],
+      [
+        "con un commit en `practicas-java`.",
+        "con un commit."
+      ]
+    ],
+    "12": [
+      [
+        "Abre `~/Proyectos/practicas-java/java-fundamentos` y crea en `src/main/java`",
+        "En el proyecto Maven del capítulo 01, o en uno vacío con Java 25, crea en `src/main/java`"
+      ],
+      [
+        "con un commit en `practicas-java`.",
+        "con un commit."
+      ]
+    ],
+    "13": [
       [
         "Abre `~/Proyectos/practicas-java/java-fundamentos` y crea en `src/main/java`",
         "En el proyecto Maven del capítulo 01, o en uno vacío con Java 25, crea en `src/main/java`"
