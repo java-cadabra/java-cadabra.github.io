@@ -4,6 +4,8 @@ descripcion: "He publicado mis skills de desarrollo en skills.sh. Qué es una sk
 fecha: 2026-12-23
 etiquetas: ["ia", "herramientas", "java"]
 borrador: false
+cabecera: "/img/blog/skills-de-desarrollo-en-skills-sh/cabecera-skill-de-la-chistera.svg"
+compartir: "/img/blog/skills-de-desarrollo-en-skills-sh/cabecera-skill-de-la-chistera.png"
 ---
 
 Le he preguntado a Claude qué import necesita `@SuperBuilder` en Lombok 1.18.48, la biblioteca que genera getters, constructores y builders en Java. Me ha respondido esto:
