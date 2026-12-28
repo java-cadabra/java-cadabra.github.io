@@ -1,0 +1,24 @@
+{
+  "tarjetas": 10,
+  "abiertas": 1,
+  "imagenes": [
+    {
+      "src": "/img/cursos/linting-java/premio/premio.svg",
+      "width": 853,
+      "height": 1080,
+      "alt": "Chuleta completa de Linting en Java, hoja 1"
+    },
+    {
+      "src": "/img/cursos/linting-java/premio/premio-2.svg",
+      "width": 853,
+      "height": 1080,
+      "alt": "Chuleta completa de Linting en Java, hoja 2"
+    },
+    {
+      "src": "/img/cursos/linting-java/premio/premio-3.svg",
+      "width": 853,
+      "height": 1080,
+      "alt": "Chuleta completa de Linting en Java, hoja 3"
+    }
+  ]
+}

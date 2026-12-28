@@ -1,0 +1,16 @@
+Tutorial de Linting en Java - https://java-cadabra.github.io/cursos/linting-java/
+
+El texto, los ejemplos y los diagramas de este curso son propios. No reproduce ninguna de sus fuentes: las usa para
+comprobar lo que explica y las enlaza al final de cada capítulo.
+
+Fuentes consultadas, con derechos de sus autores:
+
+- Documentación del JDK 25, orden javac (https://docs.oracle.com/en/java/javase/25/docs/specs/man/javac.html): Oracle.
+- Documentación de Maven Compiler Plugin (https://maven.apache.org/plugins/maven-compiler-plugin/): Copyright (c) The
+  Apache Software Foundation, licencia Apache-2.0.
+
+Los avisos y las salidas de los ejemplos son de ejecutar el JDK 25, Maven 3.10.3 y maven-compiler-plugin 3.16.0.
+
+Java es una marca registrada de Oracle. Apache Maven y Maven son marcas de The Apache Software Foundation.
+El icono es «list-checks», de Lucide (licencia ISC, https://lucide.dev/license).
+Este curso no es oficial ni tiene relación con Oracle ni con The Apache Software Foundation.

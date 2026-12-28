@@ -8,6 +8,7 @@ const LOGOS: Record<string, SimpleIcon | string> = {
   lombok: "/logos/tecnologias/lombok.png",
   micrometer: "/logos/tecnologias/micrometer.svg",
   bpmn: "/logos/tecnologias/bpmn.svg", // propio: BPMN no tiene un logo que se pueda usar
+  "linting-java": "/logos/tecnologias/linting-java.svg", // list-checks, de Lucide (ISC): el linting no tiene logo
   camunda: si.siCamunda,
   "claude-code": si.siClaude,
   docker: si.siDocker,

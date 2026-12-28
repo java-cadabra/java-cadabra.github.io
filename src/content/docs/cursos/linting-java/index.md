@@ -1,0 +1,46 @@
+---
+title: "Tutorial de Linting en Java"
+description: "Aprende a que el build revise tu código Java: los avisos de javac, el formato, el estilo, los errores y los nulos, y qué herramientas elegir."
+sidebar: {"order": 0, "label": "Presentación", "attrs": {"class": "icono icono-presentacion"}}
+---
+
+Un curso práctico de **linting en Java**, con texto, ejemplos y diagramas propios, contrastado con la documentación oficial de cada herramienta. Cada capítulo explica un tema, propone una práctica con su solución y termina con preguntas de repaso.
+
+Cada práctica es un proyecto Maven pequeño, el de una clínica veterinaria, con fallos puestos a propósito: hay que leer los avisos y arreglarlos. Un script lo prepara en una carpeta nueva. Hacen falta el JDK 25, Maven 3.10 y una terminal; en Windows, Git Bash para los scripts.
+
+Los capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador» aún no están revisados. Lo que se ve en ellos se recoge en la [chuleta](/cursos/linting-java/chuleta/).
+
+## Parte 1 · Formato y estilo
+
+| N.º | Capítulo | Qué se aprende |
+|---|---|---|
+| 01 | [Qué es el linting](/cursos/linting-java/01-que-es-el-linting/) <span class="chip chip-borrador">borrador</span> | formato, estilo, errores y arquitectura: quién mira qué; los avisos de `javac -Xlint` |
+| 02 | Formato sin discusiones <span class="chip chip-proximamente">próximamente</span> | Spotless con google-java-format: comprobar, corregir y aplicarlo a un proyecto que ya existe |
+| 03 | Checkstyle: tus convenciones, en reglas <span class="chip chip-proximamente">próximamente</span> | la configuración, partir de la de Google, elegir reglas y qué dejar al formateador |
+
+## Parte 2 · Errores
+
+| N.º | Capítulo | Qué se aprende |
+|---|---|---|
+| 04 | PMD y CPD <span class="chip chip-proximamente">próximamente</span> | malas prácticas, código duplicado y un conjunto de reglas propio |
+| 05 | Error Prone <span class="chip chip-proximamente">próximamente</span> | errores que no llegan a compilar, niveles de aviso y convivencia con Lombok |
+| 06 | Adiós al `NullPointerException` <span class="chip chip-proximamente">próximamente</span> | `@NullMarked` y `@Nullable` de JSpecify, y NullAway para hacerlos cumplir |
+| 07 | SpotBugs <span class="chip chip-proximamente">próximamente</span> | lo que se ve en el bytecode, y seguridad con Find Security Bugs |
+
+## Parte 3 · En un proyecto de verdad
+
+| N.º | Capítulo | Qué se aprende |
+|---|---|---|
+| 08 | Falsos positivos y código heredado <span class="chip chip-proximamente">próximamente</span> | silenciar con motivo, filtros, línea base y adopción gradual |
+| 09 | IDE, commit y CI <span class="chip chip-proximamente">próximamente</span> | qué se ejecuta en cada momento, para que el aviso llegue pronto y el build no se haga lento |
+| 10 | SonarQube, y qué combinación elegir <span class="chip chip-proximamente">próximamente</span> | panel y umbral de calidad; qué herramientas poner en un proyecto nuevo y en uno heredado |
+
+## Tu premio al terminar
+
+Al terminar el curso te llevas su chuleta completa: 10 tarjetas con la sintaxis de cada capítulo (Javac, Formato, Checkstyle, Pmd y cpd, Error prone, Nulos, Spotbugs, Código heredado, Ide, commit y ci, Sonarqube). Ya hay 1 de 10 abiertas; las que llevan candado se abren al publicarse su capítulo. Lo visto hasta ahora, en tablas, está en la [chuleta](/cursos/linting-java/chuleta/).
+
+<div class="premio-hojas not-content"><a class="ampliar" href="/img/cursos/linting-java/premio/premio.svg"><img src="/img/cursos/linting-java/premio/premio.svg" alt="Chuleta completa de Linting en Java, hoja 1" width="853" height="1080" loading="lazy" /></a><a class="ampliar" href="/img/cursos/linting-java/premio/premio-2.svg"><img src="/img/cursos/linting-java/premio/premio-2.svg" alt="Chuleta completa de Linting en Java, hoja 2" width="853" height="1080" loading="lazy" /></a><a class="ampliar" href="/img/cursos/linting-java/premio/premio-3.svg"><img src="/img/cursos/linting-java/premio/premio-3.svg" alt="Chuleta completa de Linting en Java, hoja 3" width="853" height="1080" loading="lazy" /></a></div>
+
+## Licencia
+
+El texto, los ejemplos y los diagramas de este curso son propios. Las fuentes de cada capítulo están enlazadas al final y son de sus autores ([detalle](/licencias/linting-java.txt)). No es un curso oficial ni tiene relación con los proyectos que explica. Java es una marca registrada de Oracle; Apache Maven y Maven son marcas de The Apache Software Foundation.

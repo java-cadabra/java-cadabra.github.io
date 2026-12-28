@@ -17,6 +17,7 @@
   "dependencies": {
     "@astrojs/rss": "4.0.20",
     "@astrojs/starlight": "0.43.3",
+    "@expressive-code/plugin-line-numbers": "0.44.4",
     "astro": "7.5.1",
     "mermaid": "12.4.1",
     "sharp": "0.35.6",

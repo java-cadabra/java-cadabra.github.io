@@ -1,0 +1,45 @@
+{
+  "titulo": "Tutorial de Linting en Java",
+  "tema": "Linting en Java",
+  "itinerario": "codigo",
+  "descripcion": "Aprende a que el build revise tu código Java: los avisos de javac, el formato, el estilo, los errores y los nulos, y qué herramientas elegir.",
+  "presentacion": "Un curso práctico de **linting en Java**, con texto, ejemplos y diagramas propios, contrastado con la documentación oficial de cada herramienta. Cada capítulo explica un tema, propone una práctica con su solución y termina con preguntas de repaso.\n\nCada práctica es un proyecto Maven pequeño, el de una clínica veterinaria, con fallos puestos a propósito: hay que leer los avisos y arreglarlos. Un script lo prepara en una carpeta nueva. Hacen falta el JDK 25, Maven 3.10 y una terminal; en Windows, Git Bash para los scripts.\n\nLos capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador» aún no están revisados. Lo que se ve en ellos se recoge en la [chuleta](/cursos/linting-java/chuleta/).",
+  "borradores": true,
+  "practicas": true,
+  "correccion": "Comprueba que `mvn clean compile` termina sin avisos con `failOnWarning` en `true` y que el programa escribe lo que se pide. Después, compara tu proyecto con la solución.",
+  "cambios": {
+    "01": [
+      [
+        "- [ ] Prepara el proyecto (la orden vale desde cualquier carpeta) y entra en `~/Proyectos/practicas-linting/cap01`:\n\n  ```bash\n  python3 -I ~/Proyectos/forja-skills/herramientas/practica.py linting-java preparar 01\n  ```\n",
+        "- [ ] Descarga el [script que monta el proyecto](https://java-cadabra.github.io/practicas/linting-java/cap01.sh), échale un vistazo y lánzalo dentro de una carpeta nueva y vacía:\n\n  ```bash\n  curl -fLO https://java-cadabra.github.io/practicas/linting-java/cap01.sh\n  mkdir cap01 && cd cap01 && bash ../cap01.sh\n  ```\n\n  En Windows, usa Git Bash. Deja el script fuera de `cap01`.\n"
+      ],
+      [
+        "Busca qué método tendría que haberlos quitado y escríbelo en `respuestas.txt`, en la carpeta `cap01`. No hace falta que lo arregles:\n\n  ```text\n  escapa: …\n  ```\n",
+        "Busca qué método tendría que haberlos quitado. No hace falta que lo arregles.\n"
+      ],
+      [
+        "> El `pom.xml`, la clase y la respuesta. Se puede copiar entero",
+        "> El `pom.xml` y la clase. Se puede copiar entero"
+      ],
+      [
+        "> echo 'escapa: trim' > respuestas.txt\n",
+        ""
+      ]
+    ]
+  },
+  "cambios_svg": [
+    [
+      ">ACTUALIZAR<",
+      ">CURSO<"
+    ],
+    [
+      "Aquí solo sale lo estudiado: las tarjetas con candado se abren al estudiar su capítulo.",
+      "Las tarjetas con candado se abren al publicarse su capítulo."
+    ],
+    [
+      "estudio: estudiado → python3 -I herramientas/tutorial.py linting-java",
+      "java-cadabra.github.io/cursos/linting-java"
+    ]
+  ],
+  "licencia": "El texto, los ejemplos y los diagramas de este curso son propios. Las fuentes de cada capítulo están enlazadas al final y son de sus autores ([detalle](/licencias/linting-java.txt)). No es un curso oficial ni tiene relación con los proyectos que explica. Java es una marca registrada de Oracle; Apache Maven y Maven son marcas de The Apache Software Foundation."
+}

@@ -79,6 +79,14 @@
       "publicado": false
     },
     {
+      "id": "terraform",
+      "titulo": "Terraform",
+      "itinerario": "herramientas",
+      "tipo": "curso",
+      "href": null,
+      "publicado": false
+    },
+    {
       "id": "claude-code",
       "titulo": "Claude Code",
       "itinerario": "ia",
@@ -167,6 +175,14 @@
       "publicado": true
     },
     {
+      "id": "microservicios",
+      "titulo": "Microservicios con Spring Boot y Spring Cloud",
+      "itinerario": "arquitectura",
+      "tipo": "curso",
+      "href": null,
+      "publicado": false
+    },
+    {
       "id": "jmolecules",
       "titulo": "jMolecules",
       "itinerario": "arquitectura",
@@ -221,6 +237,14 @@
       "tipo": "curso",
       "href": null,
       "publicado": false
+    },
+    {
+      "id": "linting-java",
+      "titulo": "Linting en Java",
+      "itinerario": "codigo",
+      "tipo": "curso",
+      "href": "/cursos/linting-java/",
+      "publicado": true
     },
     {
       "id": "sdkman",
@@ -339,6 +363,14 @@
       "titulo": "Resilience4j",
       "itinerario": "integracion",
       "tipo": "curso",
+      "href": null,
+      "publicado": false
+    },
+    {
+      "id": "bucket4j",
+      "titulo": "Limitar peticiones en Java con Bucket4j",
+      "itinerario": "integracion",
+      "tipo": "articulo",
       "href": null,
       "publicado": false
     },
@@ -496,6 +528,26 @@
       "tipo": "sigue en"
     },
     {
+      "de": "java-fundamentos",
+      "a": "linting-java",
+      "tipo": "conviene antes"
+    },
+    {
+      "de": "maven",
+      "a": "linting-java",
+      "tipo": "conviene antes"
+    },
+    {
+      "de": "github-actions",
+      "a": "linting-java",
+      "tipo": "ayuda antes"
+    },
+    {
+      "de": "linting-java",
+      "a": "archunit",
+      "tipo": "del código a la arquitectura"
+    },
+    {
       "de": "spring-framework",
       "a": "spring-boot",
       "tipo": "conviene antes"
@@ -544,6 +596,16 @@
       "de": "docker",
       "a": "podman",
       "tipo": "sigue en"
+    },
+    {
+      "de": "docker",
+      "a": "terraform",
+      "tipo": "conviene antes"
+    },
+    {
+      "de": "github-actions",
+      "a": "terraform",
+      "tipo": "ayuda antes"
     },
     {
       "de": "docker",

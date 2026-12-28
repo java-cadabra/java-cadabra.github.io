@@ -2,6 +2,7 @@
 import { readFileSync } from "node:fs";
 import { defineConfig } from "astro/config";
 import starlight from "@astrojs/starlight";
+import { pluginLineNumbers } from "@expressive-code/plugin-line-numbers";
 
 // Gramática oficial de LikeC4 v1.61.1 (MIT): packages/vscode/likec4.tmLanguage.json
 const likec4 = JSON.parse(readFileSync(new URL("./src/gramaticas/likec4.tmLanguage.json", import.meta.url), "utf-8"));
@@ -29,7 +30,8 @@ export default defineConfig({
         MarkdownContent: "./src/componentes/Contenido.astro",
       },
       // Los mensajes de error (bloques text) son líneas largas: se parten para leerlos enteros.
-      expressiveCode: { defaultProps: { overridesByLang: { text: { wrap: true } } }, shiki: { langs: [{ ...likec4, name: "likec4" }] } },
+      // Números de línea: solo en los bloques que lo pidan (```java showLineNumbers), cuando el texto cita líneas.
+      expressiveCode: { plugins: [pluginLineNumbers()], defaultProps: { showLineNumbers: false, overridesByLang: { text: { wrap: true } } }, shiki: { langs: [{ ...likec4, name: "likec4" }] } },
       // Dentro de un curso, la barra se reordena: ese curso, los de antes y después y el resto (src/routeData.ts)
       routeMiddleware: "./src/routeData.ts",
       sidebar: [
@@ -40,6 +42,7 @@ export default defineConfig({
         { label: "ArchUnit", collapsed: true, items: [{ autogenerate: { directory: "cursos/archunit" } }] },
         { label: "JUnit", collapsed: true, items: [{ autogenerate: { directory: "cursos/junit" } }] },
         { label: "Java: fundamentos", collapsed: true, items: [{ autogenerate: { directory: "cursos/java-fundamentos" } }] },
+        { label: "Linting en Java", collapsed: true, items: [{ autogenerate: { directory: "cursos/linting-java" } }] },
         { label: "Lombok", collapsed: true, items: [{ autogenerate: { directory: "cursos/lombok" } }] },
         { label: "Maven", collapsed: true, items: [{ autogenerate: { directory: "cursos/maven" } }] },
         { label: "BPMN, DMN y FEEL", collapsed: true, items: [{ autogenerate: { directory: "cursos/bpmn" } }] },

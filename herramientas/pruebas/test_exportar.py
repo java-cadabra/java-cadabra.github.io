@@ -79,6 +79,10 @@ class Articulos(unittest.TestCase):
         self.assertNotIn("<mark>", uno)
         self.assertIn("// [x](y.md)", uno)
 
+    def test_conserva_los_numeros_de_linea(self):
+        self.nota("Uno", "```java showLineNumbers\nint a;\n```\n\n> [!example]- Solución\n> ```java showLineNumbers\n> int b;\n> ```")
+        self.assertEqual(self.exportar()["uno"].count("```java showLineNumbers\n"), 2)
+
     def test_cabecera(self):
         texto = CABECERA.format("publicado", "Uno").replace("estado:", "cabecera: portada.svg\nestado:")
         (self.notas / "Uno.md").write_text(texto + "Hola", encoding="utf-8")
