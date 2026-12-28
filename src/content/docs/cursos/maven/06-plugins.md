@@ -18,6 +18,7 @@ Todavía no está revisado: puede tener errores y cambiar.
 - Configurar uno y decidir en qué fase se ejecuta.
 - Crear un JAR que arranca con `java -jar`.
 - Hacer que Maven pare si hay un conflicto de versiones.
+- Pasar opciones al compilador y activar Lombok.
 - Por qué un plugin bien escrito puede no hacer nada.
 
 </div>
@@ -110,7 +111,7 @@ El **manifiesto** es un archivo de dentro del JAR, `META-INF/MANIFEST.MF`, y ah�
 
 También escribe `dependency-reduced-pom.xml` junto a tu `pom.xml`. No lo guardes en Git: añádelo a `.gitignore`. Y avisa de archivos repetidos (`overlapping resource`), casi siempre licencias: no pasa nada.
 
-En **Spring Boot** no hace falta *shade*: su propio plugin hace el JAR ejecutable.
+En **Spring Boot** no hace falta *shade*: su propio plugin, `spring-boot-maven-plugin`, hace el JAR ejecutable. También arranca la aplicación sin empaquetarla, con `mvn spring-boot:run`.
 
 ## Que Maven vigile
 
@@ -162,6 +163,60 @@ mvn help:describe -Dplugin=enforcer -Dgoal=enforce -Ddetail
 ```
 
 La línea `Bound to phase` («enganchado a la fase») dice cuál. También salen todos los parámetros que admite. Con el mismo plugin, `mvn help:describe -Dcmd=package` enumera las fases y qué trae Maven puesto en cada una. Los plugins que añades tú no salen ahí: esos se ven en la salida de `mvn package`.
+
+## El plugin que compila
+
+*shade* y *enforcer* los has añadido tú. El que compila, `maven-compiler-plugin`, ya viene puesto: por eso `mvn compile` funciona sin escribir nada. Para la versión de Java basta la propiedad `maven.compiler.release`. Solo hay que declararlo para cambiarle algo más, casi siempre una de estas dos cosas:
+
+```xml
+<plugin>
+    <groupId>org.apache.maven.plugins</groupId>
+    <artifactId>maven-compiler-plugin</artifactId>
+    <version>3.16.0</version>
+    <configuration>
+        <compilerArgs>
+            <arg>-Xlint:all</arg>
+        </compilerArgs>
+        <annotationProcessorPaths>
+            <path>
+                <groupId>org.projectlombok</groupId>
+                <artifactId>lombok</artifactId>
+                <version>1.18.48</version>
+            </path>
+        </annotationProcessorPaths>
+    </configuration>
+</plugin>
+```
+
+No lleva `<executions>`: Maven ya lo tiene enganchado a `compile` y a `test-compile`. La configuración vale para las dos, así que también afecta a los tests.
+
+| Etiqueta | Qué dice |
+|---|---|
+| `<compilerArgs>` | Opciones para `javac`, una en cada `<arg>` |
+| `<annotationProcessorPaths>` | Qué procesadores de anotaciones usar |
+
+`-Xlint:all` hace que `javac` enseñe todos sus avisos. Cómo leerlos, y cómo hacer que paren el build, se ve en el curso de linting.
+
+<div class="aviso info">
+<p class="aviso-titulo">Qué es un procesador de anotaciones</p>
+
+Un programa que `javac` ejecuta mientras compila, y que genera código a partir de tus anotaciones. **Lombok** crea así los *getters* de `@Getter`, y **MapStruct**, las clases que copian datos de un objeto a otro.
+
+</div>
+
+Lombok va en dos sitios: en `<dependencies>`, para poder escribir `@Getter`, y aquí, para que haga su trabajo. Desde Java 23, `javac` ya no busca procesadores por su cuenta entre las dependencias. Si falta esta parte, la anotación se queda sin efecto y el error no menciona a Lombok:
+
+```text
+[ERROR] …/Pelicula.java:[10,42] cannot find symbol
+[ERROR]   symbol:   method getTitulo()
+```
+
+<div class="aviso ojo">
+<p class="aviso-titulo">Ojo</p>
+
+En cuanto escribes `<annotationProcessorPaths>`, solo se usan los de esa lista. Si tienes Lombok y MapStruct, pon los dos.
+
+</div>
 
 ## Un plugin que no hace nada
 
@@ -338,6 +393,13 @@ Parar la construcción si se va a usar una versión más baja que la que pide al
 </details>
 
 <details class="aviso pregunta">
+<summary>El código usa <code>@Getter</code>, Lombok está en <code>&lt;dependencies&gt;</code> y sale <code>cannot find symbol</code>. ¿Qué falta?</summary>
+
+Ponerlo también en `<annotationProcessorPaths>`, en el `maven-compiler-plugin`. Desde Java 23, `javac` no lo busca solo.
+
+</details>
+
+<details class="aviso pregunta">
 <summary>¿Cuál de los dos JAR de <em>shade</em> se entrega?</summary>
 
 El que tiene el nombre normal. El que empieza por `original-` lleva solo tus clases.
@@ -346,7 +408,7 @@ El que tiene el nombre normal. El que empieza por `original-` lleva solo tus cla
 
 ## Para la chuleta
 
-<img src="/img/cursos/maven/comunes/06-chuleta.svg" alt="Lo que añade el capítulo 06 a la chuleta" width="700" height="290" loading="lazy" />
+<img src="/img/cursos/maven/comunes/06-chuleta.svg" alt="Lo que añade el capítulo 06 a la chuleta" width="700" height="312" loading="lazy" />
 
 | Entrada | Qué hace |
 |---|---|
@@ -357,13 +419,14 @@ El que tiene el nombre normal. El que empieza por `original-` lleva solo tus cla
 | `mvn help:describe` | Qué hace un plugin |
 | `maven-shade-plugin` | Todo en un JAR |
 | `maven-enforcer-plugin` | Vigila las versiones |
+| `maven-compiler-plugin` | Compila; activa Lombok |
 
 ## Fuentes
 
 <details class="aviso cita">
 <summary>Fuentes</summary>
 
-- Documentación de Maven, en inglés: [configurar plugins](https://maven.apache.org/guides/mini/guide-configuring-plugins.html), [lista de plugins](https://maven.apache.org/plugins/index.html), [JAR ejecutable con *shade*](https://maven.apache.org/plugins/maven-shade-plugin/examples/executable-jar.html), [`requireUpperBoundDeps`](https://maven.apache.org/enforcer/enforcer-rules/requireUpperBoundDeps.html) y [ciclo de vida](https://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html).
+- Documentación de Maven, en inglés: [configurar plugins](https://maven.apache.org/guides/mini/guide-configuring-plugins.html), [lista de plugins](https://maven.apache.org/plugins/index.html), [JAR ejecutable con *shade*](https://maven.apache.org/plugins/maven-shade-plugin/examples/executable-jar.html), [`requireUpperBoundDeps`](https://maven.apache.org/enforcer/enforcer-rules/requireUpperBoundDeps.html), [opciones del plugin del compilador](https://maven.apache.org/plugins/maven-compiler-plugin/compile-mojo.html) y [ciclo de vida](https://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html).
 - Comprobado con Maven 3.10.3 y el JDK 25: las órdenes, sus salidas y los mensajes de error.
 
 </details>

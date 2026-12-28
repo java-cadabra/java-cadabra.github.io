@@ -19,6 +19,7 @@ Todavía no está revisado: puede tener errores y cambiar.
 - Encontrarlo con `mvn dependency:tree -Dverbose`.
 - Fijar la versión buena con `<dependencyManagement>`.
 - Quitar una biblioteca que sobra con `<exclusions>`.
+- Ver qué dependencias tienen versión nueva.
 
 </div>
 
@@ -181,6 +182,36 @@ Solo mira el código. De `jcl-over-slf4j` dice `Unused declared dependencies fou
 
 </div>
 
+## Qué se ha quedado viejo
+
+Muchos conflictos salen de una dependencia que nadie ha actualizado. El plugin *versions* las busca, sin añadir nada al `pom.xml`:
+
+```bash
+mvn versions:display-dependency-updates
+```
+
+```text
+[INFO] The following dependencies in Dependencies have newer versions:
+[INFO]   org.apache.commons:commons-configuration2 ............ 2.8.0 -> 2.15.1
+```
+
+En este proyecto, subir esa versión resuelve el conflicto sin fijar nada: `commons-configuration2` 2.15.1 ya pide `commons-lang3` 3.20.0, la misma que `commons-text`.
+
+| Orden | Qué hace |
+|---|---|
+| `mvn versions:display-dependency-updates` | Enseña las dependencias con versión nueva |
+| `mvn versions:display-plugin-updates` | Lo mismo, con los plugins |
+| `mvn versions:use-latest-releases` | **Cambia** el `pom.xml` |
+
+Las dos primeras solo miran. La tercera escribe las versiones nuevas y deja una copia del archivo anterior, `pom.xml.versionsBackup`: bórrala o no la guardes en Git.
+
+<div class="aviso ojo">
+<p class="aviso-titulo">Ojo</p>
+
+Más nueva no quiere decir compatible. Sube las versiones de una en una, pasa los tests y lee las notas de la versión si cambia el primer número.
+
+</div>
+
 ## Práctica
 
 Un boletín de una librería. Lee el titular de un archivo y lo escribe en HTML. Compila, pero al ejecutarlo falla.
@@ -306,6 +337,13 @@ Porque tienen nombres distintos: para Maven son dos bibliotecas sin relación, a
 </details>
 
 <details class="aviso pregunta">
+<summary>¿Cómo sabes qué dependencias tienen versión nueva?</summary>
+
+Con `mvn versions:display-dependency-updates`. Solo las enseña: el `pom.xml` lo cambias tú.
+
+</details>
+
+<details class="aviso pregunta">
 <summary><code>dependency:analyze</code> dice que no usas una dependencia. ¿La borras?</summary>
 
 No sin comprobarlo: solo mira tu código. Puede hacer falta al ejecutar.
@@ -314,7 +352,7 @@ No sin comprobarlo: solo mira tu código. Puede hacer falta al ejecutar.
 
 ## Para la chuleta
 
-<img src="/img/cursos/maven/comunes/05-chuleta.svg" alt="Lo que añade el capítulo 05 a la chuleta" width="700" height="268" loading="lazy" />
+<img src="/img/cursos/maven/comunes/05-chuleta.svg" alt="Lo que añade el capítulo 05 a la chuleta" width="700" height="290" loading="lazy" />
 
 | Entrada | Qué hace |
 |---|---|
@@ -324,6 +362,7 @@ No sin comprobarlo: solo mira tu código. Puede hacer falta al ejecutar.
 | `<exclusions>` | Quita una transitiva |
 | `mvn dependency:analyze` | Lo que falta o sobra |
 | `NoSuchMethodError` | Versión equivocada |
+| `mvn versions:display-…` | Qué tiene versión nueva |
 
 ## Fuentes
 
@@ -331,6 +370,7 @@ No sin comprobarlo: solo mira tu código. Puede hacer falta al ejecutar.
 <summary>Fuentes</summary>
 
 - Documentación de Maven, en inglés: [las dependencias](https://maven.apache.org/guides/introduction/introduction-to-dependency-mechanism.html), [exclusiones](https://maven.apache.org/guides/introduction/introduction-to-optional-and-excludes-dependencies.html), [`dependency:tree`](https://maven.apache.org/plugins/maven-dependency-plugin/tree-mojo.html) y [`dependency:analyze`](https://maven.apache.org/plugins/maven-dependency-plugin/analyze-mojo.html).
+- [Plugin *versions*](https://www.mojohaus.org/versions/versions-maven-plugin/), en inglés.
 - [SLF4J con otras bibliotecas de mensajes](https://www.slf4j.org/legacy.html), en inglés.
 - Comprobado con Maven 3.10.3 y el JDK 25: las órdenes, sus salidas y los mensajes de error.
 

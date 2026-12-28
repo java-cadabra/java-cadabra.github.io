@@ -19,6 +19,7 @@ Todavía no está revisado: puede tener errores y cambiar.
 - Separar los tests rápidos de los de integración.
 - Saltar unos, otros o todos, y cuándo es mala idea.
 - Detectar un verde que no ha comprobado nada.
+- Medir qué parte del código prueban los tests.
 
 </div>
 
@@ -154,6 +155,75 @@ Maven 3.10.3 usa Surefire 3.6.1 si no dices otra. Para que todo el equipo use la
 ```
 
 No necesita `<executions>`: Maven ya lo tiene enganchado a la fase `test`.
+
+## Qué parte del código prueban
+
+Que los tests pasen no dice cuánto código han probado. Eso es la **cobertura**, y la mide otro plugin, **JaCoCo**:
+
+```xml
+<plugin>
+    <groupId>org.jacoco</groupId>
+    <artifactId>jacoco-maven-plugin</artifactId>
+    <version>0.8.16</version>
+    <executions>
+        <execution>
+            <id>medir</id>
+            <goals>
+                <goal>prepare-agent</goal>
+                <goal>report</goal>
+                <goal>check</goal>
+            </goals>
+        </execution>
+    </executions>
+    <configuration>
+        <rules>
+            <rule>
+                <limits>
+                    <limit>
+                        <counter>BRANCH</counter>
+                        <minimum>0.80</minimum>
+                    </limit>
+                </limits>
+            </rule>
+        </rules>
+    </configuration>
+</plugin>
+```
+
+| *Goal* | Qué hace |
+|---|---|
+| `prepare-agent` | Apunta qué líneas se ejecutan durante los tests |
+| `report` | Escribe el informe |
+| `check` | Para Maven si la cobertura no llega al mínimo |
+
+No llevan `<phase>`: los tres traen la suya. El informe sale con `mvn verify`. Ábrelo en el navegador: `target/site/jacoco/index.html`. Al entrar en una clase, cada línea tiene su color: verde, probada; rojo, sin probar; amarillo, a medias.
+
+Esta es la línea del descuento, con tests de una y de tres noches, pero ninguno de siete. Sale en amarillo:
+
+```text
+return noches > 7 ? total * 90 / 100 : total;     1 of 2 branches missed.
+```
+
+La línea se ha ejecutado, pero solo por uno de sus dos caminos: nadie ha probado el descuento. Por eso se mide `BRANCH` (los caminos de cada `if`, `switch` o `?:`) y no solo las líneas. Con un mínimo del 80 %, `check` detiene Maven:
+
+```text
+[WARNING] Rule violated for bundle reservas: branches covered ratio is 0.50, but expected minimum is 0.80
+[ERROR] … Coverage checks have not been met.
+```
+
+<div class="aviso ojo">
+<p class="aviso-titulo">Ojo</p>
+
+La cobertura dice qué código se ha **ejecutado**, no si el resultado se ha comprobado. Un test sin ningún `assert` también suma. Sirve para encontrar lo que falta por probar; llegar al 100 % no es el objetivo.
+
+</div>
+
+<div class="aviso ojo">
+<p class="aviso-titulo">Si sale <code>Skipping JaCoCo execution due to missing execution data file</code></p>
+
+JaCoCo no ha medido nada, y Maven termina bien. Suele pasar cuando Surefire tiene su propio `<argLine>`, que borra el de JaCoCo. Se arregla conservándolo: `<argLine>@{argLine} -Xmx512m</argLine>`.
+
+</div>
 
 ## Práctica
 
@@ -315,9 +385,16 @@ Que ese método no existe en la clase. Maven no lo considera un error.
 
 </details>
 
+<details class="aviso pregunta">
+<summary>JaCoCo marca una línea en amarillo. ¿Qué significa?</summary>
+
+Que se ha ejecutado, pero no por todos sus caminos: por ejemplo, falta un test en el que la condición se cumpla.
+
+</details>
+
 ## Para la chuleta
 
-<img src="/img/cursos/maven/comunes/07-chuleta.svg" alt="Lo que añade el capítulo 07 a la chuleta" width="700" height="290" loading="lazy" />
+<img src="/img/cursos/maven/comunes/07-chuleta.svg" alt="Lo que añade el capítulo 07 a la chuleta" width="700" height="312" loading="lazy" />
 
 | Entrada | Qué hace |
 |---|---|
@@ -328,6 +405,7 @@ Que ese método no existe en la clase. Maven no lo considera un error.
 | `mvn verify` | Pasa todos los tests |
 | `-DskipITs` | Sin los de integración |
 | `-DskipTests` | Sin los unitarios |
+| `jacoco-maven-plugin` | Mide la cobertura |
 
 ## Fuentes
 
@@ -336,6 +414,7 @@ Que ese método no existe en la clase. Maven no lo considera un error.
 
 - Documentación de Surefire, en inglés: [lanzar un solo test](https://maven.apache.org/surefire/maven-surefire-plugin/examples/single-test.html), [qué clases ejecuta](https://maven.apache.org/surefire/maven-surefire-plugin/examples/inclusion-exclusion.html) y [saltar tests](https://maven.apache.org/surefire/maven-surefire-plugin/examples/skipping-tests.html).
 - Documentación de Failsafe, en inglés: [qué hace](https://maven.apache.org/surefire/maven-failsafe-plugin/index.html), [cómo se usa](https://maven.apache.org/surefire/maven-failsafe-plugin/usage.html) y [saltar tests](https://maven.apache.org/surefire/maven-failsafe-plugin/examples/skipping-tests.html).
+- [JaCoCo con Maven](https://www.jacoco.org/jacoco/trunk/doc/maven.html), en inglés.
 - Comprobado con Maven 3.10.3 y el JDK 25: las órdenes, sus salidas y los mensajes de error.
 
 </details>

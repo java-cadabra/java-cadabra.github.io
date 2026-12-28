@@ -202,7 +202,7 @@ permissions:
 
 El `settings.xml` lo crea `setup-java`, con el `<id>` `github`: no tienes que escribirlo. Para **descargar** de GitHub Packages también hace falta identificarse, aunque el paquete sea público.
 
-Publicar en **Maven Central**, para todo el mundo, pide más: demostrar que el `groupId` es tuyo, firmar los archivos y añadir el código fuente y la documentación. Los pasos están en la [guía de Central](https://central.sonatype.org/publish/publish-portal-maven/).
+Publicar en **Maven Central**, para todo el mundo, pide más: demostrar que el `groupId` es tuyo, firmar los archivos y añadir el código fuente y la documentación, que empaquetan `maven-source-plugin` y `maven-javadoc-plugin`. Los pasos están en la [guía de Central](https://central.sonatype.org/publish/publish-portal-maven/).
 
 ## La versión, desde fuera
 

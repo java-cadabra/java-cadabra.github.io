@@ -24,15 +24,15 @@ Todavía no hay capítulos revisados: aquí está la sintaxis de cada capítulo 
 
 ### [05 · Conflictos de versiones](/cursos/maven/05-conflictos-de-versiones/)
 
-<img src="/img/cursos/maven/comunes/05-chuleta.svg" alt="Chuleta del capítulo 05" width="853" height="326" loading="lazy" />
+<img src="/img/cursos/maven/comunes/05-chuleta.svg" alt="Chuleta del capítulo 05" width="853" height="353" loading="lazy" />
 
 ### [06 · Plugins](/cursos/maven/06-plugins/)
 
-<img src="/img/cursos/maven/comunes/06-chuleta.svg" alt="Chuleta del capítulo 06" width="853" height="353" loading="lazy" />
+<img src="/img/cursos/maven/comunes/06-chuleta.svg" alt="Chuleta del capítulo 06" width="853" height="380" loading="lazy" />
 
 ### [07 · Tests](/cursos/maven/07-tests/)
 
-<img src="/img/cursos/maven/comunes/07-chuleta.svg" alt="Chuleta del capítulo 07" width="853" height="353" loading="lazy" />
+<img src="/img/cursos/maven/comunes/07-chuleta.svg" alt="Chuleta del capítulo 07" width="853" height="380" loading="lazy" />
 
 ### [08 · Recursos y perfiles](/cursos/maven/08-recursos-y-perfiles/)
 
