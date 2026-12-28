@@ -1,15 +1,8 @@
 ---
 title: "Qué es el linting"
 description: "Qué es el linting y qué revisa cada herramienta de Java; activar los avisos de javac con -Xlint, leerlos, arreglarlos y hacer que paren el build."
-sidebar: {"order": 1, "label": "01 · Qué es el linting", "badge": {"text": "Borrador", "variant": "caution"}}
+sidebar: {"order": 1, "label": "01 · Qué es el linting"}
 ---
-
-<div class="aviso ojo">
-<p class="aviso-titulo">Capítulo en borrador</p>
-
-Todavía no está revisado: puede tener errores y cambiar.
-
-</div>
 
 <div class="aviso resumen">
 <p class="aviso-titulo">Al terminar sabrás</p>
@@ -350,7 +343,7 @@ Ahora te toca a ti arreglar la caja de la clínica, el programa que has visto en
 - [ ] Pon `failOnWarning` en `true`. Quita un `break` para ver cómo falla el build, y vuelve a ponerlo.
 - [ ] Los espacios de `[ Misu ]` siguen ahí. Busca qué método tendría que haberlos quitado. No hace falta que lo arregles.
 
-- [ ] Comprueba que `mvn clean compile` termina sin avisos con `failOnWarning` en `true` y que el programa escribe lo que se pide. Después, compara tu proyecto con la solución.
+- [ ] Comprueba que Maven termina con `BUILD SUCCESS` y que el programa escribe lo que se pide. Después, compara tu proyecto con la solución.
 <details class="aviso ejemplo">
 <summary>Solución</summary>
 
@@ -503,7 +496,7 @@ Con `@SuppressWarnings` y el nombre de su grupo, en el sitio más pequeño posib
 
 ## Para la chuleta
 
-<img src="/img/cursos/linting-java/comunes/01-chuleta.svg" alt="Lo que añade el capítulo 01 a la chuleta" width="700" height="268" loading="lazy" />
+<img src="/img/cursos/linting-java/01-que-es-el-linting/chuleta.svg" alt="Lo que añade el capítulo 01 a la chuleta" width="700" height="268" loading="lazy" />
 
 | Entrada | Qué hace |
 |---|---|

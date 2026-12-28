@@ -6,7 +6,7 @@
   "presentacion": "Un curso práctico de **linting en Java**, con texto, ejemplos y diagramas propios, contrastado con la documentación oficial de cada herramienta. Cada capítulo explica un tema, propone una práctica con su solución y termina con preguntas de repaso.\n\nCada práctica es un proyecto Maven pequeño, el de una clínica veterinaria, con fallos puestos a propósito: hay que leer los avisos y arreglarlos. Un script lo prepara en una carpeta nueva. Hacen falta el JDK 25, Maven 3.10 y una terminal; en Windows, Git Bash para los scripts.\n\nLos capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador» aún no están revisados. Lo que se ve en ellos se recoge en la [chuleta](/cursos/linting-java/chuleta/).",
   "borradores": true,
   "practicas": true,
-  "correccion": "Comprueba que `mvn clean compile` termina sin avisos con `failOnWarning` en `true` y que el programa escribe lo que se pide. Después, compara tu proyecto con la solución.",
+  "correccion": "Comprueba que Maven termina con `BUILD SUCCESS` y que el programa escribe lo que se pide. Después, compara tu proyecto con la solución.",
   "cambios": {
     "01": [
       [
@@ -20,6 +20,12 @@
       [
         ">\n> Escribe la respuesta:\n>\n> ```bash\n> echo 'escapa: trim' > respuestas.txt\n> ```\n",
         ""
+      ]
+    ],
+    "02": [
+      [
+        "- [ ] Prepara el proyecto (la orden vale desde cualquier carpeta) y entra en `~/Proyectos/practicas-linting/cap02`:\n\n  ```bash\n  python3 -I ~/Proyectos/forja-skills/herramientas/practica.py linting-java preparar 02\n  ```\n",
+        "- [ ] Descarga el [script que monta el proyecto](https://java-cadabra.github.io/practicas/linting-java/cap02.sh), échale un vistazo y lánzalo dentro de una carpeta nueva y vacía:\n\n  ```bash\n  curl -fLO https://java-cadabra.github.io/practicas/linting-java/cap02.sh\n  mkdir cap02 && cd cap02 && bash ../cap02.sh\n  ```\n\n  Hace falta Git, con tu nombre y tu correo configurados. En Windows, usa Git Bash. Deja el script fuera de `cap02`.\n"
       ]
     ]
   },

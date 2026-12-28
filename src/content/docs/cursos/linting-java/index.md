@@ -14,8 +14,8 @@ Los capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador�
 
 | N.º | Capítulo | Qué se aprende |
 |---|---|---|
-| 01 | [Qué es el linting](/cursos/linting-java/01-que-es-el-linting/) <span class="chip chip-borrador">borrador</span> | formato, estilo, errores y arquitectura: quién mira qué; los avisos de `javac -Xlint` |
-| 02 | Formato sin discusiones <span class="chip chip-proximamente">próximamente</span> | Spotless con google-java-format: comprobar, corregir y aplicarlo a un proyecto que ya existe |
+| 01 | [Qué es el linting](/cursos/linting-java/01-que-es-el-linting/) | formato, estilo, errores y arquitectura: quién mira qué; los avisos de `javac -Xlint` |
+| 02 | [Formato sin discusiones](/cursos/linting-java/02-formato-sin-discusiones/) <span class="chip chip-borrador">borrador</span> | Spotless con google-java-format: comprobar, corregir y aplicarlo a un proyecto que ya existe |
 | 03 | Checkstyle: tus convenciones, en reglas <span class="chip chip-proximamente">próximamente</span> | la configuración, partir de la de Google, elegir reglas y qué dejar al formateador |
 
 ## Parte 2 · Errores
@@ -37,7 +37,7 @@ Los capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador�
 
 ## Tu premio al terminar
 
-Al terminar el curso te llevas su chuleta completa: 10 tarjetas con la sintaxis de cada capítulo (Javac, Formato, Checkstyle, Pmd y cpd, Error prone, Nulos, Spotbugs, Código heredado, Ide, commit y ci, Sonarqube). Ya hay 1 de 10 abiertas; las que llevan candado se abren al publicarse su capítulo. Lo visto hasta ahora, en tablas, está en la [chuleta](/cursos/linting-java/chuleta/).
+Al terminar el curso te llevas su chuleta completa: 10 tarjetas con la sintaxis de cada capítulo (Javac, Formato, Checkstyle, Pmd y cpd, Error prone, Nulos, Spotbugs, Código heredado, Ide, commit y ci, Sonarqube). Ya hay 2 de 10 abiertas; las que llevan candado se abren al publicarse su capítulo. Lo visto hasta ahora, en tablas, está en la [chuleta](/cursos/linting-java/chuleta/).
 
 <div class="premio-hojas not-content"><a class="ampliar" href="/img/cursos/linting-java/premio/premio.svg"><img src="/img/cursos/linting-java/premio/premio.svg" alt="Chuleta completa de Linting en Java, hoja 1" width="853" height="1080" loading="lazy" /></a><a class="ampliar" href="/img/cursos/linting-java/premio/premio-2.svg"><img src="/img/cursos/linting-java/premio/premio-2.svg" alt="Chuleta completa de Linting en Java, hoja 2" width="853" height="1080" loading="lazy" /></a><a class="ampliar" href="/img/cursos/linting-java/premio/premio-3.svg"><img src="/img/cursos/linting-java/premio/premio-3.svg" alt="Chuleta completa de Linting en Java, hoja 3" width="853" height="1080" loading="lazy" /></a></div>
 
