@@ -219,6 +219,14 @@ class Conversor:
                 i += 1
                 continue
             vaciar_cita()
+            if dentro := re.match(r"(\s+)> ?\[!", linea):   # un aviso dentro de una lista: conserva su sangría
+                vaciar()
+                sangria, aviso = dentro[1], []
+                while i < len(lineas) and lineas[i].startswith(sangria + ">"):
+                    aviso.append(re.sub(r"^> ?", "", lineas[i][len(sangria):]))
+                    i += 1
+                salida.append("\n".join(sangria + x if x else x for x in self.cita(aviso).rstrip("\n").split("\n")))
+                continue
             if valla := re.match(r"(\s*)(`{3,}|~{3,})\s*([\w-]*)", linea):
                 vaciar()
                 fin = i + 1

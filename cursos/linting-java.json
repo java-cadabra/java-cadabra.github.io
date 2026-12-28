@@ -18,11 +18,7 @@
         "Busca qué método tendría que haberlos quitado. No hace falta que lo arregles.\n"
       ],
       [
-        "> El `pom.xml`, la clase y la respuesta. Se puede copiar entero",
-        "> El `pom.xml` y la clase. Se puede copiar entero"
-      ],
-      [
-        "> echo 'escapa: trim' > respuestas.txt\n",
+        ">\n> Escribe la respuesta:\n>\n> ```bash\n> echo 'escapa: trim' > respuestas.txt\n> ```\n",
         ""
       ]
     ]

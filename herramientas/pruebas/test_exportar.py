@@ -83,6 +83,11 @@ class Articulos(unittest.TestCase):
         self.nota("Uno", "```java showLineNumbers\nint a;\n```\n\n> [!example]- Solución\n> ```java showLineNumbers\n> int b;\n> ```")
         self.assertEqual(self.exportar()["uno"].count("```java showLineNumbers\n"), 2)
 
+    def test_aviso_dentro_de_una_lista(self):
+        self.nota("Uno", "- Uno\n\n  > [!info] Título\n  > Texto\n  >\n  > ```bash\n  > ls\n  > ```\n\n- Dos")
+        self.assertIn('- Uno\n\n  <div class="aviso info">\n  <p class="aviso-titulo">Título</p>\n\n  Texto\n\n'
+                      "  ```bash\n  ls\n  ```\n\n  </div>\n\n- Dos", self.exportar()["uno"])
+
     def test_cabecera(self):
         texto = CABECERA.format("publicado", "Uno").replace("estado:", "cabecera: portada.svg\nestado:")
         (self.notas / "Uno.md").write_text(texto + "Hola", encoding="utf-8")

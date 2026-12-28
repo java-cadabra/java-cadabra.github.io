@@ -134,20 +134,31 @@ El compilador sabe encontrar varios de los fallos de `Caja.java`, pero por defec
 [INFO] …/Caja.java: Recompile with -Xlint:unchecked for details.
 ```
 
-La opción `-Xlint:all` enciende todos los avisos. En Maven se pone en el plugin que compila:
+La opción `-Xlint:all` enciende todos los avisos. En Maven se pone en el plugin que compila, dentro de `<build>` y `<plugins>`. En el `pom.xml` de la clínica no hay ningún `<build>`, así que se pega el bloque entero entre `</properties>` y `</project>`:
 
 ```xml
-<plugin>
-    <groupId>org.apache.maven.plugins</groupId>
-    <artifactId>maven-compiler-plugin</artifactId>
-    <version>3.16.0</version>
-    <configuration>
-        <compilerArgs>
-            <arg>-Xlint:all</arg>
-        </compilerArgs>
-    </configuration>
-</plugin>
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <version>3.16.0</version>
+                <configuration>
+                    <compilerArgs>
+                        <arg>-Xlint:all</arg>
+                    </compilerArgs>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
 ```
+
+<div class="aviso ojo">
+<p class="aviso-titulo">Si sale <code>Unrecognised tag: &#x27;plugin&#x27;</code></p>
+
+El `<plugin>` está suelto, fuera de `<build><plugins>`. Maven no puede leer el `pom.xml` y no llega a compilar.
+
+</div>
 
 Ahora `mvn clean compile` cuenta mucho más:
 
@@ -220,7 +231,7 @@ Falta decir de qué es la lista. Así admite cualquier cosa, y el error saldría
 
 ## Que un aviso pare el build
 
-Los avisos que no obligan a nada se acaban ignorando: hoy son seis y en un año, seiscientos. Cuando los tengas a cero, haz que no pueda entrar ninguno más:
+Los avisos que no obligan a nada se acaban ignorando: hoy son seis y en un año, seiscientos. Cuando los tengas a cero, haz que no pueda entrar ninguno más. Es una línea nueva en el `<configuration>` que ya tienes:
 
 ```xml
 <configuration>
@@ -318,8 +329,20 @@ Ahora te toca a ti arreglar la caja de la clínica, el programa que has visto en
 
   ```bash
   mvn clean compile
+  ```
+
+  ```bash
   java -cp target/classes dev.ejemplo.clinica.Caja
   ```
+
+  <div class="aviso info">
+  <p class="aviso-titulo">Qué hace <code>java -cp</code></p>
+
+  `java` ejecuta una clase ya compilada. `-cp` es la abreviatura de *classpath*: la carpeta donde Java busca los `.class`. Maven los deja en `target/classes`. Al final va el nombre completo de la clase que tiene el `main`, con su paquete y sin `.class`.
+
+  La ruta es relativa: hay que estar en `cap01`. Si no, sale `no se ha encontrado o cargado la clase principal` (en inglés, `Could not find or load main class`).
+
+  </div>
 
 - [ ] Añade al `pom.xml` el plugin del compilador con `-Xlint:all` y vuelve a compilar. Tienen que salir seis avisos.
 - [ ] Arréglalos en `Caja.java`, sin silenciar ninguno. Compila después de cada cambio y mira cuáles desaparecen.
@@ -333,7 +356,9 @@ Ahora te toca a ti arreglar la caja de la clínica, el programa que has visto en
 
 El método es `trim()`: no cambia el texto, devuelve otro nuevo, y aquí nadie lo recoge. Haría falta `mascota = mascota.trim();`.
 
-El `pom.xml` y la clase. Se puede copiar entero en la terminal, dentro de `cap01`:
+Copia y pega cada bloque en la terminal, en orden y dentro de `cap01`.
+
+El `pom.xml`, con los avisos encendidos y `failOnWarning`:
 
 ```bash
 cat > pom.xml <<'FIN'
@@ -366,6 +391,11 @@ cat > pom.xml <<'FIN'
     </build>
 </project>
 FIN
+```
+
+La clase `Caja.java`, con los fallos arreglados:
+
+```bash
 cat > src/main/java/dev/ejemplo/clinica/Caja.java <<'FIN'
 package dev.ejemplo.clinica;
 
@@ -411,7 +441,17 @@ public class Caja {
     }
 }
 FIN
+```
+
+Compila. No tiene que salir ningún aviso:
+
+```bash
 mvn clean compile
+```
+
+Ejecuta el programa:
+
+```bash
 java -cp target/classes dev.ejemplo.clinica.Caja
 ```
 
