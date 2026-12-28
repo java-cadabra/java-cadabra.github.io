@@ -83,7 +83,6 @@
 <text x="27.0" y="501.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#54d88a">›</text>
 <text x="43.0" y="501.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">?</text>
 <text x="135.1" y="501.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Enseña los atajos</text>
-<g opacity=".45">
 <rect x="432.0" y="328.0" width="407.0" height="189.0" rx="11" fill="#07111f"/>
 <path d="M432.0 368.0 V339.0 a11 11 0 0 1 11 -11 H828.0 a11 11 0 0 1 11 11 V368.0 Z" fill="url(#g3)"/>
 <path d="M432.0 368.0 H839.0" stroke="#ad78ff" stroke-opacity=".5"/>
@@ -92,53 +91,99 @@
   <polyline points="2 17 12 22 22 17" />
   <polyline points="2 12 12 17 22 12" /></g>
 <text x="474.0" y="353.4" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#ad78ff">POR DENTRO</text>
-<g transform="translate(446.0,434.5) scale(.667)" fill="none" stroke="#c3d0e2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
-  <path d="M7 11V7a5 5 0 0 1 10 0v4" /></g>
-<text x="474.0" y="447.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Capítulo 02</text>
-</g>
-<g opacity=".45">
-<rect x="14.0" y="528.0" width="407.0" height="81.0" rx="11" fill="#07111f"/>
+<text x="445.0" y="393.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ad78ff">›</text>
+<text x="461.0" y="393.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">leer → actuar → probar</text>
+<text x="667.4" y="393.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">El bucle de Claude</text>
+<text x="445.0" y="420.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ad78ff">›</text>
+<text x="461.0" y="420.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">Ctrl+O</text>
+<text x="667.4" y="420.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Detalle de cada paso</text>
+<text x="445.0" y="447.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ad78ff">›</text>
+<text x="461.0" y="447.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">/context</text>
+<text x="667.4" y="447.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Qué llena la ventana</text>
+<text x="445.0" y="474.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ad78ff">›</text>
+<text x="461.0" y="474.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">Messages</text>
+<text x="667.4" y="474.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Lo que ocupa la charla</text>
+<text x="445.0" y="501.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ad78ff">›</text>
+<text x="461.0" y="501.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">compactar</text>
+<text x="667.4" y="501.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Resume al llenarse</text>
+<rect x="14.0" y="528.0" width="407.0" height="270.0" rx="11" fill="#07111f"/>
 <path d="M14.0 568.0 V539.0 a11 11 0 0 1 11 -11 H410.0 a11 11 0 0 1 11 11 V568.0 Z" fill="url(#g4)"/>
 <path d="M14.0 568.0 H421.0" stroke="#ed70b4" stroke-opacity=".5"/>
-<rect x="14.0" y="528.0" width="407.0" height="81.0" rx="11" fill="none" stroke="#ed70b4" stroke-opacity=".7" stroke-width="1.2"/>
+<rect x="14.0" y="528.0" width="407.0" height="270.0" rx="11" fill="none" stroke="#ed70b4" stroke-opacity=".7" stroke-width="1.2"/>
 <g transform="translate(27.0,538.5) scale(.8)" fill="none" stroke="#ed70b4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
   <path d="M7 11V7a5 5 0 0 1 10 0v4" /></g>
 <text x="56.0" y="553.4" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#ed70b4">PERMISOS</text>
-<g transform="translate(28.0,580.5) scale(.667)" fill="none" stroke="#c3d0e2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
-  <path d="M7 11V7a5 5 0 0 1 10 0v4" /></g>
-<text x="56.0" y="593.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Capítulo 03</text>
-</g>
-<g opacity=".45">
-<rect x="432.0" y="528.0" width="407.0" height="81.0" rx="11" fill="#07111f"/>
+<text x="27.0" y="593.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ed70b4">›</text>
+<text x="43.0" y="593.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">manual mode on</text>
+<text x="214.2" y="593.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Pregunta casi todo</text>
+<text x="27.0" y="620.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ed70b4">›</text>
+<text x="43.0" y="620.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">accept edits on</text>
+<text x="214.2" y="620.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Edita sin preguntar</text>
+<text x="27.0" y="647.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ed70b4">›</text>
+<text x="43.0" y="647.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">plan mode on</text>
+<text x="214.2" y="647.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Propone antes de editar</text>
+<text x="27.0" y="674.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ed70b4">›</text>
+<text x="43.0" y="674.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">auto mode on</text>
+<text x="214.2" y="674.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Otro modelo revisa</text>
+<text x="27.0" y="701.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ed70b4">›</text>
+<text x="43.0" y="701.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">/permissions</text>
+<text x="214.2" y="701.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Ver y cambiar reglas</text>
+<text x="27.0" y="728.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ed70b4">›</text>
+<text x="43.0" y="728.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">deny &gt; ask &gt; allow</text>
+<text x="214.2" y="728.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Orden de las reglas</text>
+<text x="27.0" y="755.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ed70b4">›</text>
+<text x="43.0" y="755.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">Bash(npm run *)</text>
+<text x="214.2" y="755.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Regla para una familia</text>
+<text x="27.0" y="782.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ed70b4">›</text>
+<text x="43.0" y="782.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">Read(./.env)</text>
+<text x="214.2" y="782.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Regla para un archivo</text>
+<rect x="432.0" y="528.0" width="407.0" height="270.0" rx="11" fill="#07111f"/>
 <path d="M432.0 568.0 V539.0 a11 11 0 0 1 11 -11 H828.0 a11 11 0 0 1 11 11 V568.0 Z" fill="url(#g5)"/>
 <path d="M432.0 568.0 H839.0" stroke="#45d6e7" stroke-opacity=".5"/>
-<rect x="432.0" y="528.0" width="407.0" height="81.0" rx="11" fill="none" stroke="#45d6e7" stroke-opacity=".7" stroke-width="1.2"/>
+<rect x="432.0" y="528.0" width="407.0" height="270.0" rx="11" fill="none" stroke="#45d6e7" stroke-opacity=".7" stroke-width="1.2"/>
 <g transform="translate(445.0,538.5) scale(.8)" fill="none" stroke="#45d6e7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="6" y1="3" x2="6" y2="15" />
   <circle cx="18" cy="6" r="3" />
   <circle cx="6" cy="18" r="3" />
   <path d="M18 9a9 9 0 0 1-9 9" /></g>
 <text x="474.0" y="553.4" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#45d6e7">SESIONES</text>
-<g transform="translate(446.0,580.5) scale(.667)" fill="none" stroke="#c3d0e2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
-  <path d="M7 11V7a5 5 0 0 1 10 0v4" /></g>
-<text x="474.0" y="593.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Capítulo 04</text>
-</g>
+<text x="445.0" y="593.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#45d6e7">›</text>
+<text x="461.0" y="593.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">claude -n nombre</text>
+<text x="614.6" y="593.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Abre con nombre</text>
+<text x="445.0" y="620.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#45d6e7">›</text>
+<text x="461.0" y="620.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">/rename nombre</text>
+<text x="614.6" y="620.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Cambia el nombre</text>
+<text x="445.0" y="647.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#45d6e7">›</text>
+<text x="461.0" y="647.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">claude -r nombre</text>
+<text x="614.6" y="647.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Vuelve a esa sesión</text>
+<text x="445.0" y="674.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#45d6e7">›</text>
+<text x="461.0" y="674.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">/branch nombre</text>
+<text x="614.6" y="674.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Copia la conversación</text>
+<text x="445.0" y="701.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#45d6e7">›</text>
+<text x="461.0" y="701.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">/rewind</text>
+<text x="614.6" y="701.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Vuelve a un punto</text>
+<text x="445.0" y="728.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#45d6e7">›</text>
+<text x="461.0" y="728.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">Esc Esc</text>
+<text x="614.6" y="728.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Lo mismo que /rewind</text>
+<text x="445.0" y="755.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#45d6e7">›</text>
+<text x="461.0" y="755.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">/export archivo</text>
+<text x="614.6" y="755.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Guarda la charla</text>
 <g opacity=".45">
-<rect x="14.0" y="620.0" width="825.0" height="81.0" rx="11" fill="#07111f"/>
-<path d="M14.0 660.0 V631.0 a11 11 0 0 1 11 -11 H828.0 a11 11 0 0 1 11 11 V660.0 Z" fill="url(#g6)"/>
-<path d="M14.0 660.0 H839.0" stroke="#f4c84d" stroke-opacity=".5"/>
-<rect x="14.0" y="620.0" width="825.0" height="81.0" rx="11" fill="none" stroke="#f4c84d" stroke-opacity=".7" stroke-width="1.2"/>
-<g transform="translate(27.0,630.5) scale(.8)" fill="none" stroke="#f4c84d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="21 8 21 21 3 21 3 8" />
+<rect x="14.0" y="809.0" width="825.0" height="81.0" rx="11" fill="#07111f"/>
+<path d="M14.0 849.0 V820.0 a11 11 0 0 1 11 -11 H828.0 a11 11 0 0 1 11 11 V849.0 Z" fill="url(#g6)"/>
+<path d="M14.0 849.0 H839.0" stroke="#f4c84d" stroke-opacity=".5"/>
+<rect x="14.0" y="809.0" width="825.0" height="81.0" rx="11" fill="none" stroke="#f4c84d" stroke-opacity=".7" stroke-width="1.2"/>
+<g transform="translate(27.0,819.5) scale(.8)" fill="none" stroke="#f4c84d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="21 8 21 21 3 21 3 8" />
   <rect x="1" y="3" width="22" height="5" />
   <line x1="10" y1="12" x2="14" y2="12" /></g>
-<text x="56.0" y="645.4" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f4c84d">CONTEXTO Y COSTE</text>
-<g transform="translate(28.0,672.5) scale(.667)" fill="none" stroke="#c3d0e2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+<text x="56.0" y="834.4" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f4c84d">CONTEXTO Y COSTE</text>
+<g transform="translate(28.0,861.5) scale(.667)" fill="none" stroke="#c3d0e2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
   <path d="M7 11V7a5 5 0 0 1 10 0v4" /></g>
-<text x="56.0" y="685.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Capítulo 05</text>
+<text x="56.0" y="874.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Capítulo 05</text>
 </g>
-<rect x="14" y="712.0" width="825" height="54" rx="10" fill="#071426" stroke="#385879"/>
-<g transform="translate(28,728.0) scale(.92)" fill="none" stroke="#d97757" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" /></g>
-<text x="54.0" y="734.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="12.00" font-weight="700" fill="#d97757">TRUCO</text>
-<text x="116.0" y="734.5" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.40" font-weight="400" fill="#dbe5f2">Las tarjetas con candado se abren al publicarse su capítulo.</text>
-<text x="54.0" y="754.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="12.00" font-weight="700" fill="#8ba1bd">CURSO</text>
-<text x="138.2" y="754.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="11.60" font-weight="400" fill="#a9bdd7">java-cadabra.github.io/cursos/claude-code</text>
+<rect x="14" y="901.0" width="825" height="54" rx="10" fill="#071426" stroke="#385879"/>
+<g transform="translate(28,917.0) scale(.92)" fill="none" stroke="#d97757" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" /></g>
+<text x="54.0" y="923.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="12.00" font-weight="700" fill="#d97757">TRUCO</text>
+<text x="116.0" y="923.5" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.40" font-weight="400" fill="#dbe5f2">Las tarjetas con candado se abren al publicarse su capítulo.</text>
+<text x="54.0" y="943.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="12.00" font-weight="700" fill="#8ba1bd">CURSO</text>
+<text x="138.2" y="943.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="11.60" font-weight="400" fill="#a9bdd7">java-cadabra.github.io/cursos/claude-code</text>
 </svg>
