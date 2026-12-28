@@ -1,0 +1,30 @@
+{
+  "tarjetas": 13,
+  "abiertas": 1,
+  "imagenes": [
+    {
+      "src": "/img/cursos/microservicios/premio/premio.svg",
+      "width": 853,
+      "height": 1080,
+      "alt": "Chuleta completa de Microservicios con Spring, hoja 1"
+    },
+    {
+      "src": "/img/cursos/microservicios/premio/premio-2.svg",
+      "width": 853,
+      "height": 1080,
+      "alt": "Chuleta completa de Microservicios con Spring, hoja 2"
+    },
+    {
+      "src": "/img/cursos/microservicios/premio/premio-3.svg",
+      "width": 853,
+      "height": 1080,
+      "alt": "Chuleta completa de Microservicios con Spring, hoja 3"
+    },
+    {
+      "src": "/img/cursos/microservicios/premio/premio-4.svg",
+      "width": 853,
+      "height": 1080,
+      "alt": "Chuleta completa de Microservicios con Spring, hoja 4"
+    }
+  ]
+}

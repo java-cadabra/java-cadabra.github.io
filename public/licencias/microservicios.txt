@@ -1,0 +1,17 @@
+Tutorial de microservicios con Spring - https://java-cadabra.github.io/cursos/microservicios/
+
+El texto, el código y los diagramas de este curso son propios. No reproduce ninguna de sus fuentes: las usa para
+comprobar lo que explica y las enlaza al final de cada capítulo.
+
+Fuentes consultadas, con derechos de sus autores:
+
+- Microservices, MonolithFirst y MicroservicePremium (https://martinfowler.com/): Martin Fowler y James Lewis.
+- Documentación de Spring Framework, Spring Boot y Spring Data JPA (https://docs.spring.io/): Broadcom y sus autores.
+- Documentación de HikariCP (https://github.com/brettwooldridge/HikariCP): Brett Wooldridge, licencia Apache-2.0.
+- Resumen de una charla de Sam Newman en InfoQ (https://www.infoq.com/news/2020/05/monolith-decomposition-newman/).
+
+Los tiempos, los mensajes de error y las salidas son de ejecutar el proyecto con Java 25, Spring Boot 4.2.1 y
+PostgreSQL 18.7.
+
+Spring es una marca de Broadcom. El logo es el de Spring, de Simple Icons (CC0).
+Este curso no es oficial ni tiene relación con Broadcom ni con los demás autores.

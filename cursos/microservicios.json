@@ -1,0 +1,48 @@
+{
+  "titulo": "Tutorial de microservicios con Spring",
+  "tema": "Microservicios con Spring",
+  "itinerario": "arquitectura",
+  "descripcion": "Aprende cuándo conviene separar una aplicación en microservicios y cómo hacerlo con Spring Boot y Spring Cloud, paso a paso, desde un monolito que funciona.",
+  "presentacion": "Un curso práctico de **microservicios con Spring Boot 4.2 y Spring Cloud 2026.0**, con texto, código y diagramas propios, contrastado con la documentación oficial. Cada capítulo explica un tema, propone una práctica con su solución y termina con preguntas de repaso. Conviene conocer antes Spring Boot.\n\nEl hilo conductor es una clínica veterinaria que empieza como un monolito. Cada capítulo da un paso en su separación y explica por qué se da, qué se gana y qué se complica.\n\nEl proyecto de las prácticas, `clinica-microservicios`, todavía no es público: se publicará con el curso. Harán falta Java 25, Docker, Git y `curl`; en Windows, Git Bash para los scripts.\n\nLos capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador» aún no están revisados. Lo que se ve en ellos se recoge en la [chuleta](/cursos/microservicios/chuleta/).",
+  "borradores": true,
+  "correccion": "Repite `./carga.sh`: con 30 análisis en marcha, la ficha tiene que responder al momento. Ejecuta también `./mvnw verify` en la carpeta `clinica`: los tests tienen que pasar. Después, compara tu código con la solución.",
+  "cambios": {
+    "01": [
+      [
+        "Necesitas Java 25, Docker, Git, `curl` y Python 3.",
+        "Necesitas Java 25, Docker, Git y `curl`.\n\n> [!info] El proyecto todavía no es público\n> La práctica se hace sobre `clinica-microservicios`, que se publicará con el curso. Hasta entonces, puedes leer los pasos y la solución."
+      ],
+      [
+        "- [ ] Entra en el proyecto y crea tu rama desde el punto de partida:\n\n  ```bash\n  cd ~/Proyectos/clinica-microservicios\n",
+        "- [ ] Entra en la carpeta del proyecto y crea tu rama desde el punto de partida:\n\n  ```bash\n  cd clinica-microservicios\n"
+      ],
+      [
+        "arranca la clínica y déjala en marcha. Está lista cuando sale `Started ClinicaApplication`:\n\n  ```bash\n  cd ~/Proyectos/clinica-microservicios/clinica\n",
+        "entra en la carpeta `clinica` del proyecto, arranca la aplicación y déjala en marcha. Está lista cuando sale `Started ClinicaApplication`:\n\n  ```bash\n  cd clinica-microservicios/clinica\n"
+      ],
+      [
+        "en una **tercera terminal**:\n\n  ```bash\n  cd ~/Proyectos/clinica-microservicios\n",
+        "en una **tercera terminal**:\n\n  ```bash\n  cd clinica-microservicios\n"
+      ],
+      [
+        "ejecuta esto en `~/Proyectos/clinica-microservicios`.",
+        "ejecuta esto en la carpeta `clinica-microservicios`."
+      ]
+    ]
+  },
+  "cambios_svg": [
+    [
+      ">ACTUALIZAR<",
+      ">CURSO<"
+    ],
+    [
+      "Aquí solo sale lo estudiado: las tarjetas con candado se abren al estudiar su capítulo.",
+      "Las tarjetas con candado se abren al publicarse su capítulo."
+    ],
+    [
+      "estudio: estudiado → python3 -I herramientas/tutorial.py microservicios",
+      "java-cadabra.github.io/cursos/microservicios"
+    ]
+  ],
+  "licencia": "El texto, el código y los diagramas de este curso son propios. Las fuentes de cada capítulo están enlazadas al final y son de sus autores ([detalle](/licencias/microservicios.txt)). No es un curso oficial ni tiene relación con los proyectos que explica. Spring es una marca de Broadcom."
+}

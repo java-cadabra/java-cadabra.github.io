@@ -176,11 +176,11 @@
     },
     {
       "id": "microservicios",
-      "titulo": "Microservicios con Spring Boot y Spring Cloud",
+      "titulo": "Microservicios con Spring",
       "itinerario": "arquitectura",
       "tipo": "curso",
-      "href": null,
-      "publicado": false
+      "href": "/cursos/microservicios/",
+      "publicado": true
     },
     {
       "id": "jmolecules",
@@ -245,6 +245,14 @@
       "tipo": "curso",
       "href": "/cursos/linting-java/",
       "publicado": true
+    },
+    {
+      "id": "formateadores-java",
+      "titulo": "Qué formateador de Java elegir",
+      "itinerario": "codigo",
+      "tipo": "articulo",
+      "href": null,
+      "publicado": false
     },
     {
       "id": "sdkman",
@@ -496,6 +504,16 @@
       "de": "micrometer",
       "a": "opentelemetry",
       "tipo": "sigue en"
+    },
+    {
+      "de": "spring-boot",
+      "a": "microservicios",
+      "tipo": "conviene antes"
+    },
+    {
+      "de": "docker",
+      "a": "microservicios",
+      "tipo": "ayuda antes"
     },
     {
       "de": "spring-boot",

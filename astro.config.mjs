@@ -40,6 +40,7 @@ export default defineConfig({
         { label: "Claude Code", collapsed: true, items: [{ autogenerate: { directory: "cursos/claude-code" } }] },
         { label: "LikeC4", collapsed: true, items: [{ autogenerate: { directory: "cursos/likec4" } }] },
         { label: "ArchUnit", collapsed: true, items: [{ autogenerate: { directory: "cursos/archunit" } }] },
+        { label: "Microservicios con Spring", collapsed: true, items: [{ autogenerate: { directory: "cursos/microservicios" } }] },
         { label: "JUnit", collapsed: true, items: [{ autogenerate: { directory: "cursos/junit" } }] },
         { label: "Java: fundamentos", collapsed: true, items: [{ autogenerate: { directory: "cursos/java-fundamentos" } }] },
         { label: "Linting en Java", collapsed: true, items: [{ autogenerate: { directory: "cursos/linting-java" } }] },

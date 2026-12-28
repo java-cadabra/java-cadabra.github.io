@@ -23,6 +23,7 @@ const LOGOS: Record<string, SimpleIcon | string> = {
   kubernetes: si.siKubernetes,
   linux: si.siLinux,
   maven: si.siApachemaven,
+  microservicios: si.siSpring,
   mongodb: si.siMongodb,
   neo4j: si.siNeo4j,
   obsidian: si.siObsidian,
