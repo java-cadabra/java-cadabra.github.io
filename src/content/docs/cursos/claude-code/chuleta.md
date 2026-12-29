@@ -33,3 +33,7 @@ Todavía no hay capítulos revisados: aquí está la sintaxis de cada capítulo 
 ### [07 · Flujos de trabajo y buenas prácticas](/cursos/claude-code/07-flujos-de-trabajo-y-buenas-practicas/)
 
 <img src="/img/cursos/claude-code/comunes/07-chuleta.svg" alt="Chuleta del capítulo 07" width="853" height="407" loading="lazy" />
+
+### [08 · Configuración](/cursos/claude-code/08-configuracion/)
+
+<img src="/img/cursos/claude-code/comunes/08-chuleta.svg" alt="Chuleta del capítulo 08" width="853" height="380" loading="lazy" />
