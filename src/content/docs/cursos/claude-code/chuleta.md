@@ -25,3 +25,7 @@ Todavía no hay capítulos revisados: aquí está la sintaxis de cada capítulo 
 ### [05 · Contexto y coste](/cursos/claude-code/05-contexto-y-coste/)
 
 <img src="/img/cursos/claude-code/comunes/05-chuleta.svg" alt="Chuleta del capítulo 05" width="853" height="353" loading="lazy" />
+
+### [06 · CLAUDE.md y memoria](/cursos/claude-code/06-claude-md-y-memoria/)
+
+<img src="/img/cursos/claude-code/comunes/06-chuleta.svg" alt="Chuleta del capítulo 06" width="853" height="407" loading="lazy" />
