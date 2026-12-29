@@ -25,32 +25,31 @@
 <text x="56.0" y="126.4" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#54d88a">CLAUDE.MD Y MEMORIA</text>
 <text x="27.0" y="166.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#54d88a">›</text>
 <text x="43.0" y="166.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">CLAUDE.md</text>
-<text x="223.0" y="166.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Normas del proyecto</text>
+<text x="223.0" y="166.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.80" font-weight="400" fill="#c3d0e2">Normas del proyecto</text>
 <text x="27.0" y="193.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#54d88a">›</text>
 <text x="43.0" y="193.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">~/.claude/CLAUDE.md</text>
-<text x="223.0" y="193.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Tus normas, en todos</text>
+<text x="223.0" y="193.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.80" font-weight="400" fill="#c3d0e2">Tus normas, en todos</text>
 <text x="27.0" y="220.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#54d88a">›</text>
 <text x="43.0" y="220.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">CLAUDE.local.md</text>
-<text x="223.0" y="220.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Tuyas, aquí, sin Git</text>
+<text x="223.0" y="220.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.80" font-weight="400" fill="#c3d0e2">Tuyas, aquí, sin Git</text>
 <text x="27.0" y="247.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#54d88a">›</text>
 <text x="43.0" y="247.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">/init</text>
-<text x="223.0" y="247.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Escribe el primero</text>
+<text x="223.0" y="247.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.80" font-weight="400" fill="#c3d0e2">Escribe el primero</text>
 <text x="27.0" y="274.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#54d88a">›</text>
 <text x="43.0" y="274.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">@README.md</text>
-<text x="223.0" y="274.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Incluye otro archivo</text>
+<text x="223.0" y="274.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.80" font-weight="400" fill="#c3d0e2">Incluye otro archivo</text>
 <text x="27.0" y="301.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#54d88a">›</text>
 <text x="43.0" y="301.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">.claude/rules/</text>
-<text x="223.0" y="301.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Reglas por archivos</text>
+<text x="223.0" y="301.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.80" font-weight="400" fill="#c3d0e2">Reglas por archivos</text>
 <text x="27.0" y="328.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#54d88a">›</text>
 <text x="43.0" y="328.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">Recuerda que…</text>
-<text x="223.0" y="328.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Va a tu memoria</text>
+<text x="223.0" y="328.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.80" font-weight="400" fill="#c3d0e2">Va a tu memoria</text>
 <text x="27.0" y="355.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#54d88a">›</text>
 <text x="43.0" y="355.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">/memory</text>
-<text x="223.0" y="355.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Ver y corregir</text>
+<text x="223.0" y="355.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.80" font-weight="400" fill="#c3d0e2">Ver y corregir</text>
 <text x="27.0" y="382.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#54d88a">›</text>
 <text x="43.0" y="382.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">/context all</text>
-<text x="223.0" y="382.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Qué se ha cargado</text>
-<g opacity=".45">
+<text x="223.0" y="382.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.80" font-weight="400" fill="#c3d0e2">Qué se ha cargado</text>
 <rect x="432.0" y="101.0" width="407.0" height="297.0" rx="11" fill="#07111f"/>
 <path d="M432.0 141.0 V112.0 a11 11 0 0 1 11 -11 H828.0 a11 11 0 0 1 11 11 V141.0 Z" fill="url(#g1)"/>
 <path d="M432.0 141.0 H839.0" stroke="#4d9dff" stroke-opacity=".5"/>
@@ -59,10 +58,33 @@
   <line x1="8" y1="2" x2="8" y2="18" />
   <line x1="16" y1="6" x2="16" y2="22" /></g>
 <text x="474.0" y="126.4" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#4d9dff">FLUJOS</text>
-<g transform="translate(446.0,261.5) scale(.667)" fill="none" stroke="#c3d0e2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
-  <path d="M7 11V7a5 5 0 0 1 10 0v4" /></g>
-<text x="474.0" y="274.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Capítulo 07</text>
-</g>
+<text x="445.0" y="166.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#4d9dff">›</text>
+<text x="461.0" y="166.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">prueba que falle antes</text>
+<text x="667.4" y="166.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.80" font-weight="400" fill="#c3d0e2">Para arreglar un fallo</text>
+<text x="445.0" y="193.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#4d9dff">›</text>
+<text x="461.0" y="193.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">Entrévistame…</text>
+<text x="667.4" y="193.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.80" font-weight="400" fill="#c3d0e2">Aclara una idea a medias</text>
+<text x="445.0" y="220.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#4d9dff">›</text>
+<text x="461.0" y="220.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">ESPECIFICACION.md</text>
+<text x="667.4" y="220.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.80" font-weight="400" fill="#c3d0e2">Lo acordado, por escrito</text>
+<text x="445.0" y="247.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#4d9dff">›</text>
+<text x="461.0" y="247.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">/goal condición</text>
+<text x="667.4" y="247.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.80" font-weight="400" fill="#c3d0e2">Sigue hasta cumplirla</text>
+<text x="445.0" y="274.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#4d9dff">›</text>
+<text x="461.0" y="274.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">/goal clear</text>
+<text x="667.4" y="274.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.80" font-weight="400" fill="#c3d0e2">Quita el objetivo</text>
+<text x="445.0" y="301.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#4d9dff">›</text>
+<text x="461.0" y="301.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">Usa un subagente…</text>
+<text x="667.4" y="301.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.80" font-weight="400" fill="#c3d0e2">Revisión sin prejuicios</text>
+<text x="445.0" y="328.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#4d9dff">›</text>
+<text x="461.0" y="328.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">/code-review</text>
+<text x="667.4" y="328.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.80" font-weight="400" fill="#c3d0e2">Busca errores en tu rama</text>
+<text x="445.0" y="355.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#4d9dff">›</text>
+<text x="461.0" y="355.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">2 fallos → /clear</text>
+<text x="667.4" y="355.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.80" font-weight="400" fill="#c3d0e2">Mejor pedirlo de nuevo</text>
+<text x="445.0" y="382.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#4d9dff">›</text>
+<text x="461.0" y="382.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">ultrathink</text>
+<text x="667.4" y="382.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.80" font-weight="400" fill="#c3d0e2">Razona más, una vez</text>
 <g opacity=".45">
 <rect x="14.0" y="409.0" width="825.0" height="81.0" rx="11" fill="#07111f"/>
 <path d="M14.0 449.0 V420.0 a11 11 0 0 1 11 -11 H828.0 a11 11 0 0 1 11 11 V449.0 Z" fill="url(#g2)"/>
@@ -73,7 +95,7 @@
 <text x="56.0" y="434.4" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#ff914d">CONFIGURACIÓN</text>
 <g transform="translate(28.0,461.5) scale(.667)" fill="none" stroke="#c3d0e2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
   <path d="M7 11V7a5 5 0 0 1 10 0v4" /></g>
-<text x="56.0" y="474.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Capítulo 08</text>
+<text x="56.0" y="474.1" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.80" font-weight="400" fill="#c3d0e2">Capítulo 08</text>
 </g>
 <rect x="14" y="501.0" width="825" height="54" rx="10" fill="#071426" stroke="#385879"/>
 <g transform="translate(28,517.0) scale(.92)" fill="none" stroke="#d97757" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" /></g>

@@ -8,7 +8,7 @@ Un curso práctico de **Claude Code** para quien empieza, con texto y ejemplos p
 
 Aquí se aprende a **usar** cada pieza: skills, hooks, MCP, plugins. A hacerlas bien se dedicarán otros dos cursos.
 
-Claude Code cambia cada semana: cada capítulo dice con qué versión se probó. De momento están los seis primeros de los 14, en borrador. Lo que se ve en ellos se recoge en la [chuleta](/cursos/claude-code/chuleta/).
+Claude Code cambia cada semana: cada capítulo dice con qué versión se probó. De momento están los siete primeros de los 14, en borrador. Lo que se ve en ellos se recoge en la [chuleta](/cursos/claude-code/chuleta/).
 
 ## Parte 1 · Lo de cada día
 
@@ -25,7 +25,7 @@ Claude Code cambia cada semana: cada capítulo dice con qué versión se probó.
 | N.º | Capítulo | Qué se aprende |
 |---|---|---|
 | 06 | [CLAUDE.md y memoria](/cursos/claude-code/06-claude-md-y-memoria/) <span class="chip chip-borrador">borrador</span> | instrucciones persistentes y memoria automática |
-| 07 | Flujos de trabajo y buenas prácticas <span class="chip chip-proximamente">próximamente</span> | explorar, planificar, implementar y verificar |
+| 07 | [Flujos de trabajo y buenas prácticas](/cursos/claude-code/07-flujos-de-trabajo-y-buenas-practicas/) <span class="chip chip-borrador">borrador</span> | explorar, planificar, implementar y verificar |
 | 08 | Configuración <span class="chip chip-proximamente">próximamente</span> | `settings.json`, ámbitos y la carpeta `.claude` |
 
 ## Parte 3 · Ampliar y automatizar
@@ -41,7 +41,7 @@ Claude Code cambia cada semana: cada capítulo dice con qué versión se probó.
 
 ## Tu premio al terminar
 
-Al terminar el curso te llevas su chuleta completa: 16 tarjetas con la sintaxis de cada capítulo (En la terminal, En la sesión, Prefijos y teclas, Por dentro, Permisos, Sesiones, Contexto y coste, Claude.md y memoria, Flujos, Configuración, Skills, Subagentes, Mcp, Hooks, Plugins, Automatizar). Ya hay 8 de 16 abiertas; las que llevan candado se abren al publicarse su capítulo. Lo visto hasta ahora, en tablas, está en la [chuleta](/cursos/claude-code/chuleta/).
+Al terminar el curso te llevas su chuleta completa: 16 tarjetas con la sintaxis de cada capítulo (En la terminal, En la sesión, Prefijos y teclas, Por dentro, Permisos, Sesiones, Contexto y coste, Claude.md y memoria, Flujos, Configuración, Skills, Subagentes, Mcp, Hooks, Plugins, Automatizar). Ya hay 9 de 16 abiertas; las que llevan candado se abren al publicarse su capítulo. Lo visto hasta ahora, en tablas, está en la [chuleta](/cursos/claude-code/chuleta/).
 
 <div class="premio-hojas not-content"><a class="ampliar" href="/img/cursos/claude-code/premio/premio.svg"><img src="/img/cursos/claude-code/premio/premio.svg" alt="Chuleta completa de Claude Code, hoja 1" width="853" height="1080" loading="lazy" /></a><a class="ampliar" href="/img/cursos/claude-code/premio/premio-2.svg"><img src="/img/cursos/claude-code/premio/premio-2.svg" alt="Chuleta completa de Claude Code, hoja 2" width="853" height="1080" loading="lazy" /></a><a class="ampliar" href="/img/cursos/claude-code/premio/premio-3.svg"><img src="/img/cursos/claude-code/premio/premio-3.svg" alt="Chuleta completa de Claude Code, hoja 3" width="853" height="1080" loading="lazy" /></a></div>
 

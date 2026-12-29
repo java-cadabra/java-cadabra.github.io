@@ -29,3 +29,7 @@ Todavía no hay capítulos revisados: aquí está la sintaxis de cada capítulo 
 ### [06 · CLAUDE.md y memoria](/cursos/claude-code/06-claude-md-y-memoria/)
 
 <img src="/img/cursos/claude-code/comunes/06-chuleta.svg" alt="Chuleta del capítulo 06" width="853" height="407" loading="lazy" />
+
+### [07 · Flujos de trabajo y buenas prácticas](/cursos/claude-code/07-flujos-de-trabajo-y-buenas-practicas/)
+
+<img src="/img/cursos/claude-code/comunes/07-chuleta.svg" alt="Chuleta del capítulo 07" width="853" height="407" loading="lazy" />
