@@ -270,6 +270,13 @@ class Cursos(unittest.TestCase):
         ruta.write_text(ruta.read_text().replace("- [ ] Corrige la práctica:", "- [ ] Guarda los dos archivos y corrige la práctica:"))
         self.assertIn("- [ ] Guarda los dos archivos. Compara.", self.exportar()["01-uno"])
 
+    def test_una_correccion_por_capitulo(self):
+        paginas = self.exportar(borradores=True, correccion={"01": "Mira el uno.", "02": "Mira el dos."})
+        self.assertIn("- [ ] Mira el uno.", paginas["01-uno"])
+        self.assertIn("- [ ] Mira el dos.", paginas["02-dos"])
+        with self.assertRaises(exportar.ErrorExportacion):
+            self.exportar(borradores=True, correccion={"01": "Mira el uno."})
+
     def test_curso_sin_corrector(self):
         ruta = self.tutorial / "01-uno.md"
         texto = ruta.read_text()

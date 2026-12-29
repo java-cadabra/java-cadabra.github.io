@@ -17,8 +17,8 @@ Los capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador�
 | N.º | Capítulo | Qué se aprende |
 |---|---|---|
 | 01 | [¿Microservicios? Cuándo sí y cuándo no](/cursos/microservicios/01-cuando-si-y-cuando-no/) <span class="chip chip-borrador">borrador</span> | arrancar el monolito, ver qué duele y qué cuesta separarlo |
-| 02 | Dónde cortar <span class="chip chip-proximamente">próximamente</span> | contextos delimitados y mapa de servicios de la clínica |
-| 03 | El primer servicio fuera <span class="chip chip-proximamente">próximamente</span> | sacar Laboratorio sin parar el resto y llamarlo por HTTP |
+| 02 | [Dónde cortar](/cursos/microservicios/02-donde-cortar/) <span class="chip chip-borrador">borrador</span> | contextos delimitados y mapa de servicios de la clínica |
+| 03 | [El primer servicio fuera](/cursos/microservicios/03-el-primer-servicio-fuera/) <span class="chip chip-borrador">borrador</span> | sacar Laboratorio sin parar el resto y llamarlo por HTTP |
 
 ## Parte 2 · La infraestructura común
 
@@ -47,7 +47,7 @@ Los capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador�
 
 ## Tu premio al terminar
 
-Al terminar el curso te llevas su chuleta completa: 13 tarjetas con la sintaxis de cada capítulo (El monolito, Dónde cortar, El primer servicio, Descubrimiento, Gateway, Configuración, Seguridad, Datos, Resiliencia, Eventos, Observar, Kubernetes, Balance). Ya hay 1 de 13 abiertas; las que llevan candado se abren al publicarse su capítulo. Lo visto hasta ahora, en tablas, está en la [chuleta](/cursos/microservicios/chuleta/).
+Al terminar el curso te llevas su chuleta completa: 13 tarjetas con la sintaxis de cada capítulo (El monolito, Dónde cortar, El primer servicio, Descubrimiento, Gateway, Configuración, Seguridad, Datos, Resiliencia, Eventos, Observar, Kubernetes, Balance). Ya hay 3 de 13 abiertas; las que llevan candado se abren al publicarse su capítulo. Lo visto hasta ahora, en tablas, está en la [chuleta](/cursos/microservicios/chuleta/).
 
 <div class="premio-hojas not-content"><a class="ampliar" href="/img/cursos/microservicios/premio/premio.svg"><img src="/img/cursos/microservicios/premio/premio.svg" alt="Chuleta completa de Microservicios con Spring, hoja 1" width="853" height="1080" loading="lazy" /></a><a class="ampliar" href="/img/cursos/microservicios/premio/premio-2.svg"><img src="/img/cursos/microservicios/premio/premio-2.svg" alt="Chuleta completa de Microservicios con Spring, hoja 2" width="853" height="1080" loading="lazy" /></a><a class="ampliar" href="/img/cursos/microservicios/premio/premio-3.svg"><img src="/img/cursos/microservicios/premio/premio-3.svg" alt="Chuleta completa de Microservicios con Spring, hoja 3" width="853" height="1080" loading="lazy" /></a><a class="ampliar" href="/img/cursos/microservicios/premio/premio-4.svg"><img src="/img/cursos/microservicios/premio/premio-4.svg" alt="Chuleta completa de Microservicios con Spring, hoja 4" width="853" height="1080" loading="lazy" /></a></div>
 

@@ -588,8 +588,13 @@ def curso(nombre, origen=None):
     def convertir(pagina, cuerpo):
         return Conversor(pagina, imagenes, lambda d: origen / d, enlace, sin_notas).convertir(cuerpo)
 
+    correccion = conf["correccion"]
     for pagina, (props, cuerpo) in capitulos.items():
         n = int(props["capitulo"])
+        if isinstance(conf["correccion"], dict):  # un texto por capítulo
+            if f"{n:02d}" not in conf["correccion"]:
+                raise ErrorExportacion(f"{nombre}: falta la corrección del capítulo {n:02d}")
+            correccion = conf["correccion"][f"{n:02d}"]
         lateral = {"order": n, "label": f"{n:02d} · {props['title']}"}
         if pagina in borradores:
             lateral["badge"] = {"text": "Borrador", "variant": "caution"}
@@ -597,7 +602,7 @@ def curso(nombre, origen=None):
             "title": props["title"], "description": props["description"], "sidebar": lateral,
             "lastUpdated": props.get("updated") or None,
         }).replace("lastUpdated: null\n", "") + (BORRADOR if pagina in borradores else "") + convertir(
-            pagina, capitulo(cuerpo, conf["cambios"].get(f"{n:02d}", []), pagina, conf["correccion"]))
+            pagina, capitulo(cuerpo, conf["cambios"].get(f"{n:02d}", []), pagina, correccion))
 
     # Portada: la tabla de capítulos sale del índice del original, sin lo interno
     _, indice = leer_nota(origen / "index.md")

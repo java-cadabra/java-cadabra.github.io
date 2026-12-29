@@ -5,7 +5,11 @@
   "descripcion": "Aprende cuándo conviene separar una aplicación en microservicios y cómo hacerlo con Spring Boot y Spring Cloud, paso a paso, desde un monolito que funciona.",
   "presentacion": "Un curso práctico de **microservicios con Spring Boot 4.2 y Spring Cloud 2026.0**, con texto, código y diagramas propios, contrastado con la documentación oficial. Cada capítulo explica un tema, propone una práctica con su solución y termina con preguntas de repaso. Conviene conocer antes Spring Boot.\n\nEl hilo conductor es una clínica veterinaria que empieza como un monolito. Cada capítulo da un paso en su separación y explica por qué se da, qué se gana y qué se complica.\n\nEl proyecto de las prácticas, `clinica-microservicios`, todavía no es público: se publicará con el curso. Harán falta Java 25, Docker, Git y `curl`; en Windows, Git Bash para los scripts.\n\nLos capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador» aún no están revisados. Lo que se ve en ellos se recoge en la [chuleta](/cursos/microservicios/chuleta/).",
   "borradores": true,
-  "correccion": "Repite `./carga.sh`: con 30 análisis en marcha, la ficha tiene que responder al momento. Ejecuta también `./mvnw verify` en la carpeta `clinica`: los tests tienen que pasar. Después, compara tu código con la solución.",
+  "correccion": {
+    "01": "Repite `./carga.sh`: con 30 análisis en marcha, la ficha tiene que responder al momento. Ejecuta también `./mvnw verify` en la carpeta `clinica`: los tests tienen que pasar. Después, compara tu código con la solución.",
+    "02": "Comprueba que `./mvnw test` pasa entero en la carpeta `clinica`: los cuatro tests de `FronterasTests` y los seis que ya había. Después, compara tu código con la solución.",
+    "03": "Comprueba lo que has visto: `./carga.sh` funciona, los análisis salen en la terminal del laboratorio y, con el laboratorio parado, la clínica responde un 503 al pedir un análisis y sigue enseñando las mascotas. Ejecuta también `./mvnw verify` en las dos carpetas: los tests tienen que pasar. Después, compara tu código con la solución."
+  },
   "cambios": {
     "01": [
       [
@@ -27,6 +31,34 @@
       [
         "ejecuta esto en `~/Proyectos/clinica-microservicios`.",
         "ejecuta esto en la carpeta `clinica-microservicios`."
+      ]
+    ],
+    "02": [
+      [
+        "Necesitas Java 25, Docker, Git y Python 3. No hay que arrancar nada: los tests levantan su propia base de datos.",
+        "Necesitas Java 25, Docker y Git. No hay que arrancar nada: los tests levantan su propia base de datos.\n\n> [!info] El proyecto todavía no es público\n> La práctica se hace sobre `clinica-microservicios`, que se publicará con el curso. Hasta entonces, puedes leer los pasos y la solución."
+      ],
+      [
+        "- [ ] Entra en el proyecto:\n\n  ```bash\n  cd ~/Proyectos/clinica-microservicios\n",
+        "- [ ] Entra en la carpeta del proyecto:\n\n  ```bash\n  cd clinica-microservicios\n"
+      ]
+    ],
+    "03": [
+      [
+        "Necesitas Java 25, Docker, Git, `curl` y Python 3.",
+        "Necesitas Java 25, Docker, Git y `curl`.\n\n> [!info] El proyecto todavía no es público\n> La práctica se hace sobre `clinica-microservicios`, que se publicará con el curso. Hasta entonces, puedes leer los pasos y la solución."
+      ],
+      [
+        "- [ ] Guarda tu trabajo del capítulo anterior, si lo has hecho, y crea la rama de este:\n\n  ```bash\n  cd ~/Proyectos/clinica-microservicios\n",
+        "- [ ] En la carpeta del proyecto, guarda tu trabajo del capítulo anterior, si lo has hecho, y crea la rama de este:\n\n  ```bash\n  cd clinica-microservicios\n"
+      ],
+      [
+        "  cd ~/Proyectos/clinica-microservicios/laboratorio\n",
+        "  cd clinica-microservicios/laboratorio\n"
+      ],
+      [
+        "  cd ~/Proyectos/clinica-microservicios/clinica\n",
+        "  cd clinica-microservicios/clinica\n"
       ]
     ]
   },

@@ -9,3 +9,11 @@ Todavía no hay capítulos revisados: aquí está la sintaxis de cada capítulo 
 ### [01 · ¿Microservicios? Cuándo sí y cuándo no](/cursos/microservicios/01-cuando-si-y-cuando-no/)
 
 <img src="/img/cursos/microservicios/comunes/01-chuleta.svg" alt="Chuleta del capítulo 01" width="853" height="326" loading="lazy" />
+
+### [02 · Dónde cortar](/cursos/microservicios/02-donde-cortar/)
+
+<img src="/img/cursos/microservicios/comunes/02-chuleta.svg" alt="Chuleta del capítulo 02" width="853" height="299" loading="lazy" />
+
+### [03 · El primer servicio fuera](/cursos/microservicios/03-el-primer-servicio-fuera/)
+
+<img src="/img/cursos/microservicios/comunes/03-chuleta.svg" alt="Chuleta del capítulo 03" width="853" height="353" loading="lazy" />
