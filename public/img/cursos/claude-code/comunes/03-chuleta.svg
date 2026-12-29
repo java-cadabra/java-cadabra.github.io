@@ -10,7 +10,7 @@
 <text x="91.0" y="53.0" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="29.00" font-weight="800" fill="url(#tit)">CLAUDE CODE</text>
 <text x="92.0" y="76.0" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.50" font-weight="500" fill="#a9bdd7">Capítulo 03  •  Permisos y modos</text>
 <rect x="660.0" y="40" width="165.0" height="25" rx="12.5" fill="#d97757" fill-opacity=".13" stroke="#d97757" stroke-opacity=".7"/>
-<text x="742.5" y="57.0" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="12.50" font-weight="700" fill="#d97757" text-anchor="middle">Claude Code 2.1.357</text>
+<text x="742.5" y="57.0" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="12.50" font-weight="700" fill="#d97757" text-anchor="middle">Claude Code 2.1.358</text>
 <rect x="14.0" y="101.0" width="825.0" height="270.0" rx="11" fill="#07111f"/>
 <path d="M14.0 141.0 V112.0 a11 11 0 0 1 11 -11 H828.0 a11 11 0 0 1 11 11 V141.0 Z" fill="url(#g0)"/>
 <path d="M14.0 141.0 H839.0" stroke="#ed70b4" stroke-opacity=".5"/>

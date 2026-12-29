@@ -21,3 +21,7 @@ Todavía no hay capítulos revisados: aquí está la sintaxis de cada capítulo 
 ### [04 · Sesiones y puntos de control](/cursos/claude-code/04-sesiones-y-puntos-de-control/)
 
 <img src="/img/cursos/claude-code/comunes/04-chuleta.svg" alt="Chuleta del capítulo 04" width="853" height="353" loading="lazy" />
+
+### [05 · Contexto y coste](/cursos/claude-code/05-contexto-y-coste/)
+
+<img src="/img/cursos/claude-code/comunes/05-chuleta.svg" alt="Chuleta del capítulo 05" width="853" height="353" loading="lazy" />
