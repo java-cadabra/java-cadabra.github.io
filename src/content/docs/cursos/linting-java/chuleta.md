@@ -19,8 +19,24 @@ La sintaxis de los capítulos revisados. Debajo, la de los que siguen en borrado
 | `mvn clean compile` | Repite los avisos | [01](/cursos/linting-java/01-que-es-el-linting/) |
 | `@SuppressWarnings` | Silencia un aviso | [01](/cursos/linting-java/01-que-es-el-linting/) |
 
+## Formato
+
+| Entrada | Qué hace | Cap. |
+|---|---|---|
+| `mvn spotless:check` | Falla si está mal colocado | [02](/cursos/linting-java/02-spotless/) |
+| `mvn spotless:apply` | Lo recoloca | [02](/cursos/linting-java/02-spotless/) |
+| `<style>AOSP` | Cuatro espacios | [02](/cursos/linting-java/02-spotless/) |
+| `<toggleOffOn/>` | Permite proteger un trozo | [02](/cursos/linting-java/02-spotless/) |
+| `// spotless:off` | No tocar hasta on | [02](/cursos/linting-java/02-spotless/) |
+| `<ratchetFrom>` | Solo lo que ha cambiado | [02](/cursos/linting-java/02-spotless/) |
+| `.git-blame-ignore-revs` | Commits que blame salta | [02](/cursos/linting-java/02-spotless/) |
+
 ## Capítulos en borrador
 
-### [02 · Formato sin discusiones](/cursos/linting-java/02-formato-sin-discusiones/)
+### [03 · Checkstyle: tus convenciones, en reglas](/cursos/linting-java/03-checkstyle/)
 
-<img src="/img/cursos/linting-java/comunes/02-chuleta.svg" alt="Chuleta del capítulo 02" width="853" height="353" loading="lazy" />
+<img src="/img/cursos/linting-java/comunes/03-chuleta.svg" alt="Chuleta del capítulo 03" width="853" height="353" loading="lazy" />
+
+### [04 · PMD y CPD](/cursos/linting-java/04-pmd-y-cpd/)
+
+<img src="/img/cursos/linting-java/comunes/04-chuleta.svg" alt="Chuleta del capítulo 04" width="853" height="353" loading="lazy" />

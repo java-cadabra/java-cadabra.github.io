@@ -96,7 +96,7 @@ El identificador siempre vale, pero hay nombres más cómodos. `HEAD` es el comm
 | `main~3` | Tres antes del último de `main` |
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo"><code>HEAD~1</code> cambia con cada commit</p>
 
 `HEAD~1` no es fijo: si haces otro commit, señala a uno distinto. Si lo vas a citar en un mensaje o en una nota, usa su identificador.
 
@@ -181,7 +181,7 @@ b582bd8 (Luis Vega 2026-10-02 10:00:00 +0100 4)     static final double DESCUENT
 `-L 3,4` se queda con esas líneas; sin ella sale el archivo entero. Con el identificador, `git show 33fd25e` explica el porqué.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo"><code>git blame</code> no dice quién escribió la línea primero</p>
 
 Dice quién la **cambió por última vez**, no quién la inventó. Si alguien solo cambió los espacios, sale esa persona: con `git blame -w` no cuentan.
 

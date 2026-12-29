@@ -86,7 +86,7 @@ Aparecen al consultarlo:
 ```
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Sin <code>register</code>, no hay contador</p>
 
 El último paso es `register(metricas)`. Es el que crea el contador: hasta ahí solo tienes un builder.
 
@@ -119,14 +119,14 @@ Los contadores van en la capa de **aplicación** (`VisitaServicio`) y en los **a
 </div>
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Un contador no avisa si le restas</p>
 
 Un contador solo se incrementa con cantidades **positivas**. Si te equivocas, no esperes un error: con el registro en memoria, `increment(-2)` sobre un contador que vale 4 lo deja en 2 sin protestar.
 
 </div>
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Dos meters de distinto tipo no pueden llamarse igual</p>
 
 Un nombre pertenece a un solo tipo de meter. Si ya hay un contador y pides un temporizador con el mismo nombre, la aplicación falla:
 
@@ -179,7 +179,7 @@ management:
 ```
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Si falta una de las dos, no cuenta nada ni avisa</p>
 
 Si falta cualquiera de las dos, la aplicación arranca igual y la anotación **no cuenta nada**, sin avisar.
 

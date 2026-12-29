@@ -60,7 +60,7 @@ Si trabajas con IntelliJ IDEA, instala el plugin **LikeC4** del [JetBrains Marke
 </div>
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">El plugin 1.3.0 no se instala en IntelliJ 2026.3</p>
 
 A fecha de 2026-12-13, la versión 1.3.0 del plugin no se instala en IntelliJ 2026.3:
 
@@ -79,7 +79,7 @@ Lo provoca un error de empaquetado del plugin: el nombre de uno de sus módulos 
 </div>
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">«Node.js not found», aunque lo tengas instalado</p>
 
 Con Node.js instalado con nvm, la 1.2.0 puede avisar de «Node.js not found» y proponer `npm install -g @likec4/lsp`, aunque ya lo tengas instalado. Pulsa «No»: repetir la instalación no lo arregla.
 
@@ -153,7 +153,7 @@ views {
 Cada cosa va en su bloque: los elementos y las relaciones, en `model`; las vistas, en `views`.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Las vistas no van dentro de <code>model</code></p>
 
 Si escribes una vista dentro de `model`, el analizador espera la llave que cierra el modelo y se encuentra `view`:
 
@@ -193,7 +193,7 @@ model {
 Una relación representa **cualquier enlace** entre elementos: interacciones, llamadas, delegaciones, dependencias, flujos. Tú decides qué significa.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Cada tipo se declara antes en <code>specification</code></p>
 
 Todo tipo que uses en `model` tiene que estar declarado en `specification`. Si escribes `reservas = sistema '…'` sin `element sistema`, `likec4 validate` dice:
 
@@ -206,9 +206,9 @@ Lo provoca un tipo sin declarar (o mal escrito). Se arregla añadiendo `element 
 </div>
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Los dos extremos de una relación tienen que existir</p>
 
-Los dos extremos de una relación tienen que existir. Con `cliente -> pagos` y sin ningún elemento `pagos`:
+Con `cliente -> pagos` y sin ningún elemento `pagos`:
 
 ```text
 Line 6: Could not resolve reference to Referenceable named 'pagos'.
@@ -220,7 +220,7 @@ Lo provoca un destino que no existe o con el nombre mal escrito. Se arregla usan
 </div>
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Dos elementos no pueden llamarse igual</p>
 
 El nombre de cada elemento tiene que ser único dentro de su mismo padre (aquí, el nivel superior de `model`). Con dos elementos `cliente = …`:
 
@@ -252,7 +252,7 @@ views {
 El tutorial oficial sigue con una jerarquía (`component ui` y `component backend` dentro de `saas`) y una segunda vista, `view of saas`. Eso se estudia en los capítulos 03 y 06.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo"><code>include *</code> solo muestra el nivel superior</p>
 
 `include *` no muestra todo el modelo: incluye solo los elementos de **nivel superior** y deduce las relaciones entre ellos a partir de los elementos anidados. Si `customer` se relaciona con `saas.ui`, en la vista `index` se dibuja una relación entre `customer` y `saas`, aunque no la hayas escrito.
 
@@ -299,7 +299,7 @@ El servidor lee los archivos del disco, así que no ve lo que todavía no has gu
 </div>
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">El servidor solo se ve desde tu ordenador</p>
 
 Por defecto el servidor escucha en `localhost` (dentro de un contenedor, en `0.0.0.0`). Para que escuche en todas las interfaces de red hay que añadir `--listen 0.0.0.0` a la orden.
 

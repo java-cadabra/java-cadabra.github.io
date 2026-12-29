@@ -102,7 +102,7 @@ curl -s 'localhost:8080/actuator/metrics/clinica.visitas.programadas?tag=especie
 La etiqueta por la que has filtrado desaparece de `availableTags`: ya está fijada. Se pueden encadenar varias, con la URL entre comillas por el `&`: `'…/clinica.visitas.programadas?tag=especie:PERRO&tag=aplicacion:clinica-veterinaria'`.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Un 404 no significa que falte la métrica</p>
 
 El valor distingue mayúsculas: `?tag=especie:perro` da un **404**, igual que un valor o una etiqueta que no existen. Un 404 aquí no significa que la métrica falte.
 
@@ -160,7 +160,7 @@ Cada valor distinto es una serie más, que el sistema de monitorización tiene q
 Un valor que llega de fuera (lo que teclea un usuario, una URL, un identificador) no tiene límite: una etiqueta con él puede crear una serie nueva en cada petición. La guía pone de ejemplo la URI de las peticiones HTTP: si cada URL que da 404 fuera un valor, cada URL inventada sería una serie. Spring Boot lo evita guardando el patrón de la ruta y no la URL: pide `/no/existe/1` y `/no/existe/2` y en `http.server.requests` solo aparece `uri` con el valor `/**`.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Una etiqueta no puede valer <code>null</code></p>
 
 Un valor de etiqueta nunca puede ser `null`. `.tag("especie", null)` lanza un `NullPointerException` al crear el contador.
 
@@ -192,7 +192,7 @@ registry.config().commonTags("stack", "prod", "region", "us-east-1");
 ```
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Las etiquetas comunes van antes de crear los meters</p>
 
 Las etiquetas comunes tienen que estar puestas **antes** de crear ningún meter. Las que añades después solo llegan a los meters nuevos, y Micrometer avisa en el log: `A MeterFilter is being configured after a Meter has been registered to this registry`. Con la propiedad de Spring Boot no hay que preocuparse: se aplica a tiempo.
 

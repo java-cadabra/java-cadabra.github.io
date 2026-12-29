@@ -61,7 +61,7 @@ git stash pop
 | tirar el último | `git stash drop` |
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo"><code>git stash</code> deja fuera los archivos nuevos</p>
 
 Los **archivos nuevos**, sin seguimiento, no entran: se quedan en la carpeta. Para llevártelos también, `git stash push -u`.
 
@@ -98,7 +98,7 @@ git cherry-pick 1d19f81
 Sirve sobre todo para llevar un arreglo a una versión que se mantiene aparte, como las ramas `release/…` del capítulo 12. Con `-x`, Git añade al mensaje de qué commit viene. Si hay un conflicto, se resuelve igual que siempre, con `git cherry-pick --continue` o `--abort`.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo"><code>cherry-pick</code> no es para juntar ramas enteras</p>
 
 No lo uses para juntar ramas enteras. El mismo cambio queda en dos commits distintos, y cuesta más saber qué está ya en cada sitio. Para eso están `merge` y `rebase`.
 
@@ -124,9 +124,9 @@ git worktree remove ../ofertas
 `remove` borra la carpeta, no la rama. Si hay cambios sin guardar, o archivos nuevos, se niega. Los **ignorados** sí los borra, sin avisar.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Una rama no puede estar abierta en dos carpetas</p>
 
-Una rama no puede estar abierta en dos carpetas:
+Git no deja abrirla otra vez:
 
 ```text
 fatal: 'ofertas' is already used by worktree at '/Users/ana/ofertas'
@@ -183,7 +183,7 @@ git bisect run bash comprobar.sh
 La orden tiene que terminar bien si el programa funciona (código de salida 0) y mal si no. Es lo que hacen los tests: en un proyecto con Maven valdría `git bisect run ./mvnw -q test`. Ten en cuenta que un commit que ni compila también termina mal, y contaría como culpable. Para que se lo salte, la orden tiene que terminar con el código 125.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Una respuesta equivocada hace que bisect acuse a otro</p>
 
 Bisect encuentra **un** commit si el fallo entró una vez y se quedó. Asegúrate de que el commit bueno lo era de verdad: si te equivocas en una respuesta, acusará a otro. Y empieza con la carpeta limpia, porque va cambiando de commit.
 

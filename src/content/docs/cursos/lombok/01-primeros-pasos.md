@@ -136,7 +136,7 @@ Le dice a Maven que la biblioteca hace falta para compilar, pero que no es parte
 </div>
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Sin el procesador, el error sale en otra clase</p>
 
 Si te falta la segunda parte, Lombok está en el proyecto pero nadie lo ejecuta. La anotación se acepta, los getters no se generan y el error sale **en otra clase**, la que los usa:
 
@@ -151,7 +151,7 @@ Cuando veas `cannot find symbol` con un método que debía generar Lombok, mira 
 </div>
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Sin la dependencia, el error sale en tu clase</p>
 
 Si lo que falta es la dependencia, el error es otro y sale en tu clase:
 
@@ -162,7 +162,7 @@ Visita.java:[7,14] package lombok does not exist
 </div>
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Al subir de Java, sube también Lombok</p>
 
 Lombok depende mucho de la versión de Java. Con Java 25, la 1.18.36 ni siquiera deja compilar:
 

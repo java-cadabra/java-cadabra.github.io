@@ -73,7 +73,7 @@ El otro proyecto añade la dependencia de siempre, y además dice **dónde** bus
 ```
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">En tu ordenador funciona aunque esté mal configurado</p>
 
 `deploy` pasa antes por `install`, así que en **tu** ordenador la biblioteca ya está en `~/.m2`, y el otro proyecto funciona aunque `<repositories>` esté mal. Para probarlo de verdad, borra su carpeta de `~/.m2/repository` y repite.
 
@@ -91,9 +91,9 @@ Con `-SNAPSHOT`, cada `deploy` sube un archivo nuevo, con la fecha y un número:
 Lo habitual: se trabaja en `1.1.0-SNAPSHOT`, al entregar se quita `-SNAPSHOT`, se publica, y se sigue en `1.2.0-SNAPSHOT`. Una versión entregada no debería depender de ninguna `SNAPSHOT`: mañana sería otra cosa.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Una versión entregada no se vuelve a publicar</p>
 
-Una versión entregada no se vuelve a publicar: quien ya la descargó se queda con la antigua. Los servidores suelen rechazarla. Una carpeta no: la **sobrescribe**, y el mensaje despista, porque sale siempre al final, también la primera vez:
+Quien ya la descargó se queda con la antigua. Los servidores suelen rechazarla. Una carpeta no: la **sobrescribe**, y el mensaje despista, porque sale siempre al final, también la primera vez:
 
 ```text
 [INFO] Skipping already-deployed dev.ejemplo:moneda:1.0.0
@@ -209,7 +209,7 @@ Publicar en **Maven Central**, para todo el mundo, pide más: demostrar que el `
 En CI a veces la versión la decide quien lanza la orden. Se escribe `<version>${revision}</version>`, con un valor normal en `<properties>`, y se cambia con `-Drevision=1.2.0`.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">En Maven 3, <code>${revision}</code> se publica sin sustituir</p>
 
 En Maven 3, el `pom.xml` publicado lleva `${revision}` sin sustituir, y quien use la biblioteca no podrá resolverla. Hace falta un plugin más, `flatten-maven-plugin`, que lo deja escrito. Maven 4 ya no lo necesita.
 

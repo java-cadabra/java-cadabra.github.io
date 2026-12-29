@@ -66,7 +66,7 @@ IO.println(Integer.MAX_VALUE + 1);   // -2147483648
 ```
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Un <code>long</code> no arregla una cuenta hecha con <code>int</code></p>
 
 Guardar el resultado en un `long` no lo arregla, porque la cuenta ya se ha hecho con `int`:
 
@@ -91,7 +91,7 @@ IO.println(new BigDecimal("0.1").add(new BigDecimal("0.2"))); // 0.3
 Para importes exactos está `BigDecimal`. No es un primitivo, así que no usa `+` ni `*`, sino métodos: `add`, `multiply`… Fuera de un archivo compacto necesita `import java.math.BigDecimal;`.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Crea los <code>BigDecimal</code> desde un texto</p>
 
 Créalo desde un texto, con comillas. `new BigDecimal(0.1)` parte de un `double` que ya no era exacto, y se queda con el error:
 
@@ -121,7 +121,7 @@ Los enteros se pueden escribir también en hexadecimal (`0x1a`) y en binario (`0
 Para leer mejor los números largos, separa los dígitos con guiones bajos: `149_597_870_700L`. Solo valen **entre dos dígitos**: ni al principio, ni al final, ni junto al punto o a la `L`, ni justo detrás de `0x` o `0b`.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Tres trampas de los literales</p>
 
 Los literales tienen tres trampas:
 

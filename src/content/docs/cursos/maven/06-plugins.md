@@ -212,7 +212,7 @@ Lombok va en dos sitios: en `<dependencies>`, para poder escribir `@Getter`, y a
 ```
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Pon en la lista todos los procesadores</p>
 
 En cuanto escribes `<annotationProcessorPaths>`, solo se usan los de esa lista. Si tienes Lombok y MapStruct, pon los dos.
 
@@ -238,7 +238,7 @@ Busca su línea en la salida: `--- shade:3.6.2:shade (un-solo-jar)`. Si no está
 </div>
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Un plugin se declara una sola vez</p>
 
 Un plugin va **una sola vez** en `<plugins>`. Para usarlo dos veces, pon dos `<execution>` con distinto `<id>`. Si lo repites, Maven se para:
 

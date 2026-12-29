@@ -55,7 +55,7 @@ Con `-p`, contesta `y` para preparar ese trozo, `n` para dejarlo y `q` para term
 Si te equivocas, `git restore --staged notas.md` lo saca de lo preparado. El archivo no cambia.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Si editas después de <code>git add</code>, repítelo</p>
 
 `git add` prepara el archivo **tal como está en ese momento**. Si lo editas después, el cambio nuevo no entra en el commit hasta que vuelvas a hacer `git add`.
 
@@ -90,7 +90,7 @@ Archivos sin seguimiento:
 `tortilla.md` sale dos veces, y no es un error: una parte del cambio está preparada y otra no.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo"><code>git restore</code> sin <code>--staged</code> borra tus cambios</p>
 
 La segunda sugerencia, `git restore <archivo>` sin `--staged`, **borra** esos cambios de tu carpeta. Git no los puede recuperar, porque nunca los guardó.
 
@@ -141,7 +141,7 @@ index 36621db..c81d475 100644
 Las líneas con `+` son nuevas y las que llevan `-` se han quitado. Una línea cambiada sale dos veces: la vieja con `-` y la nueva con `+`. Si el texto no cabe en la pantalla, Git lo abre para leerlo por páginas: se avanza con la barra espaciadora y se sale con `q`.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Si <code>git diff</code> no enseña nada, prueba con <code>--staged</code></p>
 
 Si `git diff` no enseña nada, puede que ya lo hayas preparado todo. Prueba con `--staged`. Los archivos nuevos tampoco salen en `git diff`: cuando los preparas, salen con `--staged`.
 
@@ -181,14 +181,14 @@ claves.txt
 `.gitignore` sí se guarda en un commit: así vale para todo el equipo. Para saber qué línea ignora un archivo, `git check-ignore -v target/Agenda.class`.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo"><code>.gitignore</code> no afecta a lo que ya está guardado</p>
 
 `.gitignore` solo vale para archivos que Git **todavía no guarda**. Si ya está en el historial, Git lo sigue mirando. Para que deje de hacerlo sin borrarlo de tu disco: `git rm --cached archivo` y un commit.
 
 </div>
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Una contraseña guardada sigue en el historial</p>
 
 Si has guardado una contraseña en un commit, quitarla en el siguiente no basta: sigue en el historial. Si el repositorio está publicado, cámbiala cuanto antes.
 

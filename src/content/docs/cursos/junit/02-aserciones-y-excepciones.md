@@ -96,7 +96,7 @@ Unexpected exception type thrown, expected: <java.lang.IllegalStateException> bu
 La primera, porque no se lanza nada; la segunda, porque se lanza otra cosa.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">En la lambda, solo la llamada que debe fallar</p>
 
 En la lambda va **solo la llamada que debe fallar**. Este test pasa, pero no prueba lo que dice su nombre:
 
@@ -146,7 +146,7 @@ void el_email_es_opcional() {
 También cambia el informe: sin ella, el fallo sale en `Errors`; con ella, en `Failures` y con `Unexpected exception thrown`.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo"><code>throws Exception</code> no significa que esperes una</p>
 
 Poner `throws Exception` en un método de test no significa que esperes una excepción. Solo evita que el compilador te obligue a capturarla: si se lanza, el test falla.
 

@@ -80,9 +80,9 @@ commit fc4ec94358e30987687d78c2561360d1debb0edc
 ## Subirlas
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo"><code>git push</code> no sube las etiquetas</p>
 
-`git push` **no sube las etiquetas**. Es el olvido más común: la versión está etiquetada en tu ordenador y nadie más la ve.
+Es el olvido más común: la versión está etiquetada en tu ordenador y nadie más la ve.
 
 </div>
 

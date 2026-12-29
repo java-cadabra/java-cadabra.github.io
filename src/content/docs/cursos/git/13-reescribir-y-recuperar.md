@@ -47,7 +47,7 @@ Reescribe solo commits que **no hayas compartido**, o de una rama en la que trab
 Con las dos primeras no pierdes nada: los cambios siguen en tu carpeta.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo"><code>--hard</code> borra también lo que no has guardado</p>
 
 `--hard` borra también **lo que no has guardado**, y eso no se recupera. Mira `git status` antes. Si solo quieres descartar los cambios de un archivo, usa `git restore` (capítulo 04).
 
@@ -116,7 +116,7 @@ El nuevo mensaje no se escribe en esta lista: Git abre el editor otra vez cuando
 Puede haber conflictos, sobre todo si cambias el orden, y se resuelven como en el capítulo 08. `git rebase --abort` lo deja todo como estaba. Si ya habías subido la rama, después toca `git push --force-with-lease`.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Borrar una línea de la lista borra ese commit</p>
 
 Borrar una línea de la lista **borra ese commit**, igual que `drop`. Si lo borras todo, Git cancela el rebase y no toca nada.
 

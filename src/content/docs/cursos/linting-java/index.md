@@ -15,14 +15,14 @@ Los capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador�
 | N.º | Capítulo | Qué se aprende |
 |---|---|---|
 | 01 | [Qué es el linting](/cursos/linting-java/01-que-es-el-linting/) | formato, estilo, errores y arquitectura: quién mira qué; los avisos de `javac -Xlint` |
-| 02 | [Formato sin discusiones](/cursos/linting-java/02-formato-sin-discusiones/) <span class="chip chip-borrador">borrador</span> | Spotless con google-java-format: comprobar, corregir y aplicarlo a un proyecto que ya existe |
-| 03 | Checkstyle: tus convenciones, en reglas <span class="chip chip-proximamente">próximamente</span> | la configuración, partir de la de Google, elegir reglas y qué dejar al formateador |
+| 02 | [Spotless: formato sin discusiones](/cursos/linting-java/02-spotless/) | Spotless con google-java-format: comprobar, corregir y aplicarlo a un proyecto que ya existe |
+| 03 | [Checkstyle: tus convenciones, en reglas](/cursos/linting-java/03-checkstyle/) <span class="chip chip-borrador">borrador</span> | la configuración, partir de la de Google, elegir reglas y qué dejar al formateador |
 
 ## Parte 2 · Errores
 
 | N.º | Capítulo | Qué se aprende |
 |---|---|---|
-| 04 | PMD y CPD <span class="chip chip-proximamente">próximamente</span> | malas prácticas, código duplicado y un conjunto de reglas propio |
+| 04 | [PMD y CPD](/cursos/linting-java/04-pmd-y-cpd/) <span class="chip chip-borrador">borrador</span> | malas prácticas, código duplicado y un conjunto de reglas propio |
 | 05 | Error Prone <span class="chip chip-proximamente">próximamente</span> | errores que no llegan a compilar, niveles de aviso y convivencia con Lombok |
 | 06 | Adiós al `NullPointerException` <span class="chip chip-proximamente">próximamente</span> | `@NullMarked` y `@Nullable` de JSpecify, y NullAway para hacerlos cumplir |
 | 07 | SpotBugs <span class="chip chip-proximamente">próximamente</span> | lo que se ve en el bytecode, y seguridad con Find Security Bugs |
@@ -37,7 +37,7 @@ Los capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador�
 
 ## Tu premio al terminar
 
-Al terminar el curso te llevas su chuleta completa: 10 tarjetas con la sintaxis de cada capítulo (Javac, Formato, Checkstyle, Pmd y cpd, Error prone, Nulos, Spotbugs, Código heredado, Ide, commit y ci, Sonarqube). Ya hay 2 de 10 abiertas; las que llevan candado se abren al publicarse su capítulo. Lo visto hasta ahora, en tablas, está en la [chuleta](/cursos/linting-java/chuleta/).
+Al terminar el curso te llevas su chuleta completa: 10 tarjetas con la sintaxis de cada capítulo (Javac, Formato, Checkstyle, Pmd y cpd, Error prone, Nulos, Spotbugs, Código heredado, Ide, commit y ci, Sonarqube). Ya hay 4 de 10 abiertas; las que llevan candado se abren al publicarse su capítulo. Lo visto hasta ahora, en tablas, está en la [chuleta](/cursos/linting-java/chuleta/).
 
 <div class="premio-hojas not-content"><a class="ampliar" href="/img/cursos/linting-java/premio/premio.svg"><img src="/img/cursos/linting-java/premio/premio.svg" alt="Chuleta completa de Linting en Java, hoja 1" width="853" height="1080" loading="lazy" /></a><a class="ampliar" href="/img/cursos/linting-java/premio/premio-2.svg"><img src="/img/cursos/linting-java/premio/premio-2.svg" alt="Chuleta completa de Linting en Java, hoja 2" width="853" height="1080" loading="lazy" /></a><a class="ampliar" href="/img/cursos/linting-java/premio/premio-3.svg"><img src="/img/cursos/linting-java/premio/premio-3.svg" alt="Chuleta completa de Linting en Java, hoja 3" width="853" height="1080" loading="lazy" /></a></div>
 

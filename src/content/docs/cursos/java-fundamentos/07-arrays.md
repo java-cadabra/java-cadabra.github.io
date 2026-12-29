@@ -62,9 +62,9 @@ error: cannot infer type for local variable t
 ```
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">El tamaño y los valores no van juntos</p>
 
-El tamaño y los valores no van juntos. `new int[2] {1, 2}` no compila: el tamaño ya lo dicen los valores.
+`new int[2] {1, 2}` no compila: el tamaño ya lo dicen los valores.
 
 ```text
 error: array creation with both dimension expression and initialization is illegal
@@ -73,7 +73,7 @@ error: array creation with both dimension expression and initialization is illeg
 </div>
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo"><code>int[] a, b</code> y <code>int c[], d</code> no son lo mismo</p>
 
 Los corchetes también se pueden poner detrás del nombre, y al examen le gusta mezclarlos. Junto al tipo valen para todas las variables; detrás de un nombre, solo para ese:
 
@@ -101,7 +101,7 @@ for (int i = 0; i < tiempos.length; i++) {
 ```
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Con <code>&lt;=</code>, la última vuelta se sale</p>
 
 La condición es `i < tiempos.length`. Con `<=`, la última vuelta se sale. Compila, y falla al ejecutarse:
 
@@ -166,7 +166,7 @@ Arrays.fill(t, 0);                           // 0, 0, 0
 ```
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo"><code>Arrays.sort</code> cambia el array que le das</p>
 
 `Arrays.sort` no devuelve un array nuevo: **ordena el que le das**. Si necesitas el orden original, ordena una copia.
 
@@ -215,7 +215,7 @@ for (int[] serie : series) {
 Con la segunda, creas cada fila cuando sepas su tamaño: `series[0] = new int[4];`. Si la usas antes, falla con una `NullPointerException`.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Los arrays de arrays necesitan los métodos <code>deep</code></p>
 
 Con arrays de arrays, los métodos normales se quedan en la primera capa. Para llegar al fondo están `Arrays.deepToString` y `Arrays.deepEquals`. Y `clone()` copia la lista de filas, no las filas: si cambias un número en la copia, cambia también en el original.
 

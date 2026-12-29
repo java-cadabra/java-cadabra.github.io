@@ -49,7 +49,7 @@ if (edad < 7) {
 Se ejecuta **solo la primera** rama que se cumple; las demás ni se miran. Por eso la segunda no necesita decir `edad >= 7 && edad < 18`: si ha llegado ahí, ya se sabe que tiene 7 o más.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Pregunta primero por lo más estricto</p>
 
 El orden importa. Si la primera pregunta es `edad < 18`, un niño de 3 años entra por ella y nunca llega a «infantil». Compila y no avisa: ve de lo más estricto a lo más general.
 
@@ -68,7 +68,7 @@ if (abierto)
 Sin llaves, el `if` solo manda sobre la primera línea. Java no mira la sangría, el espacio de la izquierda. Ponlas siempre.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Un <code>;</code> tras la condición deja el <code>if</code> vacío</p>
 
 Un punto y coma detrás de la condición deja el `if` vacío, y el bloque se ejecuta siempre:
 
@@ -159,7 +159,7 @@ Ese «seguir hacia abajo» se llama ***fall through***. Casi siempre es un `brea
 `default` puede ir en cualquier sitio, no solo al final, y también continúa hacia abajo si no lleva `break`.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Dos ramas no pueden repetir el nombre de una variable</p>
 
 Todo el `switch` de dos puntos es un solo bloque, así que dos ramas no pueden declarar una variable con el mismo nombre:
 
@@ -230,7 +230,7 @@ Un `switch` que solo ejecuta cosas, como los del principio, no tiene esa obligac
 ## `null` en un `switch`
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo"><code>default</code> no recoge el <code>null</code></p>
 
 Si el selector es `null`, el programa falla. **`default` no lo recoge**:
 

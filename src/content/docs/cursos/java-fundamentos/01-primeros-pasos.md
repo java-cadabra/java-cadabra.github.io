@@ -63,7 +63,7 @@ Entrada para Ana
 `javac` recibe un **archivo**, con su `.java`. `java` recibe el nombre de una **clase**, sin extensión, y detrás los datos para el programa. Si la clase está en un **paquete** (la carpeta lógica que la agrupa con otras), el nombre lo lleva delante: `java teatro.Entrada Ana`.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Se ejecuta sin la extensión <code>.class</code></p>
 
 Si escribes `java Entrada.class`, Java busca una clase llamada así, con el punto y todo:
 
@@ -124,7 +124,7 @@ Tiene tres límites:
 - Su clase no tiene un nombre que puedas escribir: no puedes crearla con `new` ni usarla desde otra clase.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Sin <code>main</code>, los métodos sueltos no compilan</p>
 
 Si escribes métodos sueltos y olvidas el `main`, no compila:
 
@@ -160,7 +160,7 @@ void main() {
 El `+` une textos. Entre comillas va el texto fijo; sin comillas, el nombre de la variable.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo"><code>println</code> no funciona sin <code>IO.</code> delante</p>
 
 Hay que escribir `IO.` delante. Con `println("hola")` a secas:
 
@@ -214,7 +214,7 @@ java Entrada Ana 7B
 Los argumentos se separan por espacios. Si uno lleva espacios dentro, va entre comillas: `java Entrada "Ana Ruiz" 7B`.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Pedir una posición que no existe falla al ejecutar</p>
 
 Si pides una posición que no existe, el programa compila y falla al ejecutarse. Con `java Entrada`, sin nombre:
 

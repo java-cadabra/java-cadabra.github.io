@@ -158,7 +158,7 @@ Son métodos `static` de `org.junit.jupiter.api.Assertions`, y se usan con `impo
 | `assertNotNull(actual)` | no es `null` |
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Primero lo esperado, después lo actual</p>
 
 Primero va lo **esperado** y después lo **actual**. Al revés, el test detecta lo mismo, pero el mensaje miente: diría que esperaba el valor equivocado.
 
@@ -185,14 +185,14 @@ El nombre de la clase importa, porque Maven solo busca estas:
 | `*TestCase` | `MascotaTestCase` |
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Una clase con otro nombre no se ejecuta, y nadie avisa</p>
 
 Con otro nombre, como `MascotaPrueba`, `./mvnw test` **no ejecuta la clase ni te avisa**: acaba en `BUILD SUCCESS`.
 
 </div>
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Un test no puede ser <code>private</code> ni <code>static</code></p>
 
 Un método de test no puede ser `private` ni `static`, ni devolver un valor. JUnit no lo ejecuta, y Maven también acaba en verde. Esta vez sí hay un aviso, pero es fácil no verlo entre el resto de la salida:
 
@@ -222,7 +222,7 @@ Al final sale el recuento:
 También puedes lanzarlos desde el IDE, la clase entera o un solo método.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Un método mal escrito en <code>-Dtest</code> no da error</p>
 
 Si te equivocas en el nombre del **método** de `-Dtest`, Maven no falla: ejecuta 0 tests y acaba en `BUILD SUCCESS`.
 

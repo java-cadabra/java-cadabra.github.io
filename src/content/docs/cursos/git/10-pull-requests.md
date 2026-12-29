@@ -139,7 +139,7 @@ git branch -d ofertas
 ```
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Tras un <em>squash</em>, <code>git branch -d</code> se niega a borrar</p>
 
 Tras un *Squash and merge* o un *Rebase and merge*, `git branch -d` se niega, aunque el trabajo ya esté en `main`:
 

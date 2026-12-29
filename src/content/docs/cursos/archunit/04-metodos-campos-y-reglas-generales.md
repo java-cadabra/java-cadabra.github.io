@@ -84,7 +84,7 @@ Field <dev.javacadabra.clinica.dominio.modelo.Especie.AVE> does not have modifie
 ```
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Los valores de un <code>enum</code> también son campos</p>
 
 Los valores de un `enum` son campos. `AVE`, en `enum Especie`, se compila como un campo `public static final`. Lo mismo pasa con las constantes. Para quedarte solo con los datos de cada objeto, añade `.and().areNotStatic()`.
 
@@ -104,14 +104,14 @@ noClasses().that().resideInAPackage("..dominio..")
 Para prohibir también `LocalDateTime.now()` se encadena con `orShould()`.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Con <code>noClasses()</code>, para prohibir las dos cosas, <code>orShould()</code></p>
 
 Con `noClasses()`, las combinaciones se leen al revés que en el capítulo 03. «Ninguna clase debe hacer A **o** B» prohíbe las dos cosas: es `orShould()`. Con `andShould()` solo fallaría la clase que hiciera A **y** B a la vez.
 
 </div>
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo"><code>callMethod</code> no ve las referencias a métodos</p>
 
 `callMethod` ve las llamadas, también dentro de una lambda (`() -> LocalDate.now()`), pero **no las referencias a métodos** (`LocalDate::now`). Una clase del dominio que la use pasaría sin avisar.
 

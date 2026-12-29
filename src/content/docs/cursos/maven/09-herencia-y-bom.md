@@ -71,7 +71,7 @@ Maven lo busca ahí, en `../pom.xml`. Si no está, en `~/.m2` y en Maven Central
 Si el hijo escribe un valor, **gana el del hijo**.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">La versión del padre se cambia también en los hijos</p>
 
 Si cambias la versión del padre, cámbiala también en el `<parent>` de los hijos. Si no coinciden, Maven no lo encuentra o, peor, usa sin avisar el antiguo que tengas en `~/.m2`:
 
@@ -147,9 +147,9 @@ Para eso, los autores publican un **BOM** (*Bill of Materials*, «lista de mater
 Tienen BOM JUnit (`junit-bom`), Jackson, Spring Boot, Spring Cloud, Testcontainers y muchas más. Si dos BOM hablan de la misma biblioteca, gana el que está escrito **antes**.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Una versión en el hijo gana a la del BOM</p>
 
-Una versión escrita en el hijo gana a la del BOM. Es la forma más fácil de volver a mezclar piezas: si usas un BOM, no pongas versiones de esa familia.
+Es la forma más fácil de volver a mezclar piezas: si usas un BOM, no pongas versiones de esa familia.
 
 </div>
 

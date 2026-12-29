@@ -27,6 +27,18 @@
         "- [ ] Prepara el proyecto (la orden vale desde cualquier carpeta) y entra en `~/Proyectos/practicas-linting/cap02`:\n\n  ```bash\n  python3 -I ~/Proyectos/forja-skills/herramientas/practica.py linting-java preparar 02\n  ```\n",
         "- [ ] Descarga el [script que monta el proyecto](https://java-cadabra.github.io/practicas/linting-java/cap02.sh), échale un vistazo y lánzalo dentro de una carpeta nueva y vacía:\n\n  ```bash\n  curl -fLO https://java-cadabra.github.io/practicas/linting-java/cap02.sh\n  mkdir cap02 && cd cap02 && bash ../cap02.sh\n  ```\n\n  Hace falta Git, con tu nombre y tu correo configurados. En Windows, usa Git Bash. Deja el script fuera de `cap02`.\n"
       ]
+    ],
+    "03": [
+      [
+        "- [ ] Prepara el proyecto (la orden vale desde cualquier carpeta) y entra en `~/Proyectos/practicas-linting/cap03`:\n\n  ```bash\n  python3 -I ~/Proyectos/forja-skills/herramientas/practica.py linting-java preparar 03\n  ```\n",
+        "- [ ] Descarga el [script que monta el proyecto](https://java-cadabra.github.io/practicas/linting-java/cap03.sh), échale un vistazo y lánzalo dentro de una carpeta nueva y vacía:\n\n  ```bash\n  curl -fLO https://java-cadabra.github.io/practicas/linting-java/cap03.sh\n  mkdir cap03 && cd cap03 && bash ../cap03.sh\n  ```\n\n  En Windows, usa Git Bash. Deja el script fuera de `cap03`.\n"
+      ]
+    ],
+    "04": [
+      [
+        "- [ ] Prepara el proyecto (la orden vale desde cualquier carpeta) y entra en `~/Proyectos/practicas-linting/cap04`:\n\n  ```bash\n  python3 -I ~/Proyectos/forja-skills/herramientas/practica.py linting-java preparar 04\n  ```\n",
+        "- [ ] Descarga el [script que monta el proyecto](https://java-cadabra.github.io/practicas/linting-java/cap04.sh), échale un vistazo y lánzalo dentro de una carpeta nueva y vacía:\n\n  ```bash\n  curl -fLO https://java-cadabra.github.io/practicas/linting-java/cap04.sh\n  mkdir cap04 && cd cap04 && bash ../cap04.sh\n  ```\n\n  En Windows, usa Git Bash. Deja el script fuera de `cap04`.\n"
+      ]
     ]
   },
   "cambios_svg": [

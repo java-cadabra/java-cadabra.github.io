@@ -54,14 +54,14 @@ También existen `(*)` y `(**)`, que además de coincidir **capturan** el texto.
 </div>
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">El patrón busca paquetes, no clases</p>
 
 El patrón se compara con el **paquete**, no con el nombre de la clase. `..Visita` no encuentra la clase `Visita`, porque `Visita` no es un paquete. Para buscar por nombre de clase hay otros métodos, como `haveSimpleName("Visita")` (capítulo 03).
 
 </div>
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Sin los dos puntos finales, la regla no protege nada</p>
 
 No te dejes los dos puntos del final. Con `resideInAPackage("org.springframework")` solo miras ese paquete exacto, y las anotaciones de Spring están más abajo, como `org.springframework.stereotype`. Una regla que prohíba `"org.springframework"` sale **en verde sin proteger nada**. Lo correcto es `"org.springframework.."`.
 
@@ -97,7 +97,7 @@ classes().that().resideInAPackage("..dominio.modelo..")
 ```
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Al permitir, incluye siempre <code>&quot;java..&quot;</code></p>
 
 Al permitir, incluye siempre `"java.."`. Todas las clases heredan de `Object`, los `record` de `Record` y los `enum` de `Enum`. Sin ese paquete, en la clínica salen 92 infracciones como esta:
 
@@ -125,7 +125,7 @@ classes().that().resideInAPackage("..foo..")
 El propio paquete `..foo..` está en la lista porque sus clases también se usan entre ellas.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Dos nombres parecidos que dicen lo contrario</p>
 
 Los dos nombres se parecen mucho y dicen lo contrario:
 - `onlyDependOnClassesThat()`: de quién dependo **yo**.

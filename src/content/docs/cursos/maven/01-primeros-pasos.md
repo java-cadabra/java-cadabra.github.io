@@ -145,7 +145,7 @@ java -cp target/classes dev.ejemplo.Saludo
 ```
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo"><code>java -jar</code> todavía no funciona con este JAR</p>
 
 El JAR no arranca con `java -jar`:
 

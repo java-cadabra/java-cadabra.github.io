@@ -61,7 +61,7 @@ Con dos tests, `uno` y `dos`, el orden es este:
 `@AfterEach` se ejecuta **aunque el test falle**, así que es el sitio para cerrar o borrar lo que el test haya abierto. La que más usarás es `@BeforeEach`; `@BeforeAll` conviene cuando preparar algo cuesta mucho, como arrancar una base de datos.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Sin <code>static</code> en <code>@BeforeAll</code>, no se ejecuta ningún test</p>
 
 Si se te olvida el `static` en `@BeforeAll` o `@AfterAll`, Maven falla y **no se ejecuta ningún test**, tampoco los de otras clases:
 
@@ -102,9 +102,9 @@ Como el objeto es nuevo, `private final VisitaRepositorioEnMemoria visitas = new
 </div>
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Un campo <code>static</code> lo comparten todos los tests</p>
 
-Un campo `static` no se estrena: lo comparten todos los tests. Déjalo para constantes, como la fecha fija `AHORA`, y no para objetos que cambian.
+No se estrena en cada test. Déjalo para constantes, como la fecha fija `AHORA`, y no para objetos que cambian.
 
 </div>
 
@@ -212,7 +212,7 @@ Las preparaciones **se suman de fuera adentro**. Antes de `isNotEmpty` se ejecut
 Los `@AfterEach` van al revés: primero el de dentro. Y como la preparación de fuera se ejecuta siempre, puedes lanzar un grupo suelto.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Sin <code>@Nested</code>, la clase interna no se ejecuta</p>
 
 Una clase interna sin `@Nested` no se ejecuta. Y si lleva `@Nested` pero es `static`, JUnit no la trata como un grupo y tampoco se ejecuta con los demás. En los dos casos hay un aviso, pero Maven acaba en verde:
 

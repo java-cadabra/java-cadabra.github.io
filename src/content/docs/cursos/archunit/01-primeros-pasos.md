@@ -45,7 +45,7 @@ Es lo que genera el compilador de Java en los archivos `.class`: las instruccion
 </div>
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">ArchUnit tiene que entender tu versión de Java</p>
 
 ArchUnit tiene que entender los archivos `.class` de tu versión de Java. La 1.3.0, por ejemplo, no lee los de Java 25: avisa en el registro y sigue sin esas clases (comprobado en `sistema-reservas-viaje`, donde importó 0):
 
@@ -137,7 +137,7 @@ Toda regla sigue el mismo esquema:
 `noClasses()` es la forma natural de prohibir: «**ninguna** clase de A debe depender de B». Los dos puntos de `"..service.."` significan «cualquier número de paquetes»; los patrones se ven a fondo en el capítulo 02.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Sin <code>@ArchTest</code>, la regla no se ejecuta</p>
 
 Si se te olvida `@ArchTest`, la regla no se ejecuta y nadie te avisa: `./mvnw test` acaba en `BUILD SUCCESS`. Cuando escribas una regla, comprueba que el número de tests ha subido.
 
@@ -187,7 +187,7 @@ Field <dev.javacadabra.clinica.dominio.modelo.Visita.dto> has type <dev.javacada
 - **Una línea por infracción**, con quién incumple, qué hace y dónde. Para los campos sale la línea 0; para las llamadas a métodos, la línea exacta.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Un paquete mal escrito en <code>that()</code> hace fallar la regla</p>
 
 Si te equivocas en el paquete del `that()` (aquí, `..domino..`), la regla no encuentra ninguna clase. ArchUnit lo trata como un fallo, para que no tengas una regla que no comprueba nada:
 
@@ -200,7 +200,7 @@ Se arregla corrigiendo el paquete. El mensaje propone `allowEmptyShould(true)`, 
 </div>
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Un paquete mal escrito en <code>should()</code> no se nota</p>
 
 Esa protección solo cubre el `that()`. Si la errata está en el `should()` (prohíbes depender de `..infraestrutura..`), la regla pasa siempre: nadie depende de un paquete que no existe. Por eso conviene **ver fallar cada regla una vez** antes de fiarse de ella.
 

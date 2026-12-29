@@ -103,7 +103,7 @@ management:
 ```
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Un 404 en <code>/actuator/metrics</code>: falta publicarlo</p>
 
 Si falta esa propiedad, la aplicación arranca sin avisar de nada y las métricas dan un 404:
 
@@ -116,14 +116,14 @@ Ante un 404 en `/actuator/…`, mira primero `exposure.include`.
 </div>
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">La lista sustituye a la anterior, no se suma</p>
 
 La lista **sustituye** a la que había, no se suma. Con `include: metrics` a secas desaparece `/actuator/health`, y quien lo use para saber si la aplicación está viva dejará de verla.
 
 </div>
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">No publiques todos los endpoints con <code>&quot;*&quot;</code></p>
 
 Verás muchos ejemplos con `include: "*"`, que lo publica todo. Los endpoints pueden enseñar información delicada: `env`, por ejemplo, cuenta la configuración de la aplicación. Publica solo los que uses.
 
@@ -211,7 +211,7 @@ curl -s 'localhost:8080/actuator/metrics/http.server.requests?tag=status:503' | 
 Una, y la `uri` dice cuál: la del laboratorio. Para poner más filtros se repite el parámetro: `?tag=status:503&tag=method:POST`. Las comillas de la orden hacen falta porque `?` y `&` significan algo en el terminal.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Sin peticiones, la métrica todavía no existe</p>
 
 Una métrica de peticiones no existe hasta que llega la primera. Nada más arrancar, `/actuator/metrics/http.server.requests` da un 404 aunque todo esté bien. Haz una petición y vuelve a mirar.
 

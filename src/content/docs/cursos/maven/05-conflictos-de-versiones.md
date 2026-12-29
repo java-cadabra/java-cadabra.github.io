@@ -156,7 +156,7 @@ Se quita con una **exclusión**, dentro de la dependencia que la trae:
 La exclusión va sin versión. Solo corta **ese** camino: si otra dependencia también la trae, hay que excluirla allí.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Excluir sin poner otra falla al ejecutar</p>
 
 Excluir no es gratis: la biblioteca la usaba alguien. Si la quitas y no pones otra en su lugar, compila igual y falla al ejecutar:
 
@@ -176,7 +176,7 @@ Para un conflicto de versiones, mejor `<dependencyManagement>`. La exclusión, p
 - **Unused declared**: está escrita y tu código no la importa. Quizá sobre.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">«Sin usar» no significa que sobre</p>
 
 Solo mira el código. De `jcl-over-slf4j` dice `Unused declared dependencies found`, y sin ella el programa no arranca. Antes de borrar nada, comprueba si hace falta al ejecutar.
 
@@ -206,9 +206,9 @@ En este proyecto, subir esa versión resuelve el conflicto sin fijar nada: `comm
 Las dos primeras solo miran. La tercera escribe las versiones nuevas y deja una copia del archivo anterior, `pom.xml.versionsBackup`: bórrala o no la guardes en Git.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Más nueva no quiere decir compatible</p>
 
-Más nueva no quiere decir compatible. Sube las versiones de una en una, pasa los tests y lee las notas de la versión si cambia el primer número.
+Sube las versiones de una en una, pasa los tests y lee las notas de la versión si cambia el primer número.
 
 </div>
 

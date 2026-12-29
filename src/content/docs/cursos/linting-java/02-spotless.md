@@ -1,15 +1,8 @@
 ---
-title: "Formato sin discusiones"
+title: "Spotless: formato sin discusiones"
 description: "Dejar que Spotless y google-java-format coloquen el código: comprobarlo en el build, corregirlo con una orden y aplicarlo a un proyecto que ya existe sin estropear su historial."
-sidebar: {"order": 2, "label": "02 · Formato sin discusiones", "badge": {"text": "Borrador", "variant": "caution"}}
+sidebar: {"order": 2, "label": "02 · Spotless: formato sin discusiones"}
 ---
-
-<div class="aviso ojo">
-<p class="aviso-titulo">Capítulo en borrador</p>
-
-Todavía no está revisado: puede tener errores y cambiar.
-
-</div>
 
 <div class="aviso resumen">
 <p class="aviso-titulo">Al terminar sabrás</p>
@@ -103,9 +96,9 @@ En el `pom.xml` de la agenda no hay ningún `<build>`, así que se pega el bloqu
     </build>
 ```
 
-La única decisión es el estilo:
+La única decisión es el estilo, que se escribe en `<style>`:
 
-| `<style>` | Espacios por nivel |
+| Estilo | Espacios por nivel |
 |---|---|
 | `GOOGLE` (por defecto) | 2 |
 | `AOSP` | 4 |
@@ -139,11 +132,13 @@ Con el `<execution>` de arriba, `check` se ejecuta solo en la fase `verify`. Con
 
 Las líneas con `-` son las tuyas; las que llevan `+`, como deberían quedar. Los espacios se ven como `·` y los tabuladores como `\t`, porque muchas veces la diferencia es solo esa.
 
-No hay que arreglar nada a mano. La última línea dice qué hacer:
+No hay que arreglar nada a mano. El propio mensaje de error lo dice en su última línea, `Run 'mvn spotless:apply' to fix these violations`: ejecuta `mvn spotless:apply` para corregirlo. Hazlo:
 
 ```bash
 mvn spotless:apply
 ```
+
+Y responde que ha corregido los tres archivos:
 
 ```text
 [INFO] Spotless.Java is keeping 3 files clean - 3 were changed to be clean, 0 were already clean, …
@@ -161,9 +156,15 @@ El método de Luis queda ahora así, y quedaría igual si lo hubiera escrito Mar
 También ha ordenado los `import` y ha borrado el de `java.util.Map`, que no usaba nadie.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Con <code>mvn test</code> no se comprueba el formato</p>
 
-`check` va en `verify`. Con `mvn compile` o `mvn test` no se ejecuta, y todo parece correcto.
+Maven trabaja por fases, siempre en el mismo orden, y se para en la que le pides. Estas son las principales:
+
+`compile` → `test` → `package` → `verify` → `install`
+
+Spotless ejecuta `check` en `verify`. Si lanzas `mvn compile` o `mvn test`, Maven se para antes de llegar y sale `BUILD SUCCESS`, aunque el código esté mal colocado. Ese mensaje solo dice que ha ido bien lo que se ha ejecutado.
+
+Antes de subir tus cambios, lanza `mvn verify`, que pasa por todas las fases anteriores y comprueba también el formato. Si solo quieres mirar el formato, `mvn spotless:check`.
 
 </div>
 
@@ -218,15 +219,19 @@ Sin `<toggleOffOn/>`, Spotless los trata como cualquier otro comentario, recoloc
 
 </div>
 
-Úsalo poco: tablas, matrices y poco más. Si hay marcas por todas partes, vuelve la discusión.
+Úsalo solo cuando alinear a mano ayude a leer, como en una tabla o una matriz. Si cada persona protege los trozos que prefiere a su manera, el código vuelve a tener varios estilos, que es justo lo que querías evitar.
 
 ## En un proyecto que ya existe
 
 La primera vez, `apply` toca casi todos los archivos. Si lo mezclas con otros cambios, nadie podrá revisarlos. Hazlo en tres commits:
 
-<img src="/img/cursos/linting-java/02-formato-sin-discusiones/tres-commits.svg" alt="Tres commits: la configuración de Spotless, solo el formato, y el archivo que lo apunta" width="690" height="119" loading="lazy" />
+<img src="/img/cursos/linting-java/02-spotless/tres-commits.svg" alt="Tres commits: la configuración de Spotless, solo el formato, y el archivo que lo apunta" width="690" height="119" loading="lazy" />
 
 *El segundo commit no se revisa línea a línea: lo ha hecho un programa.*
+
+1. **Configuración**: el plugin en el `pom.xml` y los comentarios `// spotless:off` y `// spotless:on` en los trozos que quieras proteger. Van antes que el formato; si no, el siguiente paso los recolocaría.
+2. **Solo formato**: lo que cambie `mvn spotless:apply`, sin tocar nada a mano.
+3. **Apuntarlo**: un archivo que le dice a Git qué commit es el del formato. Se explica a continuación.
 
 Queda un problema. `git blame` dice quién escribió cada línea, y ahora dirá que casi todo lo escribió quien pasó el formateador:
 
@@ -239,6 +244,23 @@ Para eso está el tercer commit: un archivo, `.git-blame-ignore-revs`, con el id
 ```bash
 git rev-parse HEAD > .git-blame-ignore-revs
 ```
+
+<div class="aviso info">
+<p class="aviso-titulo">Qué hace <code>git rev-parse HEAD</code></p>
+
+Cada commit tiene un identificador de 40 caracteres. `git log --oneline` solo enseña el principio, como `6427055`. En este archivo tiene que ir entero: con el corto, `git blame` falla con `invalid object name`.
+
+`git rev-parse` recibe un nombre y escribe el identificador completo del commit al que se refiere. `HEAD` es el commit en el que estás, que ahora es el del formato:
+
+```text
+642705517d44e3e6402c15077fbfc21785e447ce
+```
+
+El tuyo será otro. Con `>`, ese texto se guarda en el archivo en lugar de salir en la pantalla. Si el archivo ya existía, lo sustituye: para añadir otro commit más adelante, usa `>>`.
+
+Si ya has hecho otro commit después, `HEAD` ya no es el del formato. Búscalo con `git log --oneline` y pon su identificador corto en lugar de `HEAD`: `git rev-parse 6427055 > .git-blame-ignore-revs`.
+
+</div>
 
 Y se le dice a Git que lo use. Esta orden la lanza cada persona una vez, en su copia del proyecto:
 
@@ -254,14 +276,52 @@ La línea vuelve a ser de quien la escribió:
 
 GitHub lee ese archivo sin configurar nada, siempre que se llame así y esté en la raíz.
 
+Elige un buen momento para el commit de formato: si hay ramas abiertas, choca con todas. Mejor cuando haya pocas.
+
 <div class="aviso info">
 <p class="aviso-titulo">¿Y si son miles de archivos?</p>
 
-Con `<ratchetFrom>origin/main</ratchetFrom>`, dentro de `<configuration>`, Spotless solo mira los archivos que han cambiado respecto a `origin/main`. El formato llega poco a poco, archivo a archivo, según se trabaja en ellos. En un servidor de integración que solo descarga el último commit falla con `No such reference`: antes hay que descargar esa rama.
+Cambiarlos todos de golpe puede no ser buena idea: es un commit enorme y choca con el trabajo de todo el equipo. La alternativa es **ir poco a poco**: Spotless solo mira los archivos que tú has tocado y deja los demás como están.
+
+Se activa con `<ratchetFrom>`, en la configuración del plugin:
+
+```xml
+<configuration>
+    <ratchetFrom>origin/main</ratchetFrom>
+    <java>
+        <!-- lo de antes -->
+    </java>
+</configuration>
+```
+
+`origin/main` es la rama `main` del servidor, tal como la descargaste por última vez. Spotless compara tu carpeta con ella. Si en un proyecto de 3000 archivos cambias dos, `check` y `apply` solo miran esos dos.
+
+- **Se recoloca el archivo entero**, no solo las líneas que has cambiado.
+- Los archivos que nadie toca se quedan con el formato antiguo. Es normal: se arreglan el día que alguien trabaje en ellos.
+- No hay un gran commit de formato, así que tampoco hace falta `.git-blame-ignore-revs`. A cambio, en cada archivo se mezclan una vez tus cambios y el formato.
 
 </div>
 
-Elige un buen momento: con ramas abiertas, el commit de formato choca con todas. Mejor cuando haya pocas.
+<div class="aviso ojo">
+<p class="aviso-titulo">En tu ordenador funciona y en el servidor falla con <code>No such reference &#x27;origin/main&#x27;</code></p>
+
+Muchos equipos tienen un **servidor de integración**, como GitHub Actions: cada vez que alguien sube cambios, descarga el proyecto en una máquina limpia y lanza `mvn verify`.
+
+Para ir más rápido, ese servidor no descarga todo el historial, sino solo el commit que va a comprobar. Tu ordenador tiene `origin/main` porque clonaste el proyecto entero; el servidor, no. Spotless no tiene con qué comparar y se para:
+
+```text
+No such reference 'origin/main'
+```
+
+La solución es pedirle que lo descargue todo. En GitHub Actions, con `fetch-depth: 0` en el paso que descarga el proyecto:
+
+```yaml
+- uses: actions/checkout@v7
+  with:
+    fetch-depth: 0
+```
+
+</div>
 
 ## Lo que un formateador no arregla
 
@@ -286,11 +346,19 @@ La agenda de la clínica, en un repositorio de Git con dos commits: el de Marta 
 
   Hace falta Git, con tu nombre y tu correo configurados. En Windows, usa Git Bash. Deja el script fuera de `cap02`.
 
-- [ ] Mira lo que cambió Luis, y busca el número:
+- [ ] Mira los dos commits del proyecto, el de Marta y, encima, el de Luis:
+
+  ```bash
+  git log --oneline
+  ```
+
+- [ ] Mira lo que cambió Luis. `git show` enseña **solo el último commit**, que es el suyo. Busca, entre tanto cambio de espacios, el único número que ha cambiado:
 
   ```bash
   git show
   ```
+
+  Si no cabe en la pantalla, se avanza con `Espacio` y se sale con `q`. `(END)` quiere decir que has llegado al final.
 
 - [ ] Añade Spotless al `pom.xml`, con el estilo `AOSP`, y comprueba que el build falla:
 
@@ -312,7 +380,7 @@ La agenda de la clínica, en un repositorio de Git con dos commits: el de Marta 
   git blame src/main/java/dev/ejemplo/clinica/Cita.java
   ```
 
-- [ ] Crea `.git-blame-ignore-revs` con el identificador del segundo commit, haz el tercero y configura `blame.ignoreRevsFile`. Repite `git blame`: vuelve a salir Marta.
+- [ ] Crea `.git-blame-ignore-revs` con el identificador del segundo commit, haz el tercero y configura `blame.ignoreRevsFile`. Es un archivo nuevo, así que necesita `git add` antes: `git commit -a` solo recoge los que Git ya conoce. Repite `git blame`: vuelve a salir Marta.
 - [ ] Descoloca una línea, lanza `mvn verify` para ver cómo falla y arréglalo con `mvn spotless:apply`.
 - [ ] Comprueba que Maven termina con `BUILD SUCCESS` y que el programa escribe lo que se pide. Después, compara tu proyecto con la solución.
 <details class="aviso ejemplo">
@@ -484,7 +552,7 @@ No. Coloca lo que hay. Exigir las llaves es cosa de Checkstyle.
 
 ## Para la chuleta
 
-<img src="/img/cursos/linting-java/comunes/02-chuleta.svg" alt="Lo que añade el capítulo 02 a la chuleta" width="700" height="290" loading="lazy" />
+<img src="/img/cursos/linting-java/02-spotless/chuleta.svg" alt="Lo que añade el capítulo 02 a la chuleta" width="700" height="290" loading="lazy" />
 
 | Entrada | Qué hace |
 |---|---|

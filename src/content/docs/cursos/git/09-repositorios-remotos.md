@@ -69,9 +69,9 @@ git branch -a
 Las demás ramas del servidor también están, pero solo como `origin/…`. Para trabajar en una, `git switch antigua`: si no tienes una rama con ese nombre, Git la crea a partir de `origin/antigua` y las deja unidas.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo"><code>git status</code> no pregunta al servidor</p>
 
-`git status` no pregunta al servidor. «Tu rama está actualizada con 'origin/main'» quiere decir que coincide con esa nota, que puede ser de hace días. Para saber cómo está de verdad, primero `git fetch`.
+«Tu rama está actualizada con 'origin/main'» quiere decir que coincide con esa nota, que puede ser de hace días. Para saber cómo está de verdad, primero `git fetch`.
 
 </div>
 
@@ -181,7 +181,7 @@ No fuerces nunca `main` ni una rama en la que trabaja más gente. Es la regla de
 </div>
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Después de un rebase, no hagas caso a <code>git pull</code></p>
 
 Después de un rebase o de un `--amend`, `git status` dice que las ramas «han divergido» y te propone `git pull`. Si has sido tú quien ha rehecho los commits, no le hagas caso: traerías otra vez los viejos y tendrías el trabajo repetido. Lo que toca es `--force-with-lease`.
 
@@ -262,7 +262,7 @@ Es la que pusiste en el paso 1, no la de GitHub. Para escribirla una sola vez po
 </div>
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo"><code>Permission denied (publickey)</code>: GitHub no reconoce tu clave</p>
 
 `Permission denied (publickey)` quiere decir que GitHub no reconoce tu clave: no la has añadido a tu cuenta, o tiene otro nombre y SSH no la encuentra. Y no pegues nunca en ningún sitio la que **no** acaba en `.pub`.
 
@@ -308,7 +308,7 @@ GitHub sigue reconociendo esos commits como tuyos. Los que ya tenías conservan 
 Si te equivocas de dirección, no repitas `git remote add`, que daría `error: remoto origin ya existe.` Se cambia con `git remote set-url origin dirección`; sirve también para pasar de HTTPS a SSH.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Al publicar, se publica todo el historial</p>
 
 Antes de publicar, repasa el historial. Una contraseña guardada en un commit antiguo se publica también, aunque ya no esté en los archivos. Si te pasa, cámbiala: borrarla en un commit nuevo no la quita del historial.
 

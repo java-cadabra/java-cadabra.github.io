@@ -167,7 +167,7 @@ Ahora `mvn clean compile` cuenta mucho más:
 Entre corchetes van la línea y la columna. El orden no es el del archivo, así que fíjate en los números.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Sin <code>clean</code>, los avisos solo salen una vez</p>
 
 Usa `mvn clean compile`, no solo `mvn compile`. Si el código no ha cambiado, Maven no vuelve a compilar y no sale ningún aviso.
 

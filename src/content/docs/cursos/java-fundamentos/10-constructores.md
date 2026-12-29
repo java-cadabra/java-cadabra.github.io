@@ -46,7 +46,7 @@ Billete billete = new Billete("Cádiz", "Jaén");
 Se parece a un método, con dos diferencias: se llama **igual que la clase** y no tiene tipo de retorno, ni siquiera `void`.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Con <code>void</code>, ya no es un constructor</p>
 
 Si le pones `void`, compila, pero ya no es un constructor: es un método que se llama como la clase, y `new` no lo usa. El error sale lejos, al crear el objeto:
 
@@ -157,7 +157,7 @@ class BilleteGrupo extends Billete {
 Si no escribes ni `super(…)` ni `this(…)`, el compilador pone `super()`, sin argumentos, al principio.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">El <code>super()</code> invisible puede no compilar</p>
 
 Ese `super()` invisible falla si la superclase no tiene un constructor sin parámetros. El error habla del constructor de la clase padre, aunque no hayas escrito `super`:
 
@@ -209,7 +209,7 @@ En Java 21, el del examen, `this(…)` o `super(…)` tiene que ser **la primera
 </div>
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">No llames desde el constructor a métodos que se puedan sobrescribir</p>
 
 No llames desde un constructor a un método que una subclase pueda **sobrescribir**, es decir, sustituir por otro suyo con la misma firma. El constructor de la superclase va antes, y el método de la subclase vería sus campos todavía a `null` o a 0. Dar valor a los campos en el prólogo también lo evita, si no lo tienen ya en su declaración.
 

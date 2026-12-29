@@ -119,7 +119,7 @@ git branch -d hotfix/1.1.1
 ```
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">El arreglo también tiene que llegar a <code>develop</code></p>
 
 No te olvides de la segunda fusión, la de `develop`. Si falta, el fallo vuelve en la versión siguiente. Y si en ese momento hay una rama `release/…` abierta, el arreglo se fusiona en ella en lugar de en `develop`: llegará a `develop` cuando se cierre.
 

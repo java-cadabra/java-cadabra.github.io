@@ -78,7 +78,7 @@ public class Visita {
 ```
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Si cambia un campo del <code>hashCode</code>, la colección pierde el objeto</p>
 
 Si usas todos los campos y uno cambia, el `hashCode` cambia con él y las colecciones pierden el objeto. Pasaría con un `@EqualsAndHashCode` sin más en `Visita`:
 
@@ -96,7 +96,7 @@ No hay ningún error ni aviso. Se evita comparando solo por campos que no cambia
 </div>
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Con <code>BigDecimal</code>, <code>100</code> y <code>100.0</code> no son iguales</p>
 
 `BigDecimal` tiene en cuenta los decimales que se escriben: para su `equals`, `100` y `100.0` son distintos, y el `equals` generado lo usa tal cual. Se arregla con un método que sustituya al campo:
 
@@ -137,7 +137,7 @@ public class Vacuna extends Tratamiento {
 Fíjate en que el aviso sugiere `false`, que lo calla pero deja la comparación a medias. En `Vacuna` lo correcto es `true`.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo"><code>callSuper = true</code> necesita un <code>equals</code> en el padre</p>
 
 `callSuper = true` llama al `equals` del padre. Si el padre no tiene uno propio, se usa el de `Object`, que solo da por igual al **mismo objeto**: dos hijas con los mismos datos nunca serían iguales. Le pasaría a `Cliente`, de `sistema-reservas-viaje`, que extiende `AbstractAggregateRoot` de Spring Data: por eso lleva `callSuper = false`.
 

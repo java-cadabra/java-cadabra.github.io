@@ -110,7 +110,7 @@ git merge --continue
 `git commit` hace lo mismo que `git merge --continue`, y lo verás en muchos sitios.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Git no comprueba si has quitado las marcas</p>
 
 Git no mira si has quitado las marcas: `git add` acepta el archivo tal cual. Antes de preparar, busca `<<<<<<<` en el archivo, y compila o pasa los tests. Lo que se junta sin conflicto también puede romper algo.
 

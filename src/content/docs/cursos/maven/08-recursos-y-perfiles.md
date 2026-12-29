@@ -53,7 +53,7 @@ Por defecto no se filtra nada, y el programa lee `${project.version}` con todas 
 Valen los datos del proyecto (`${project.version}`, `${project.name}`), tus `<properties>` y lo que pases con `-D`.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Una variable sin valor se queda escrita tal cual</p>
 
 Si una variable no tiene valor, Maven no avisa: la deja escrita. El programa acaba conectándose a un servidor que se llama `${servidor}`.
 
@@ -137,9 +137,9 @@ Dentro de un perfil también caben dependencias, plugins y recursos.
 Lo que escribes con `-D` gana a todo, también a los perfiles. Si dos perfiles activos cambian lo mismo, gana el que está **más abajo** en el `pom.xml`, no el último de la orden.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Un perfil mal escrito no para Maven</p>
 
-Un perfil mal escrito no para Maven. Construye con los valores normales y deja un aviso entre los demás:
+Maven construye con los valores normales y deja un aviso entre los demás:
 
 ```text
 [WARNING] The requested profile "produción" could not be activated because it does not exist.

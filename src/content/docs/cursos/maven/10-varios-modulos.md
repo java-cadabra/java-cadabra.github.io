@@ -84,7 +84,7 @@ Si dos módulos se necesitan el uno al otro, no hay orden posible, y Maven se pa
 Se arregla sacando lo que comparten a un tercer módulo.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Una carpeta no es un módulo hasta que está en la lista</p>
 
 Una carpeta con su `pom.xml` no es un módulo hasta que está en la lista. Si falta, Maven no la construye. Y si otro módulo la necesita, la busca en internet:
 

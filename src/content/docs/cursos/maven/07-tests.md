@@ -29,7 +29,7 @@ En el capítulo 03 viste que `mvn package` pasa los tests. Lo hace el plugin **S
 
 Surefire busca las clases de `src/test/java` **por su nombre**:
 
-| Nombre | ¿Lo ejecuta `mvn test`? |
+| Nombre | ¿Lo ejecuta mvn test? |
 |---|---|
 | `ReservaTest` | ✅ |
 | `ReservaTests` | ✅ |
@@ -41,7 +41,7 @@ Surefire busca las clases de `src/test/java` **por su nombre**:
 Lo normal es `*Test`. Los `*IT` son otra cosa, y se ven más abajo.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Un test mal nombrado no se ejecuta, y nadie avisa</p>
 
 Un test con otro nombre **no da error**. Se compila, no se ejecuta, y Maven dice `BUILD SUCCESS`. El IDE sí lo ejecuta cuando lo lanzas a mano, y por eso cuesta verlo. Mira de vez en cuando el número de la última línea:
 
@@ -106,7 +106,7 @@ Busca las clases `*IT`, `IT*` e `*ITCase` (*integration test*). Se ejecutan desp
 ¿Por qué dos *goals*? El primero lanza los tests y **no para** aunque fallen: así da tiempo a apagar lo que se haya encendido para ellos. El segundo mira el resultado y, si algo falló, detiene Maven.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Sin <code>verify</code>, los fallos no paran el build</p>
 
 Si solo pones `integration-test`, los fallos salen en la pantalla y Maven termina bien:
 
@@ -124,7 +124,7 @@ Los informes de Failsafe están en `target/failsafe-reports`. Para elegir uno se
 
 ## Saltar tests
 
-| Orden | `*Test` | `*IT` |
+| Orden | Unitarios | De integración |
 |---|---|---|
 | `mvn verify` | ✅ | ✅ |
 | `mvn verify -DskipITs` | ✅ | — |
@@ -212,7 +212,7 @@ La línea se ha ejecutado, pero solo por uno de sus dos caminos: nadie ha probad
 ```
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Cobertura no es lo mismo que comprobado</p>
 
 La cobertura dice qué código se ha **ejecutado**, no si el resultado se ha comprobado. Un test sin ningún `assert` también suma. Sirve para encontrar lo que falta por probar; llegar al 100 % no es el objetivo.
 

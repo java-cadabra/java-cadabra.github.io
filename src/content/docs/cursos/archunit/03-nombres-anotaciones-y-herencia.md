@@ -58,7 +58,7 @@ El **nombre simple** es el de la clase, sin el paquete. Con `dev.javacadabra.cli
 | `haveNameMatching(".*Bar")` | Nombre **completo** | Una expresión regular |
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo"><code>haveNameMatching</code> compara el nombre completo</p>
 
 `haveNameMatching` compara el nombre **completo**, con el paquete delante, y tiene que coincidir entero. En `that()`, `haveNameMatching("Visita")` no encuentra la clase `Visita`, y la regla falla con `failed to check any classes`. Con `".*Visita"` sí la encuentra, pero también `EstadoVisita`. Para una sola clase, usa mejor `haveSimpleName("Visita")`.
 
@@ -88,7 +88,7 @@ Para seguir esa cadena está `areMetaAnnotatedWith`. En la clínica:
 | `areMetaAnnotatedWith(Component.class)` | 12: además, servicios, controladores, repositorios… |
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">ArchUnit no ve anotaciones como <code>@Override</code></p>
 
 Algunas anotaciones desaparecen al compilar, como `@Override`, y ArchUnit solo ve los archivos `.class`. Si usas una de ellas, la regla falla al crearse, y entonces **no se ejecuta ninguna** de las de la clase. Maven solo enseña `TestEngine with ID 'archunit' failed to discover tests`; la causa queda en un archivo `.dump`, dentro de `target/surefire-reports`:
 
@@ -136,7 +136,7 @@ classes().that().areInterfaces()
 Con `andShould()` se comprueban todas las condiciones, y si una clase incumple dos, salen dos infracciones.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Con <code>classes()</code>, para exigir las dos cosas, <code>andShould()</code></p>
 
 Con `classes()`, no confundas `andShould()` con `orShould()`. «Debe estar en `rest` **o** terminar en `Controller`» da por bueno un controlador en cualquier paquete con tal de que el nombre acabe bien. Si quieres las dos cosas, es `andShould()`.
 

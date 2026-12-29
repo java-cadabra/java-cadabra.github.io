@@ -42,7 +42,7 @@ int codigo = 'A';           // 65: cada carácter es un número
 `boolean` no está en el dibujo: no se convierte en número de ninguna manera, y un número tampoco en `boolean`.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Algunas ampliaciones pierden cifras sin avisar</p>
 
 Tres de estos pasos pueden perder cifras sin avisar: de `int` a `float`, y de `long` a `float` o a `double`. El tamaño del número se conserva, pero no todas sus cifras:
 
@@ -88,9 +88,9 @@ Un cast de números no falla nunca al ejecutarse. Si el valor no cabe, sale otro
 Entre enteros se quedan los bits de la derecha y se tiran los demás. De decimal a `int` o `long` se quitan los decimales y, si aun así no cabe, sale el valor más grande o más pequeño del tipo; `NaN` da 0. De decimal a `byte`, `short` o `char` se pasa primero por `int`.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Un cast no redondea</p>
 
-Un cast **no redondea**. Para ir al entero más cercano está `Math.round`: `Math.round(3.99)` da 4. Los empates van hacia arriba: 2.5 da 3 y -2.5 da -2. Con un `double` devuelve un `long`, así que para guardarlo en un `int` hace falta otro cast: `(int) Math.round(grados)`.
+Quita los decimales, sin más. Para ir al entero más cercano está `Math.round`: `Math.round(3.99)` da 4. Los empates van hacia arriba: 2.5 da 3 y -2.5 da -2. Con un `double` devuelve un `long`, así que para guardarlo en un `int` hace falta otro cast: `(int) Math.round(grados)`.
 
 </div>
 
@@ -125,7 +125,7 @@ Antes de operar, Java pone los dos números en el mismo tipo. Se llama **promoci
 La cuarta es la que sorprende: `byte`, `short` y `char` nunca se operan como tales.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Sumar dos <code>byte</code> da un <code>int</code></p>
 
 Sumar dos `byte` da un `int`, y no cabe en un `byte` sin cast:
 

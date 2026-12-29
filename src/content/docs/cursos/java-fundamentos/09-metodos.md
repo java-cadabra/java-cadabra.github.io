@@ -109,7 +109,7 @@ void main() {
 Si quieres que quien llama tenga un valor nuevo, haz que el método lo devuelva (`static int subir(int precio)`) y guárdalo: `precio = subir(precio);`.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Un <code>String</code> no se modifica: guarda el resultado</p>
 
 Un `String` también es un objeto, pero no se puede cambiar. `texto.toUpperCase()` no lo modifica: devuelve otro. Si no guardas el resultado, no pasa nada.
 
@@ -130,7 +130,7 @@ static int precio(String sabor) { … }
 El compilador elige por el número y el tipo de los argumentos. Ya la usas: `IO.println` acepta con argumento o sin él.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Cambiar solo el tipo que devuelve no es sobrecargar</p>
 
 El tipo que devuelve no cuenta. Dos métodos con la misma firma no compilan, aunque devuelvan cosas distintas:
 
@@ -197,7 +197,7 @@ Gana `long`, porque sale en la primera ronda. Sin él ganaría `Integer`, y sin 
 Si en la misma ronda valen varios, gana el **más concreto**: entre `int` y `long`, `int`; entre `String` y `Object` (el tipo en el que cabe cualquier objeto), `String`. Con `null` pasa igual: `envio(null)` elige el de `String`.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Si ninguna versión es más concreta, no compila</p>
 
 Si ninguno es más concreto, no compila. Pasa con `envio(1, 2)` si tienes `envio(int, long)` y `envio(long, int)`:
 
@@ -208,7 +208,7 @@ error: reference to envio is ambiguous
 </div>
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Un <code>int</code> no se convierte en <code>Long</code></p>
 
 Java no hace los dos cambios a la vez. Un `int` no llega a `Long`, porque habría que ampliarlo y después envolverlo:
 

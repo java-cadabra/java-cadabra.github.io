@@ -48,7 +48,7 @@ git restore tienda.properties
 El archivo vuelve a como estaba en lo preparado. Si no habías preparado nada, es como estaba en el último commit.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Lo que descartas con <code>git restore</code> no se recupera</p>
 
 Lo que descartas así **no se puede recuperar** con Git: nunca llegó a guardarse. Mira antes `git diff tienda.properties`. Y cuidado con `git restore .`, que descarta los de la carpeta en la que estás y todo lo que hay dentro.
 
@@ -106,14 +106,14 @@ Parece que el commit se ha editado, pero no: Git ha hecho **otro** y ha movido `
 *B se queda fuera de la rama. Git lo guarda un tiempo, y en el capítulo 13 verás cómo recuperarlo.*
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo"><code>--amend</code> se lleva todo lo que esté preparado</p>
 
 Entra **todo lo que esté preparado**, también lo que no tenga que ver. Mira `git status` antes.
 
 </div>
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">No uses <code>--amend</code> con un commit compartido</p>
 
 No uses `--amend` con un commit que ya has compartido. Los demás tienen el viejo y tú otro distinto, y los historiales dejan de encajar. Para eso está `git revert`. Compartir es subirlo a GitHub o a otro servidor, y se ve en el capítulo 09: mientras el commit solo esté en tu ordenador, no hay problema.
 
@@ -141,7 +141,7 @@ git revert --no-edit e5e84ff
 `--no-edit` acepta el mensaje que propone Git. Sin esa opción se abre el editor, para que expliques por qué lo deshaces, que casi siempre es buena idea.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Antes de un <code>revert</code>, no dejes nada a medias</p>
 
 Antes de un `revert`, haz un commit con lo que tengas a medias o descártalo. Git se niega si hay algo preparado, o si has cambiado los mismos archivos. En ese caso, el error empieza así:
 

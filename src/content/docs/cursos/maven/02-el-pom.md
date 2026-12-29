@@ -64,7 +64,7 @@ Una versión que acaba en `-SNAPSHOT` está en desarrollo y puede cambiar: `1.0.
 Con `release`, el compilador usa la sintaxis y las clases de esa versión de Java, aunque tu JDK sea más nuevo. Con Java 25 instalado puedes compilar para la 21, por ejemplo.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Sin indicar la versión, se compila para Java 8</p>
 
 Si no la pones, el plugin que compila usa **Java 8**, aunque tu JDK sea el 25. El código moderno falla. Entre varios `[WARNING]` sobre Java 8 está el error; aquí, por usar un `record`, que es de Java 16:
 
@@ -105,7 +105,7 @@ Maven no pregunta dónde está el código: lo busca en estas carpetas.
 También existe `src/test/resources`, para los archivos que solo usan los tests.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Si el código está en otra carpeta, Maven no avisa</p>
 
 Si el código está en otro sitio, `mvn compile` **no avisa**: no encuentra nada que compilar y dice que todo ha ido bien. Según el caso, escribe esto o `No sources to compile`:
 
@@ -119,7 +119,7 @@ Con `mvn package` sí hay una pista: `JAR will be empty`. Si dice `BUILD SUCCESS
 </div>
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">En <code>src/main/java</code>, solo archivos <code>.java</code></p>
 
 En `src/main/java` solo se hace caso a los `.java`. Un `.properties`, un `.sql` o una plantilla que dejes ahí no llega al JAR, y el programa no lo encuentra al ejecutarse. Su sitio es `src/main/resources`.
 

@@ -88,7 +88,7 @@ IO.println(camarote.etiqueta());   // Estrella 1
 ```
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Un objeto interno necesita uno de la clase de fuera</p>
 
 `new Barco.Camarote()` no compila si no hay un barco del que colgarlo:
 
@@ -185,7 +185,7 @@ Una anotación, una marca para el compilador: «este método cumple o sustituye 
 </div>
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">El método de la interfaz tiene que ser <code>public</code></p>
 
 Si olvidas el `public` del método, no compila: los métodos de una interfaz son `public` aunque no lo ponga, y no puedes dar menos acceso.
 

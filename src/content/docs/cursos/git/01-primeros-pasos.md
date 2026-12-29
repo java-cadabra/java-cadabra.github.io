@@ -75,7 +75,7 @@ Git guarda la configuración en archivos de texto, y hay uno para todos tus repo
 Si el mismo dato está en los dos archivos, gana el del repositorio. Así puedes usar un correo distinto en un proyecto del trabajo: dentro de él, `git config user.email "ana@empresa.example"`, sin `--global`.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Tu correo queda a la vista en cada commit</p>
 
 El nombre y el correo quedan escritos en cada commit. Si publicas el repositorio, los puede leer cualquiera. Si no quieres que se vea tu correo personal y tienes cuenta en GitHub, puedes usar el que GitHub crea para cada usuario, que acaba en `@users.noreply.github.com`. Para encontrarlo, entra en GitHub, pulsa tu foto de perfil y ve a *Settings* → *Emails* (o abre [github.com/settings/emails](https://github.com/settings/emails)). Se pone en `user.email` como cualquier otro. Si no tienes cuenta, déjalo para el capítulo 09.
 
@@ -109,7 +109,7 @@ Lo único que `git init` ha añadido es una carpeta, `.git`. Está oculta (`ls -
 *Tus archivos siguen siendo archivos normales. El historial entero vive en `.git`.*
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">No borres la carpeta <code>.git</code></p>
 
 Si borras `.git`, pierdes el historial y te quedas solo con los archivos como están ahora.
 
@@ -200,7 +200,7 @@ Git habla casi siempre el idioma de tu sistema. Si te sale en inglés, «nada pa
 </div>
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Si olvidas <code>-m</code>, se abre un editor o sale un error</p>
 
 Si olvidas `-m`, Git abre un editor para que escribas el mensaje. En muchos sistemas es Vim, un editor de terminal que se maneja con el teclado: para salir sin guardar, pulsa `Esc`, escribe `:q!` y pulsa Intro. Sin mensaje no hay commit.
 
@@ -279,7 +279,7 @@ El mismo historial, dibujado:
 *A es la tortilla (`0d42c75`) y B, el gazpacho (`062efc3`). Cada commit recuerda cuál va antes, y por eso la flecha va hacia atrás. `HEAD` y `main` están en B, como en la primera línea de `git log --oneline`.*
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">«No es un repositorio git»: mira en qué carpeta estás</p>
 
 Fuera de un repositorio, casi cualquier orden da este error:
 

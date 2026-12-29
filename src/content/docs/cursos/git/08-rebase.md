@@ -108,7 +108,7 @@ Se abre el editor con el mensaje del commit que se estaba copiando: guarda y cie
 Si usaste `git rebase main rama`, al abortar te quedas en `rama`: vuelve con `git switch`.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">En un rebase, los dos lados del conflicto se invierten</p>
 
 En un rebase, los papeles se dan la vuelta. Entre `<<<<<<< HEAD` y `=======` está lo de **`main`**, la base sobre la que se copia, y debajo, **tu commit**:
 

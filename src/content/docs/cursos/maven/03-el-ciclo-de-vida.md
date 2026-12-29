@@ -65,7 +65,7 @@ Se lee así: `surefire` es el plugin (su nombre completo es `maven-surefire-plug
 También se puede pedir una tarea suelta, con dos puntos: `mvn help:effective-pom`, del capítulo anterior, es una. Así **no** se ejecuta ninguna fase antes.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo"><code>mvn jar:jar</code> no compila ni pasa los tests</p>
 
 Por eso `mvn jar:jar` no es lo mismo que `mvn package`. Empaqueta lo que haya en `target/classes`, sin compilar ni pasar los tests.
 
@@ -109,7 +109,7 @@ Clase, método y línea; lo que se esperaba y lo que ha salido. *Failures* son c
 De las dos formas de saltárselos, usa `-DskipTests`: al menos te enteras si los tests ya no compilan.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo"><code>BUILD SUCCESS</code> no significa que haya tests</p>
 
 Sin tests también dice `BUILD SUCCESS`. La diferencia es una línea que pasa desapercibida:
 

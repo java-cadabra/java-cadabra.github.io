@@ -112,9 +112,9 @@ hint: Disable this message with "git config set --global advice.forceDeleteBranc
 *Merged* es fusionada, juntada con otra (capítulo 06). Borrar una rama solo borra el nombre; pero los commits que no estén en ninguna otra rama dejan de salir en `git log --all`.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">No puedes borrar la rama en la que estás</p>
 
-No puedes borrar la rama en la que estás. Cambia antes a otra.
+Cambia antes a otra.
 
 </div>
 

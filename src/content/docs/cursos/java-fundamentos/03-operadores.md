@@ -43,14 +43,14 @@ Con negativos, la división recorta hacia el cero y el resto lleva el signo del 
 | `7 % -2` | `1` |
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo"><code>n % 2 == 1</code> falla con los negativos</p>
 
 Para saber si un número es impar, `n % 2 == 1` falla con los negativos: `-7 % 2` es `-1`. Compara con cero: `n % 2 != 0`.
 
 </div>
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Dividir un entero entre cero compila, pero falla</p>
 
 Dividir un entero entre cero compila, pero falla al ejecutarse:
 
@@ -113,9 +113,9 @@ IO.println(a++ * a);   // 6
 `a++` vale 2 y deja `a` en 3; después, `2 * 3`. En tu código, evítalo: una línea para cada cosa.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo"><code>n = n++</code> no hace nada</p>
 
-`n = n++` no hace nada. `n++` da el valor de antes, suma 1, y la asignación vuelve a guardar el valor de antes. Escribe solo `n++`.
+`n++` da el valor de antes, suma 1, y la asignación vuelve a guardar el valor de antes. Escribe solo `n++`.
 
 </div>
 
@@ -124,9 +124,9 @@ IO.println(a++ * a);   // 6
 `==`, `!=`, `<`, `<=`, `>` y `>=` dan un `boolean`.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo"><code>=</code> asigna y <code>==</code> compara</p>
 
-`=` asigna y `==` compara. En la condición de un `if` (lo que decide si se hace algo), con números el compilador te avisa si te equivocas:
+En la condición de un `if` (lo que decide si se hace algo), con números el compilador te avisa si te equivocas:
 
 ```text
 error: incompatible types: int cannot be converted to boolean
@@ -137,7 +137,7 @@ Con `boolean` no avisa: `if (abierto = true)` compila, cambia `abierto` y se cum
 </div>
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo"><code>==</code> no compara el contenido de los objetos</p>
 
 Con objetos, `==` pregunta si son **el mismo objeto**, no si contienen lo mismo:
 
@@ -174,7 +174,7 @@ matricula != null && !matricula.isEmpty()   // isEmpty(): ¿está vacío el text
 Si `matricula` es `null`, la primera parte es falsa y no se llega a llamar a `isEmpty()`. El orden importa: la pregunta que protege va delante.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo"><code>&amp;</code> y <code>|</code> miran siempre los dos lados</p>
 
 `&` y `|` también valen con `boolean`, pero **miran siempre los dos lados**. Con `matricula != null & !matricula.isEmpty()` y sin matrícula:
 
@@ -245,7 +245,7 @@ boolean enchufe = (plaza & ELECTRICA) != 0;    // false
 `|` enciende un bit sin tocar los demás. `&` mira si está encendido.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Con <code>&amp;</code>, los paréntesis son obligatorios</p>
 
 Los paréntesis de `(plaza & ELECTRICA) != 0` son obligatorios, porque `!=` va antes que `&`. Sin ellos:
 

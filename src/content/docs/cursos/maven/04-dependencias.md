@@ -86,7 +86,7 @@ No todas las bibliotecas hacen falta siempre. JUnit, por ejemplo, solo hace falt
 Un truco para elegir: mira **quién la importa**. Si es `src/main/java`, `compile`. Si solo es `src/test/java`, `test`. Si no es nadie, `runtime`.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Con <code>test</code>, tu código no puede usarla</p>
 
 Si pones `test` a algo que usa tu código, no compila, y el mensaje es el mismo que si no estuviera:
 
@@ -120,7 +120,7 @@ JUnit necesita otras, y Maven las trae solo. Se llaman **transitivas**. Al final
 ```
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Si la versión existe y no la encuentra, usa <code>-U</code></p>
 
 Maven **recuerda** que no la encontró. La segunda vez el mensaje es otro, `This failure was cached in the local repository`, y no vuelve a buscarla hasta pasado un tiempo. Si la versión sí existe, porque la acaban de publicar, oblígalo con `-U`: `mvn -U compile`. Los fallos de conexión no los recuerda: basta con repetir la orden.
 

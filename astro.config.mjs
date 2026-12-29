@@ -11,7 +11,11 @@ export default defineConfig({
   site: "https://java-cadabra.github.io",
   trailingSlash: "always",
   // La portada en español estuvo en /es/ hasta que la web incluyó los cursos y el blog.
-  redirects: { "/es/": "/" },
+  redirects: {
+    "/es/": "/",
+    // El capítulo se publicó con otro nombre el 2026-12-28.
+    "/cursos/linting-java/02-formato-sin-discusiones/": "/cursos/linting-java/02-spotless/",
+  },
   integrations: [
     starlight({
       title: "JavaCadabra",

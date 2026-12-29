@@ -115,7 +115,7 @@ Hay dos formas, según lo que sea más corto:
 La segunda es más segura para datos delicados: si mañana añades un campo, no se imprime hasta que lo marques.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo"><code>@ToString</code> puede llevar datos personales a los logs</p>
 
 `toString()` acaba en los logs. Si `Mascota` lleva un `@ToString` sin más, escribe también a su propietario, con teléfono y correo:
 
@@ -128,7 +128,7 @@ Al cambiar un `toString()` escrito a mano por `@ToString`, compara lo que imprim
 </div>
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Dos <code>@ToString</code> que se apuntan acaban en <code>StackOverflowError</code></p>
 
 Si dos objetos se apuntan el uno al otro y los dos llevan `@ToString`, cada uno imprime al otro sin fin y acaba en `StackOverflowError`. Se arregla con `@ToString.Exclude` en uno de los dos lados. Es típico en las entidades de JPA con relaciones en los dos sentidos.
 
@@ -148,7 +148,7 @@ No escribas código que lea el texto de un `toString()` generado: el formato pue
 Lombok **no pisa lo que has escrito**. Si ya hay un método con ese nombre y el mismo número de parámetros, se queda el tuyo. Así puedes poner `@Getter` en la clase y escribir a mano solo el getter especial.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Si el método ya existe, Lombok no lo genera</p>
 
 Con la anotación en la clase, Lombok se salta ese getter en silencio. Con `@ToString`, o con `@Getter` en el propio campo, te avisa al compilar:
 

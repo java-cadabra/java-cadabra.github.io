@@ -201,7 +201,7 @@ De paso borra los objetos a los que ya no llega ningún nombre, ni rama, ni etiq
 </div>
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Borrar un archivo enorme no libera el sitio</p>
 
 Un archivo enorme guardado por error sigue ocupando sitio aunque lo borres en el commit siguiente: el commit antiguo lo necesita. Si aún no lo has compartido, quítalo de ese commit (capítulo 13). Si ya lo has subido, hay que reescribir el historial de todos: es otra razón para tener bien el `.gitignore` desde el principio.
 

@@ -131,7 +131,7 @@ Ya está actualizado.
 ```
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Antes de fusionar, guarda todo en un commit</p>
 
 Fusiona con todo guardado en un commit. Git se niega si tienes cambios sin commit en archivos que la fusión tiene que cambiar y, cuando hace falta un commit de fusión, también si tienes cualquier cosa preparada con `git add`. El error dice que los cambios locales «serían sobrescritos al fusionar», como en el capítulo 04. Haz antes un commit o descártalos.
 

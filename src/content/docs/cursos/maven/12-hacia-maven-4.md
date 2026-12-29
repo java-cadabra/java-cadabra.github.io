@@ -128,9 +128,9 @@ Maven 4 trae una herramienta que revisa el proyecto, `mvnup`. El *wrapper* la de
 | `mvnup apply` | Lo cambia |
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo"><code>mvnup check</code> no lo ve todo</p>
 
-No lo ve todo. En un proyecto con `${pom.version}`, que no se puede construir, `mvnup check` termina con `No POMs required modifications`. La prueba de verdad es `./mvnw clean verify`.
+En un proyecto con `${pom.version}`, que no se puede construir, `mvnup check` termina con `No POMs required modifications`. La prueba de verdad es `./mvnw clean verify`.
 
 </div>
 
@@ -176,7 +176,7 @@ Y un módulo entero:
 - Entre subproyectos no hace falta la versión.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Con el modelo 4.1.0, Maven 3 ya no sirve</p>
 
 Maven 3 no puede construir ese proyecto: `'modelVersion' of '4.1.0' is newer than the versions supported by this version of Maven`. Antes de cambiarlo, comprueba que tu IDE, tu CI y todo el equipo usan Maven 4.
 

@@ -84,7 +84,7 @@ for (int i = 0, j = 10; i < j; i += 3, j -= 3) {
 ```
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Un <code>;</code> tras los paréntesis deja el bucle vacío</p>
 
 Un `;` detrás de los paréntesis deja el bucle vacío, y el bloque se ejecuta una sola vez, al final:
 
@@ -99,7 +99,7 @@ IO.println(vueltas);   // 1, no 3
 </div>
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">No cuentes vueltas con <code>double</code></p>
 
 No cuentes con `double`. `for (double x = 0; x < 1; x += 0.1)` da **11** vueltas, no 10: como 0.1 no es exacto, la suma se queda un pelo por debajo de 1. Cuenta con `int` y divide dentro.
 
@@ -159,7 +159,7 @@ for (int i = 1; i <= 5; i++) {
 En un `for`, después de un `continue` se ejecuta el paso (`i++`). En un `while` no hay paso.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Un <code>continue</code> puede dejar el <code>while</code> sin fin</p>
 
 En un `while`, un `continue` puede saltarse la línea que hace avanzar el bucle, y no termina nunca:
 
@@ -176,7 +176,7 @@ while (i <= 5) {
 </div>
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Dentro de un <code>switch</code>, <code>break</code> no sale del bucle</p>
 
 Dentro de un `switch`, `break` termina el `switch`, no el bucle que lo rodea. `continue` sí actúa sobre el bucle.
 

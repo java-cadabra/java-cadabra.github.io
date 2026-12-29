@@ -50,9 +50,9 @@ import java.util.*;           // todas las de java.util
 `import` no copia ni carga nada: solo te deja escribir el nombre corto. Si se te olvida, sale `cannot find symbol`.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">El asterisco no entra en otros paquetes</p>
 
-El asterisco no entra en otros paquetes: `import java.util.*;` no trae `java.util.concurrent`.
+`import java.util.*;` no trae `java.util.concurrent`.
 
 </div>
 

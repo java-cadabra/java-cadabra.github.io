@@ -91,7 +91,7 @@ Con `new Planta(); new Planta();`:
 Lo `static` sale una sola vez, aunque haya dos objetos.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Un campo no puede leer otro escrito más abajo</p>
 
 El orden importa. El valor inicial de un campo no puede leer por su nombre otro que está escrito más abajo:
 
@@ -143,14 +143,14 @@ No al arrancar el programa, sino la primera vez que hace falta: al crear un obje
 - Leer una **constante** `static final` de tipo primitivo o `String` con un valor fijo, como `static final int MAX = 5;`. El compilador copia el 5 donde la usas.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Si cambias una constante, recompila quien la usa</p>
 
 Por esa copia, si cambias el valor de una constante hay que volver a compilar también las clases que la usan. Las ya compiladas siguen con el valor antiguo.
 
 </div>
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Un fallo en la parte <code>static</code> deja la clase inservible</p>
 
 Si algo falla al preparar la parte `static`, la clase queda inservible. Si salta una excepción, la primera vez sale `ExceptionInInitializerError`, con todo el detalle; las siguientes, otro error que como mucho resume la causa:
 
@@ -182,7 +182,7 @@ b = null;                  // la 2 ya se puede recoger
 Lo que cuenta son los **objetos**, no las variables. En las preguntas del examen, dibuja cada `new` y borra las flechas una a una.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Dos objetos que se apuntan también se recogen</p>
 
 Dos objetos que se apuntan entre ellos, pero a los que ya no llega nadie desde fuera, también se pueden recoger. Java no cuenta referencias: mira si se llega.
 

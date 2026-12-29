@@ -98,7 +98,7 @@ IO.println(a == c);        // false
 `==` entre objetos pregunta si son **el mismo**, no si se parecen. Con tus clases, `a.equals(c)` da lo mismo que `==` mientras no digas otra cosa. En `String` sí está hecho, y por eso los textos se comparan con `equals`.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Usar una referencia <code>null</code> hace fallar el programa</p>
 
 Una referencia puede ser `null`: no hay ningún objeto. Si le pides algo, el programa falla, y el mensaje te dice qué era `null`:
 
@@ -130,7 +130,7 @@ void cambiarDestellos(int destellos) {
 ```
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Sin <code>this</code>, el campo no cambia</p>
 
 Sin `this`, `destellos = destellos;` asigna el parámetro a sí mismo. Compila, y el campo no cambia.
 
@@ -191,7 +191,7 @@ error: non-static variable nombre cannot be referenced from a static context
 Para usar lo de instancia hace falta un objeto. Es lo que hace `construir` con `faro.nombre`. Este error sale mucho al empezar, porque el `main` clásico es `static`.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">No uses lo <code>static</code> desde un objeto</p>
 
 Java también te deja llegar a lo `static` desde un objeto: `hercules.construidos`. No lo hagas, porque parece un dato de ese faro. Al examen le gusta con `null`:
 

@@ -93,9 +93,9 @@ String peticion = tiempo.record(() -> laboratorio.solicitarAnalitica(id));
 Si el bloque devuelve algo, `record` lo devuelve. Para un bloque que lanza excepciones comprobadas está `recordCallable`, que declara `throws Exception`. Todas cronometran también cuando el bloque lanza una excepción.
 
 <div class="aviso ojo">
-<p class="aviso-titulo">Ojo</p>
+<p class="aviso-titulo">Para medir tiempo, siempre <code>Timer</code></p>
 
-Para medir tiempo, siempre `Timer`. Micrometer tiene también `DistributionSummary`, para distribuciones de otras cosas (tamaños, importes), pero no sabe de unidades de tiempo.
+Micrometer tiene también `DistributionSummary`, para distribuciones de otras cosas (tamaños, importes), pero no sabe de unidades de tiempo.
 
 </div>
 
