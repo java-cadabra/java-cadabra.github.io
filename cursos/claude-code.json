@@ -3,10 +3,23 @@
   "tema": "Claude Code",
   "itinerario": "ia",
   "descripcion": "Aprende a usar Claude Code desde cero: la primera sesión, los permisos, la memoria, las skills, los hooks y la automatización.",
-  "presentacion": "Un curso práctico de **Claude Code** para quien empieza, con texto y ejemplos propios, contrastado con la [documentación oficial](https://code.claude.com/docs). Solo hace falta saber moverse por una terminal, una idea básica de Git y una cuenta de Claude de pago. Cada capítulo explica un tema, propone una práctica con su solución y termina con preguntas de repaso.\n\nAquí se aprende a **usar** cada pieza: skills, hooks, MCP, plugins. A hacerlas bien se dedicarán otros dos cursos.\n\nClaude Code cambia cada semana: cada capítulo dice con qué versión se probó. De momento están los ocho primeros de los 14, en borrador. Lo que se ve en ellos se recoge en la [chuleta](/cursos/claude-code/chuleta/).",
+  "presentacion": "Un curso práctico de **Claude Code** para quien empieza, con texto y ejemplos propios, contrastado con la [documentación oficial](https://code.claude.com/docs). Solo hace falta saber moverse por una terminal, una idea básica de Git y una cuenta de Claude de pago. Cada capítulo explica un tema, propone una práctica con su solución y termina con preguntas de repaso.\n\nAquí se aprende a **usar** cada pieza: skills, hooks, MCP, plugins. A hacerlas bien se dedicarán otros dos cursos.\n\nClaude Code cambia cada semana: cada capítulo dice con qué versión se probó. Están los 14 capítulos, en borrador. Lo que se ve en ellos se recoge en la [chuleta](/cursos/claude-code/chuleta/).",
   "borradores": true,
   "correccion": null,
-  "cambios": {},
+  "cambios": {
+    "12": [
+      [
+        "Eso es del curso [Claude Code avanzado](../../claude-code-avanzado/tutorial/index.md).",
+        "Eso es del curso Claude Code avanzado, que todavía no está en la web."
+      ]
+    ],
+    "14": [
+      [
+        "Para hacer bien estas piezas, sigue con [Claude Code avanzado](../../claude-code-avanzado/tutorial/index.md).",
+        "Para hacer bien estas piezas habrá otro curso, Claude Code avanzado, que todavía no está en la web."
+      ]
+    ]
+  },
   "cambios_svg": [
     [
       ">ACTUALIZAR<",

@@ -37,3 +37,27 @@ Todavía no hay capítulos revisados: aquí está la sintaxis de cada capítulo 
 ### [08 · Configuración](/cursos/claude-code/08-configuracion/)
 
 <img src="/img/cursos/claude-code/comunes/08-chuleta.svg" alt="Chuleta del capítulo 08" width="853" height="380" loading="lazy" />
+
+### [09 · Skills](/cursos/claude-code/09-skills/)
+
+<img src="/img/cursos/claude-code/comunes/09-chuleta.svg" alt="Chuleta del capítulo 09" width="853" height="353" loading="lazy" />
+
+### [10 · Subagentes y trabajo en paralelo](/cursos/claude-code/10-subagentes-y-trabajo-en-paralelo/)
+
+<img src="/img/cursos/claude-code/comunes/10-chuleta.svg" alt="Chuleta del capítulo 10" width="853" height="353" loading="lazy" />
+
+### [11 · MCP](/cursos/claude-code/11-mcp/)
+
+<img src="/img/cursos/claude-code/comunes/11-chuleta.svg" alt="Chuleta del capítulo 11" width="853" height="353" loading="lazy" />
+
+### [12 · Hooks](/cursos/claude-code/12-hooks/)
+
+<img src="/img/cursos/claude-code/comunes/12-chuleta.svg" alt="Chuleta del capítulo 12" width="853" height="353" loading="lazy" />
+
+### [13 · Plugins](/cursos/claude-code/13-plugins/)
+
+<img src="/img/cursos/claude-code/comunes/13-chuleta.svg" alt="Chuleta del capítulo 13" width="853" height="353" loading="lazy" />
+
+### [14 · Automatización e integraciones](/cursos/claude-code/14-automatizacion-e-integraciones/)
+
+<img src="/img/cursos/claude-code/comunes/14-chuleta.svg" alt="Chuleta del capítulo 14" width="853" height="326" loading="lazy" />

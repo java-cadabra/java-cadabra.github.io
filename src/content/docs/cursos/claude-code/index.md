@@ -8,7 +8,7 @@ Un curso práctico de **Claude Code** para quien empieza, con texto y ejemplos p
 
 Aquí se aprende a **usar** cada pieza: skills, hooks, MCP, plugins. A hacerlas bien se dedicarán otros dos cursos.
 
-Claude Code cambia cada semana: cada capítulo dice con qué versión se probó. De momento están los ocho primeros de los 14, en borrador. Lo que se ve en ellos se recoge en la [chuleta](/cursos/claude-code/chuleta/).
+Claude Code cambia cada semana: cada capítulo dice con qué versión se probó. Están los 14 capítulos, en borrador. Lo que se ve en ellos se recoge en la [chuleta](/cursos/claude-code/chuleta/).
 
 ## Parte 1 · Lo de cada día
 
@@ -32,16 +32,16 @@ Claude Code cambia cada semana: cada capítulo dice con qué versión se probó.
 
 | N.º | Capítulo | Qué se aprende |
 |---|---|---|
-| 09 | Skills <span class="chip chip-proximamente">próximamente</span> | usar skills y escribir la primera |
-| 10 | Subagentes y trabajo en paralelo <span class="chip chip-proximamente">próximamente</span> | delegar tareas y usar *worktrees* |
-| 11 | MCP <span class="chip chip-proximamente">próximamente</span> | conectar herramientas externas |
-| 12 | Hooks <span class="chip chip-proximamente">próximamente</span> | automatizar acciones en momentos fijos |
-| 13 | Plugins <span class="chip chip-proximamente">próximamente</span> | instalar y crear paquetes de extensiones |
-| 14 | Automatización e integraciones <span class="chip chip-proximamente">próximamente</span> | `claude -p`, GitHub Actions e IntelliJ |
+| 09 | [Skills](/cursos/claude-code/09-skills/) <span class="chip chip-borrador">borrador</span> | usar skills y escribir la primera |
+| 10 | [Subagentes y trabajo en paralelo](/cursos/claude-code/10-subagentes-y-trabajo-en-paralelo/) <span class="chip chip-borrador">borrador</span> | delegar tareas y usar *worktrees* |
+| 11 | [MCP](/cursos/claude-code/11-mcp/) <span class="chip chip-borrador">borrador</span> | conectar herramientas externas |
+| 12 | [Hooks](/cursos/claude-code/12-hooks/) <span class="chip chip-borrador">borrador</span> | automatizar acciones en momentos fijos |
+| 13 | [Plugins](/cursos/claude-code/13-plugins/) <span class="chip chip-borrador">borrador</span> | instalar y crear paquetes de extensiones |
+| 14 | [Automatización e integraciones](/cursos/claude-code/14-automatizacion-e-integraciones/) <span class="chip chip-borrador">borrador</span> | `claude -p`, GitHub Actions e IntelliJ |
 
 ## Tu premio al terminar
 
-Al terminar el curso te llevas su chuleta completa: 16 tarjetas con la sintaxis de cada capítulo (En la terminal, En la sesión, Prefijos y teclas, Por dentro, Permisos, Sesiones, Contexto y coste, Claude.md y memoria, Flujos, Configuración, Skills, Subagentes, Mcp, Hooks, Plugins, Automatizar). Ya hay 10 de 16 abiertas; las que llevan candado se abren al publicarse su capítulo. Lo visto hasta ahora, en tablas, está en la [chuleta](/cursos/claude-code/chuleta/).
+Al terminar el curso te llevas su chuleta completa: 16 tarjetas con la sintaxis de cada capítulo (En la terminal, En la sesión, Prefijos y teclas, Por dentro, Permisos, Sesiones, Contexto y coste, Claude.md y memoria, Flujos, Configuración, Skills, Subagentes, Mcp, Hooks, Plugins, Automatizar). Ya están todas abiertas. Lo visto hasta ahora, en tablas, está en la [chuleta](/cursos/claude-code/chuleta/).
 
 <div class="premio-hojas not-content"><a class="ampliar" href="/img/cursos/claude-code/premio/premio.svg"><img src="/img/cursos/claude-code/premio/premio.svg" alt="Chuleta completa de Claude Code, hoja 1" width="853" height="1080" loading="lazy" /></a><a class="ampliar" href="/img/cursos/claude-code/premio/premio-2.svg"><img src="/img/cursos/claude-code/premio/premio-2.svg" alt="Chuleta completa de Claude Code, hoja 2" width="853" height="1080" loading="lazy" /></a><a class="ampliar" href="/img/cursos/claude-code/premio/premio-3.svg"><img src="/img/cursos/claude-code/premio/premio-3.svg" alt="Chuleta completa de Claude Code, hoja 3" width="853" height="1080" loading="lazy" /></a></div>
 
