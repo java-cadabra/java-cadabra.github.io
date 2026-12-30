@@ -2,11 +2,38 @@
   "titulo": "Tutorial de JUnit",
   "tema": "JUnit",
   "itinerario": "testing",
-  "descripcion": "Aprende a escribir tests en Java con JUnit 6, desde el primer test hasta los parametrizados, repetidos y dinámicos, sobre una aplicación real.",
-  "presentacion": "Un curso práctico de **JUnit 6.1.3**, escrito a partir de su [guía oficial](https://docs.junit.org/6.1.3/). Cada capítulo explica un tema, propone una práctica con su solución y termina con preguntas de repaso.\n\nLas prácticas se hacen sobre [clinica-veterinaria](https://github.com/vicente-priego-aviles/clinica-veterinaria-tutoriales): una aplicación pequeña de Spring Boot con arquitectura hexagonal y pocos tests. En cada capítulo escribes algunos de los que faltan. Para hacerlas, clona el repositorio y crea tu rama desde la etiqueta `base-1`: `git switch -c tutorial/junit base-1`.\n\nLos capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador» aún no están revisados. Lo que se ve en ellos se recoge en la [chuleta](/cursos/junit/chuleta/).",
+  "descripcion": "Aprende a escribir tests en Java con JUnit 6, desde el primer test hasta las extensiones, Spring Boot y la ejecución en paralelo, sobre una aplicación real.",
+  "presentacion": "Un curso práctico de **JUnit 6.1.3**, escrito a partir de su [guía oficial](https://docs.junit.org/6.1.3/). Cada capítulo explica un tema, propone una práctica con su solución y termina con preguntas de repaso.\n\nLas prácticas se hacen sobre [clinica-veterinaria](https://github.com/vicente-priego-aviles/clinica-veterinaria-tutoriales): una aplicación pequeña de Spring Boot con arquitectura hexagonal y pocos tests. En cada capítulo escribes algunos de los que faltan. Para hacerlas, clona el repositorio y crea tu rama desde la etiqueta `base-1`: `git switch -c tutorial/junit base-1`.\n\nEl capítulo 11 cambia de proyecto: escribes los primeros tests del dominio de [sistema-reservas-viaje](https://github.com/java-cadabra/sistema-reservas-viaje), y descubren dos errores.\n\nEl curso está completo, y los capítulos que llevan la etiqueta «Borrador» aún no están revisados. Lo que se ve en ellos se recoge en la [chuleta](/cursos/junit/chuleta/).",
   "borradores": true,
-  "correccion": "Ejecuta `./mvnw test`: tus tests tienen que estar en verde. Un test en verde no demuestra que compruebe algo: rompe a propósito lo que mira cada uno (un nombre que sale en mayúsculas, una fecha equivocada…), comprueba que falla y deshaz el cambio. Después, compara con la solución.",
+  "correccion": {
+    "10": "Ejecuta `./mvnw test`: tus tests tienen que estar en verde. Un test en verde no demuestra que compruebe algo: rompe a propósito lo que mira cada uno (un nombre que sale en mayúsculas, una fecha equivocada…), comprueba que falla y deshaz el cambio. Después, compara con la solución.",
+    "11": "Demuestra que tus tests detectan los errores: guarda tu arreglo con `git stash push -- servicio-reservas/src/main`, lanza los tests y comprueba que fallan dos. Recupéralo con `git stash pop` y compara con la solución.",
+    "12": "Quita un momento el `@ResourceLock` y lanza la clase varias veces: tiene que volver a fallar alguna. Ponlo otra vez y compara con la solución.",
+    "01": "Ejecuta `./mvnw test`: tus tests tienen que estar en verde. Un test en verde no demuestra que compruebe algo: rompe a propósito lo que mira cada uno (un nombre que sale en mayúsculas, una fecha equivocada…), comprueba que falla y deshaz el cambio. Después, compara con la solución.",
+    "02": "Ejecuta `./mvnw test`: tus tests tienen que estar en verde. Un test en verde no demuestra que compruebe algo: rompe a propósito lo que mira cada uno (un nombre que sale en mayúsculas, una fecha equivocada…), comprueba que falla y deshaz el cambio. Después, compara con la solución.",
+    "03": "Ejecuta `./mvnw test`: tus tests tienen que estar en verde. Un test en verde no demuestra que compruebe algo: rompe a propósito lo que mira cada uno (un nombre que sale en mayúsculas, una fecha equivocada…), comprueba que falla y deshaz el cambio. Después, compara con la solución.",
+    "04": "Ejecuta `./mvnw test`: tus tests tienen que estar en verde. Un test en verde no demuestra que compruebe algo: rompe a propósito lo que mira cada uno (un nombre que sale en mayúsculas, una fecha equivocada…), comprueba que falla y deshaz el cambio. Después, compara con la solución.",
+    "05": "Ejecuta `./mvnw test`: tus tests tienen que estar en verde. Un test en verde no demuestra que compruebe algo: rompe a propósito lo que mira cada uno (un nombre que sale en mayúsculas, una fecha equivocada…), comprueba que falla y deshaz el cambio. Después, compara con la solución.",
+    "06": "Ejecuta `./mvnw test`: tus tests tienen que estar en verde. Un test en verde no demuestra que compruebe algo: rompe a propósito lo que mira cada uno (un nombre que sale en mayúsculas, una fecha equivocada…), comprueba que falla y deshaz el cambio. Después, compara con la solución.",
+    "07": "Comprueba que se omiten tres tests y por qué: el motivo de cada uno está en los archivos `.xml` de `target/surefire-reports` (busca `skipped`). Quita un momento el `@Disabled`: el test tiene que fallar. Vuelve a ponerlo y compara con la solución.",
+    "08": "Comprueba que `MascotaRepositorioEnMemoriaTest` pasa con varios órdenes: lánzala con `-Djunit.jupiter.execution.order.random.seed=1`, y después con 2, 3, 4, 5 y 6. Por último, compara con la solución.",
+    "09": "Ejecuta `./mvnw test`: tus tests tienen que estar en verde. Un test en verde no demuestra que compruebe algo: rompe a propósito lo que mira cada uno (un nombre que sale en mayúsculas, una fecha equivocada…), comprueba que falla y deshaz el cambio. Después, compara con la solución."
+  },
   "cambios": {
+    "11": [
+      [
+        "Trabaja en una carpeta aparte, con su propia rama, para no mezclarlo con lo que tengas a medias. Se parte",
+        "Clónalo y crea tu rama. Se parte"
+      ],
+      [
+        "```bash\ngit -C ~/IdeaProjects/sistema-reservas-viaje worktree add -b tutorial/junit ~/Proyectos/sistema-reservas-viaje-junit c679e53\n```\n\n> [!info] ¿No tienes el proyecto?\n> Es público. Clónalo antes en esa carpeta: `git clone https://github.com/java-cadabra/sistema-reservas-viaje.git ~/IdeaProjects/sistema-reservas-viaje`.\n\n",
+        "```bash\ngit clone https://github.com/java-cadabra/sistema-reservas-viaje.git\n```\n\n```bash\ncd sistema-reservas-viaje\n```\n\n```bash\ngit switch -c tutorial/junit c679e53\n```\n\n"
+      ],
+      [
+        "- [ ] Entra en `~/Proyectos/sistema-reservas-viaje-junit` y lanza",
+        "- [ ] Lanza"
+      ]
+    ],
     "01": [
       [
         "Abre `~/Proyectos/clinica-veterinaria-junit`. Ya está en la rama `tutorial/junit`.",
@@ -32,5 +59,5 @@
       "java-cadabra.github.io/cursos/junit"
     ]
   ],
-  "licencia": "Este curso adapta la [guía oficial de JUnit](https://docs.junit.org/6.1.3/), con su [licencia EPL-2.0](/licencias/junit.txt); el código fuente de este curso está en el [repositorio de la web](https://github.com/java-cadabra/java-cadabra.github.io). No es un curso oficial ni tiene relación con el proyecto JUnit. El [logo de JUnit](https://junit.org/logo/) es del equipo de JUnit, con licencia [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)."
+  "licencia": "Este curso adapta la [guía oficial de JUnit](https://docs.junit.org/6.1.3/), con su [licencia EPL-2.0](/licencias/junit.txt); el código fuente de este curso está en el [repositorio de la web](https://github.com/java-cadabra/java-cadabra.github.io). El capítulo 10 se apoya también en la [documentación de Spring Boot](https://docs.spring.io/spring-boot/reference/testing/), con licencia [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0). No es un curso oficial ni tiene relación con el proyecto JUnit. El [logo de JUnit](https://junit.org/logo/) es del equipo de JUnit, con licencia [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)."
 }

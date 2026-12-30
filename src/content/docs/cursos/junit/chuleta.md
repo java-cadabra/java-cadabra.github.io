@@ -29,3 +29,25 @@ Todavía no hay capítulos revisados: aquí está la sintaxis de cada capítulo 
 ### [06 · Repetidos y dinámicos](/cursos/junit/06-repetidos-y-dinamicos/)
 
 <img src="/img/cursos/junit/comunes/06-chuleta.svg" alt="Chuleta del capítulo 06" width="853" height="326" loading="lazy" />
+
+### [07 · Cuándo se ejecuta un test](/cursos/junit/07-cuando-se-ejecuta-un-test/)
+
+<img src="/img/cursos/junit/comunes/07-chuleta.svg" alt="Chuleta del capítulo 07" width="853" height="326" loading="lazy" />
+
+### [08 · Etiquetas, orden y timeouts](/cursos/junit/08-etiquetas-orden-y-timeouts/)
+
+<img src="/img/cursos/junit/comunes/08-chuleta.svg" alt="Chuleta del capítulo 08" width="853" height="353" loading="lazy" />
+
+### [09 · Extensiones](/cursos/junit/09-extensiones/)
+
+<img src="/img/cursos/junit/comunes/09-chuleta.svg" alt="Chuleta del capítulo 09" width="853" height="353" loading="lazy" />
+
+### [10 · JUnit con Spring Boot](/cursos/junit/10-junit-con-spring-boot/)
+
+<img src="/img/cursos/junit/comunes/10-chuleta.svg" alt="Chuleta del capítulo 10" width="853" height="326" loading="lazy" />
+
+### [11 · Llevarlo a sistema-reservas-viaje](/cursos/junit/11-llevarlo-a-sistema-reservas-viaje/)
+
+### [12 · Ejecución en paralelo](/cursos/junit/12-ejecucion-en-paralelo/)
+
+<img src="/img/cursos/junit/comunes/12-chuleta.svg" alt="Chuleta del capítulo 12" width="853" height="326" loading="lazy" />
