@@ -252,6 +252,40 @@ Se arregla subiendo los dos archivos al repositorio. `node_modules` no se sube.
 
 </div>
 
+### Lo que `--max-warnings 0` no ve
+
+Tres fallos que ya conoces no cuentan como error ni como aviso. LikeC4 los escribe en la terminal, pero termina con `✓ Valid` y código 0 (observado con la 1.61.1 y la 1.62.0):
+
+| Mensaje | Qué falta en la web | Capítulo |
+|---|---|---|
+| `Failed to register config file` | toda la configuración | [11](/cursos/likec4/11-configuracion-y-proyectos/) |
+| `Cannot place deployment group` | la vista de despliegue | [10](/cursos/likec4/10-despliegue/) |
+| `Sequence view does not support nested actors` | un paso de la secuencia | [09](/cursos/likec4/09-vistas-dinamicas/) |
+
+Para que el workflow los detecte, el paso de validar guarda lo que escribe LikeC4 y busca esos textos:
+
+```yaml
+      - name: Validar el modelo
+        run: |
+          set -o pipefail
+          npx likec4 validate --max-warnings 0 2>&1 | tee validar.log
+          if grep -E "Failed to register|Cannot place deployment group|does not support nested actors" validar.log; then
+            exit 1
+          fi
+```
+
+- **`run: |`** permite escribir varias órdenes, una por línea.
+- **`tee`** enseña la salida y además la guarda en `validar.log`. Con `2>&1` se guardan también los errores.
+- **`set -o pipefail`** hace falta por el `|`: sin él, el resultado sería el de `tee`, que siempre va bien, y un modelo con errores pasaría.
+- **`grep -E`** busca cualquiera de los tres textos. Si encuentra uno, lo enseña, y `exit 1` pone el paso en rojo.
+
+<div class="aviso ojo">
+<p class="aviso-titulo">Los textos pueden cambiar con otra versión</p>
+
+Son mensajes de LikeC4, no algo que la guía prometa mantener. Al subir de versión, comprueba que siguen igual. Y en tu equipo, `npm run validar` no busca nada: lee lo que escribe aunque termine en `✓ Valid`.
+
+</div>
+
 ### Publicar
 
 El segundo job lleva tres datos antes de sus pasos:
@@ -353,6 +387,7 @@ Parte de lo que dejaste en los capítulos anteriores: el modelo y `package.json`
 - [ ] Añade los pasos que descargan el código e instalan Node.js 22, con `actions/checkout@v7` y `actions/setup-node@v7`.
 - [ ] Añade un paso con `npm ci`.
 - [ ] Añade el que valida el modelo y falla también con los avisos.
+- [ ] Haz que ese mismo paso falle con los tres mensajes que `--max-warnings 0` no ve.
 
 ### El job `publicar`
 
@@ -403,7 +438,13 @@ jobs:
         with:
           node-version: 22
       - run: npm ci
-      - run: npx likec4 validate --max-warnings 0
+      - name: Validar el modelo
+        run: |
+          set -o pipefail
+          npx likec4 validate --max-warnings 0 2>&1 | tee validar.log
+          if grep -E "Failed to register|Cannot place deployment group|does not support nested actors" validar.log; then
+            exit 1
+          fi
 
   publicar:
     needs: validar
@@ -468,6 +509,13 @@ La ruta base. En las herramientas del navegador verás que los archivos de `/ass
 <summary>¿Por qué el workflow valida antes de publicar, si <code>build</code> ya lee el modelo?</summary>
 
 Porque `build` enseña los errores, pero no falla: crea la web igual. `validate` sí falla, y con `needs: validar` no se llega a publicar.
+
+</details>
+
+<details class="aviso pregunta">
+<summary>El workflow sale en verde, pero en la web falta una vista de despliegue. ¿Cómo puede ser?</summary>
+
+Hay un grupo con piezas de nodos distintos. LikeC4 quita la vista, lo escribe en la terminal y termina con `✓ Valid`, también con `--max-warnings 0`. Por eso el workflow busca ese mensaje en la salida.
 
 </details>
 
