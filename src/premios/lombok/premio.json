@@ -1,12 +1,18 @@
 {
   "tarjetas": 12,
-  "abiertas": 4,
+  "abiertas": 12,
   "imagenes": [
     {
       "src": "/img/cursos/lombok/premio/premio.svg",
       "width": 853,
       "height": 1080,
-      "alt": "Chuleta completa de Lombok"
+      "alt": "Chuleta completa de Lombok, hoja 1"
+    },
+    {
+      "src": "/img/cursos/lombok/premio/premio-2.svg",
+      "width": 853,
+      "height": 1080,
+      "alt": "Chuleta completa de Lombok, hoja 2"
     }
   ]
 }

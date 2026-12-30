@@ -7,6 +7,32 @@
   "borradores": true,
   "correccion": "Ejecuta `./mvnw verify`: tiene que compilar y pasar los tests. Después, compara tu código con la solución.",
   "cambios": {
+    "11": [
+      [
+        "Vas a trabajar en una copia aparte del proyecto real, sin tocar la carpeta que usas a diario. Solo cambia `servicio-clientes`.",
+        "Vas a trabajar en tu copia de [sistema-reservas-viaje](https://github.com/java-cadabra/sistema-reservas-viaje), un proyecto público. Solo cambia `servicio-clientes`."
+      ],
+      [
+        "- [ ] Crea la copia, en una rama nueva que parte de `develop`:",
+        "- [ ] Clona el proyecto y crea una rama desde el mismo punto que el capítulo:"
+      ],
+      [
+        "git -C ~/IdeaProjects/sistema-reservas-viaje worktree add -b tutorial/lombok ~/Proyectos/sistema-reservas-viaje-lombok c679e53",
+        "git clone https://github.com/java-cadabra/sistema-reservas-viaje.git\n  cd sistema-reservas-viaje\n  git switch -c tutorial/lombok c679e53"
+      ],
+      [
+        "- [ ] Entra en ella y lanza los tests, para saber que parten en verde:",
+        "- [ ] Lanza los tests, para saber que parten en verde:"
+      ],
+      [
+        "  cd ~/Proyectos/sistema-reservas-viaje-lombok\n",
+        ""
+      ],
+      [
+        "> [!info] Qué es un *worktree*\n> Es otra carpeta de trabajo del mismo repositorio de Git, con su propia rama. Los commits son comunes, pero los archivos no se mezclan. Cuando ya no la quieras: `git worktree remove ~/Proyectos/sistema-reservas-viaje-lombok`, desde el repositorio original.\n\n",
+        ""
+      ]
+    ],
     "01": [
       [
         "Abre `~/Proyectos/clinica-veterinaria-lombok`. Ya está en la rama `tutorial/lombok`.",

@@ -17,37 +17,37 @@ Los capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador�
 | 01 | [Primeros pasos](/cursos/lombok/01-primeros-pasos/) <span class="chip chip-borrador">borrador</span> | qué genera Lombok, la instalación con Maven, el IDE y el primer `@Getter` |
 | 02 | [Acceso y texto](/cursos/lombok/02-acceso-y-texto/) <span class="chip chip-borrador">borrador</span> | `@Getter`, `@Setter` y `@ToString` |
 | 03 | [Igualdad](/cursos/lombok/03-igualdad/) <span class="chip chip-borrador">borrador</span> | `@EqualsAndHashCode` y la herencia |
-| 04 | Constructores y nulos <span class="chip chip-proximamente">próximamente</span> | las tres anotaciones de constructor y `@NonNull` |
-| 05 | Todo en uno <span class="chip chip-proximamente">próximamente</span> | `@Data`, `@Value` y cuándo no usarlas |
+| 04 | [Constructores y nulos](/cursos/lombok/04-constructores-y-nulos/) <span class="chip chip-borrador">borrador</span> | las tres anotaciones de constructor y `@NonNull` |
+| 05 | [Todo en uno](/cursos/lombok/05-todo-en-uno/) <span class="chip chip-borrador">borrador</span> | `@Data`, `@Value` y cuándo no usarlas |
 
 ## Parte 2 · Crear objetos y quitar código repetitivo
 
 | N.º | Capítulo | Qué se aprende |
 |---|---|---|
-| 06 | Builder <span class="chip chip-proximamente">próximamente</span> | `@Builder`, `@Singular` y sus trampas |
-| 07 | Copias y herencia <span class="chip chip-proximamente">próximamente</span> | `@With` y `@SuperBuilder` |
-| 08 | Logs <span class="chip chip-proximamente">próximamente</span> | `@Slf4j` y compañía |
-| 09 | Excepciones, recursos y concurrencia <span class="chip chip-proximamente">próximamente</span> | `@SneakyThrows`, `@Cleanup`, `@Locked`, `@Synchronized` y `@Getter(lazy=true)` |
+| 06 | [Builder](/cursos/lombok/06-builder/) <span class="chip chip-borrador">borrador</span> | `@Builder`, `@Singular` y sus trampas |
+| 07 | [Copias y herencia](/cursos/lombok/07-copias-y-herencia/) <span class="chip chip-borrador">borrador</span> | `@With` y `@SuperBuilder` |
+| 08 | [Logs](/cursos/lombok/08-logs/) <span class="chip chip-borrador">borrador</span> | `@Slf4j` y compañía |
+| 09 | [Excepciones, recursos y concurrencia](/cursos/lombok/09-excepciones-recursos-y-concurrencia/) <span class="chip chip-borrador">borrador</span> | `@SneakyThrows`, `@Cleanup`, `@Locked`, `@Synchronized` y `@Getter(lazy=true)` |
 
 ## Parte 3 · En un proyecto real
 
 | N.º | Capítulo | Qué se aprende |
 |---|---|---|
-| 10 | Configuración y delombok <span class="chip chip-proximamente">próximamente</span> | `lombok.config` y ver el código generado |
-| 11 | Llevarlo a sistema-reservas-viaje <span class="chip chip-proximamente">próximamente</span> | revisar cómo se usa Lombok en un proyecto real |
+| 10 | [Configuración y delombok](/cursos/lombok/10-configuracion-y-delombok/) <span class="chip chip-borrador">borrador</span> | `lombok.config` y ver el código generado |
+| 11 | [Llevarlo a sistema-reservas-viaje](/cursos/lombok/11-llevarlo-a-sistema-reservas-viaje/) <span class="chip chip-borrador">borrador</span> | revisar cómo se usa Lombok en un proyecto real |
 
 ## Parte 4 · Avanzado (opcional)
 
 | N.º | Capítulo | Qué se aprende |
 |---|---|---|
-| 12 | Experimentales para el día a día <span class="chip chip-proximamente">próximamente</span> | `@FieldDefaults`, `@UtilityClass`, `@StandardException`, `@Accessors`, `@Jacksonized` y `@FieldNameConstants` |
-| 13 | El resto <span class="chip chip-proximamente">próximamente</span> | `val`, `var`, `@Delegate`, `@ExtensionMethod`, `onX`, `@Helper` y `@Tolerate` |
+| 12 | [Experimentales para el día a día](/cursos/lombok/12-experimentales-para-el-dia-a-dia/) <span class="chip chip-borrador">borrador</span> | `@FieldDefaults`, `@UtilityClass`, `@StandardException`, `@Accessors`, `@Jacksonized` y `@FieldNameConstants` |
+| 13 | [El resto](/cursos/lombok/13-el-resto/) <span class="chip chip-borrador">borrador</span> | `val`, `var`, `@Delegate`, `@ExtensionMethod`, `onX`, `@Helper` y `@Tolerate` |
 
 ## Tu premio al terminar
 
-Al terminar el curso te llevas su chuleta completa: 12 tarjetas con la sintaxis de cada capítulo (Empezar, Getters y setters, toString, Igualdad, Constructores y nulos, @Data y @Value, Builder, Copias y herencia, Logs, Excepciones y locks, Configuración, Experimental). Ya hay 4 de 12 abiertas; las que llevan candado se abren al publicarse su capítulo. Lo visto hasta ahora, en tablas, está en la [chuleta](/cursos/lombok/chuleta/).
+Al terminar el curso te llevas su chuleta completa: 12 tarjetas con la sintaxis de cada capítulo (Empezar, Getters y setters, toString, Igualdad, Constructores y nulos, @Data y @Value, Builder, Copias y herencia, Logs, Excepciones y locks, Configuración, Experimental). Ya están todas abiertas. Lo visto hasta ahora, en tablas, está en la [chuleta](/cursos/lombok/chuleta/).
 
-<div class="premio-hojas not-content"><a class="ampliar" href="/img/cursos/lombok/premio/premio.svg"><img src="/img/cursos/lombok/premio/premio.svg" alt="Chuleta completa de Lombok" width="853" height="1080" loading="lazy" /></a></div>
+<div class="premio-hojas not-content"><a class="ampliar" href="/img/cursos/lombok/premio/premio.svg"><img src="/img/cursos/lombok/premio/premio.svg" alt="Chuleta completa de Lombok, hoja 1" width="853" height="1080" loading="lazy" /></a><a class="ampliar" href="/img/cursos/lombok/premio/premio-2.svg"><img src="/img/cursos/lombok/premio/premio-2.svg" alt="Chuleta completa de Lombok, hoja 2" width="853" height="1080" loading="lazy" /></a></div>
 
 ## Licencia
 
