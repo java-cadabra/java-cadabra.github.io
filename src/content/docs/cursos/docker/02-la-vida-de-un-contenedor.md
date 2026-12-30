@@ -30,7 +30,7 @@ Todavía no está revisado: puede tener errores y cambiar.
 
 `docker ps -a` enseña el estado en la columna `STATUS`:
 
-| `STATUS` | Qué significa |
+| STATUS | Qué significa |
 |---|---|
 | `Created` | Creado, pero no ha llegado a arrancar |
 | `Up 5 minutes` | En marcha |
