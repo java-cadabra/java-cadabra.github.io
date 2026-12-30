@@ -51,6 +51,7 @@ export default defineConfig({
         { label: "Java: fundamentos", collapsed: true, items: [{ autogenerate: { directory: "cursos/java-fundamentos" } }] },
         { label: "Linting en Java", collapsed: true, items: [{ autogenerate: { directory: "cursos/linting-java" } }] },
         { label: "Lombok", collapsed: true, items: [{ autogenerate: { directory: "cursos/lombok" } }] },
+        { label: "MapStruct", collapsed: true, items: [{ autogenerate: { directory: "cursos/mapstruct" } }] },
         { label: "Maven", collapsed: true, items: [{ autogenerate: { directory: "cursos/maven" } }] },
         { label: "Spring Framework", collapsed: true, items: [{ autogenerate: { directory: "cursos/spring-framework" } }] },
         { label: "BPMN, DMN y FEEL", collapsed: true, items: [{ autogenerate: { directory: "cursos/bpmn" } }] },

@@ -7,6 +7,7 @@ const LOGOS: Record<string, SimpleIcon | string> = {
   assertj: "/logos/tecnologias/assertj.svg", // el oficial (icon.svg de assertj/assertj, Apache 2.0)
   likec4: "/logos/tecnologias/likec4.svg",
   lombok: "/logos/tecnologias/lombok.png",
+  mapstruct: "/logos/tecnologias/mapstruct.png", // el de la organización mapstruct en GitHub
   micrometer: "/logos/tecnologias/micrometer.svg",
   bpmn: "/logos/tecnologias/bpmn.svg", // propio: BPMN no tiene un logo que se pueda usar
   "linting-java": "/logos/tecnologias/linting-java.svg", // list-checks, de Lucide (ISC): el linting no tiene logo

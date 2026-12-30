@@ -219,8 +219,8 @@
       "titulo": "MapStruct",
       "itinerario": "codigo",
       "tipo": "curso",
-      "href": null,
-      "publicado": false
+      "href": "/cursos/mapstruct/",
+      "publicado": true
     },
     {
       "id": "java-fundamentos",

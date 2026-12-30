@@ -1,0 +1,32 @@
+{
+  "titulo": "Tutorial de MapStruct",
+  "tema": "MapStruct",
+  "itinerario": "codigo",
+  "descripcion": "Aprende a convertir objetos con MapStruct sin escribir el código a mano: el primer mapper, tipos, Lombok, Spring y casos reales sobre una aplicación.",
+  "presentacion": "Un curso práctico de **MapStruct 1.7.0** con Java 25 y Spring Boot 4.2.0. Cada capítulo explica un tema, propone una práctica con su solución y termina con preguntas de repaso. Lombok no hace falta hasta el capítulo 05.\n\nLas prácticas se hacen sobre [clinica-veterinaria](https://github.com/vicente-priego-aviles/clinica-veterinaria-tutoriales): una aplicación pequeña de Spring Boot con arquitectura hexagonal. Convierte sus objetos de dominio en DTO con código escrito a mano, y en el curso lo escribe MapStruct. Para hacerlas, clona el repositorio y crea tu rama desde la etiqueta `base-1`: `git switch -c tutorial/mapstruct base-1`.\n\nLos capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador» aún no están revisados. Lo que se ve en ellos se recoge en la [chuleta](/cursos/mapstruct/chuleta/).",
+  "borradores": true,
+  "correccion": "Ejecuta `./mvnw clean test`: tiene que compilar y quedar en verde. Después, compara con la solución.",
+  "cambios": {
+    "01": [
+      [
+        "Abre `~/Proyectos/clinica-veterinaria-mapstruct`. Ya está en la rama `tutorial/mapstruct`.",
+        "Clona [clinica-veterinaria](https://github.com/vicente-priego-aviles/clinica-veterinaria-tutoriales), ábrelo y crea tu rama desde la etiqueta `base-1`: `git switch -c tutorial/mapstruct base-1`."
+      ]
+    ]
+  },
+  "cambios_svg": [
+    [
+      ">ACTUALIZAR<",
+      ">CURSO<"
+    ],
+    [
+      "Aquí solo sale lo estudiado: las tarjetas con candado se abren al estudiar su capítulo.",
+      "Las tarjetas con candado se abren al publicarse su capítulo."
+    ],
+    [
+      "estudio: estudiado → python3 -I herramientas/tutorial.py mapstruct",
+      "java-cadabra.github.io/cursos/mapstruct"
+    ]
+  ],
+  "licencia": "El texto, los ejemplos y los diagramas de este curso son propios. Las fuentes, como la [guía de referencia de MapStruct](https://mapstruct.org/documentation/1.7/reference/html/), están enlazadas al final de cada capítulo ([detalle](/licencias/mapstruct.txt)). No es un curso oficial ni tiene relación con el proyecto MapStruct, al que pertenece el logo."
+}
