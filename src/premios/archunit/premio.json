@@ -1,12 +1,24 @@
 {
   "tarjetas": 12,
-  "abiertas": 6,
+  "abiertas": 12,
   "imagenes": [
     {
       "src": "/img/cursos/archunit/premio/premio.svg",
       "width": 853,
       "height": 1080,
-      "alt": "Chuleta completa de ArchUnit"
+      "alt": "Chuleta completa de ArchUnit, hoja 1"
+    },
+    {
+      "src": "/img/cursos/archunit/premio/premio-2.svg",
+      "width": 853,
+      "height": 1080,
+      "alt": "Chuleta completa de ArchUnit, hoja 2"
+    },
+    {
+      "src": "/img/cursos/archunit/premio/premio-3.svg",
+      "width": 853,
+      "height": 1080,
+      "alt": "Chuleta completa de ArchUnit, hoja 3"
     }
   ]
 }

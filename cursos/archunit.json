@@ -7,6 +7,24 @@
   "borradores": true,
   "correccion": "Compara tu regla con la solución. Que salga en verde no basta: tiene que haber fallado en el paso anterior.",
   "cambios": {
+    "11": [
+      [
+        "**Prepara el proyecto.** Trabaja en una carpeta aparte, con su propia rama. Se parte de un commit fijo, `c679e53`, para que te salga lo mismo que aquí:",
+        "**Prepara el proyecto.** [sistema-reservas-viaje](https://github.com/java-cadabra/sistema-reservas-viaje) es público. Clónalo y crea una rama desde un commit fijo, `c679e53`, para que te salga lo mismo que aquí:"
+      ],
+      [
+        "git -C ~/IdeaProjects/sistema-reservas-viaje worktree add -b tutorial/archunit ~/Proyectos/sistema-reservas-viaje-archunit c679e53",
+        "git clone https://github.com/java-cadabra/sistema-reservas-viaje.git\ncd sistema-reservas-viaje\ngit switch -c tutorial/archunit c679e53"
+      ],
+      [
+        "> [!info] ¿No tienes el proyecto?\n> Es público. Clónalo antes en esa carpeta: `git clone https://github.com/java-cadabra/sistema-reservas-viaje.git ~/IdeaProjects/sistema-reservas-viaje`.\n\n",
+        ""
+      ],
+      [
+        "Entra en `~/Proyectos/sistema-reservas-viaje-archunit` y lanza `./mvnw",
+        "Lanza `./mvnw"
+      ]
+    ],
     "01": [
       [
         "Abre `~/Proyectos/clinica-veterinaria` y cambia",
