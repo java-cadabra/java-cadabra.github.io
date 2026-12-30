@@ -8,6 +8,14 @@ Fuentes consultadas, con derechos de sus autores:
 - Documentación del JDK 25, orden javac (https://docs.oracle.com/en/java/javase/25/docs/specs/man/javac.html): Oracle.
 - Documentación de Maven Compiler Plugin (https://maven.apache.org/plugins/maven-compiler-plugin/): Copyright (c) The
   Apache Software Foundation, licencia Apache-2.0.
+- Documentación de Spotless (https://github.com/diffplug/spotless), google-java-format
+  (https://github.com/google/google-java-format), Checkstyle (https://checkstyle.org/), PMD (https://docs.pmd-code.org/),
+  Error Prone (https://errorprone.info/), NullAway (https://github.com/apache/nullaway), JSpecify (https://jspecify.dev/),
+  SpotBugs (https://spotbugs.readthedocs.io/), Find Security Bugs (https://find-sec-bugs.github.io/), SonarQube
+  (https://docs.sonarsource.com/), Git (https://git-scm.com/docs) y GitHub (https://docs.github.com/).
+
+La práctica del capítulo 08 descarga clinica-veterinaria-tutoriales, con licencia MIT
+(https://github.com/vicente-priego-aviles/clinica-veterinaria-tutoriales).
 
 Los avisos y las salidas de los ejemplos son de ejecutar el JDK 25, Maven 3.10.3 y maven-compiler-plugin 3.16.0.
 

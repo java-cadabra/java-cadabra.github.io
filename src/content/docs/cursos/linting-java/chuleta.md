@@ -40,3 +40,27 @@ La sintaxis de los capítulos revisados. Debajo, la de los que siguen en borrado
 ### [04 · PMD y CPD](/cursos/linting-java/04-pmd-y-cpd/)
 
 <img src="/img/cursos/linting-java/comunes/04-chuleta.svg" alt="Chuleta del capítulo 04" width="853" height="353" loading="lazy" />
+
+### [05 · Error Prone](/cursos/linting-java/05-error-prone/)
+
+<img src="/img/cursos/linting-java/comunes/05-chuleta.svg" alt="Chuleta del capítulo 05" width="853" height="326" loading="lazy" />
+
+### [06 · Adiós al NullPointerException](/cursos/linting-java/06-adios-al-nullpointerexception/)
+
+<img src="/img/cursos/linting-java/comunes/06-chuleta.svg" alt="Chuleta del capítulo 06" width="853" height="326" loading="lazy" />
+
+### [07 · SpotBugs](/cursos/linting-java/07-spotbugs/)
+
+<img src="/img/cursos/linting-java/comunes/07-chuleta.svg" alt="Chuleta del capítulo 07" width="853" height="353" loading="lazy" />
+
+### [08 · Falsos positivos y código heredado](/cursos/linting-java/08-falsos-positivos-y-codigo-heredado/)
+
+<img src="/img/cursos/linting-java/comunes/08-chuleta.svg" alt="Chuleta del capítulo 08" width="853" height="326" loading="lazy" />
+
+### [09 · IDE, commit y CI](/cursos/linting-java/09-ide-commit-y-ci/)
+
+<img src="/img/cursos/linting-java/comunes/09-chuleta.svg" alt="Chuleta del capítulo 09" width="853" height="326" loading="lazy" />
+
+### [10 · SonarQube, y qué combinación elegir](/cursos/linting-java/10-sonarqube-y-que-combinacion-elegir/)
+
+<img src="/img/cursos/linting-java/comunes/10-chuleta.svg" alt="Chuleta del capítulo 10" width="853" height="326" loading="lazy" />

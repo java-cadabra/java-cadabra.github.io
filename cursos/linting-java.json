@@ -3,10 +3,21 @@
   "tema": "Linting en Java",
   "itinerario": "codigo",
   "descripcion": "Aprende a que el build revise tu código Java: los avisos de javac, el formato, el estilo, los errores y los nulos, y qué herramientas elegir.",
-  "presentacion": "Un curso práctico de **linting en Java**, con texto, ejemplos y diagramas propios, contrastado con la documentación oficial de cada herramienta. Cada capítulo explica un tema, propone una práctica con su solución y termina con preguntas de repaso.\n\nCada práctica es un proyecto Maven pequeño, el de una clínica veterinaria, con fallos puestos a propósito: hay que leer los avisos y arreglarlos. Un script lo prepara en una carpeta nueva. Hacen falta el JDK 25, Maven 3.10 y una terminal; en Windows, Git Bash para los scripts.\n\nLos capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador» aún no están revisados. Lo que se ve en ellos se recoge en la [chuleta](/cursos/linting-java/chuleta/).",
+  "presentacion": "Un curso práctico de **linting en Java**, con texto, ejemplos y diagramas propios, contrastado con la documentación oficial de cada herramienta. Cada capítulo explica un tema, propone una práctica con su solución y termina con preguntas de repaso.\n\nCada práctica es un proyecto Maven pequeño, el de una clínica veterinaria, con fallos puestos a propósito: hay que leer los avisos y arreglarlos. Un script lo prepara en una carpeta nueva. Hacen falta el JDK 25, Maven 3.10 y una terminal; en algunas, también Git, y en la última, Docker. En Windows, Git Bash para los scripts.\n\nEstán los 10 capítulos; los que llevan la etiqueta «Borrador» aún no están revisados. Lo que se ve en ellos se recoge en la [chuleta](/cursos/linting-java/chuleta/).",
   "borradores": true,
   "practicas": true,
-  "correccion": "Comprueba que Maven termina con `BUILD SUCCESS` y que el programa escribe lo que se pide. Después, compara tu proyecto con la solución.",
+  "correccion": {
+    "01": "Comprueba que Maven termina con `BUILD SUCCESS` y que el programa escribe lo que se pide. Después, compara tu proyecto con la solución.",
+    "02": "Comprueba que Maven termina con `BUILD SUCCESS` y que el programa escribe lo que se pide. Después, compara tu proyecto con la solución.",
+    "03": "Comprueba que Maven termina con `BUILD SUCCESS` y que el programa escribe lo que se pide. Después, compara tu proyecto con la solución.",
+    "04": "Comprueba que Maven termina con `BUILD SUCCESS` y que el programa escribe lo que se pide. Después, compara tu proyecto con la solución.",
+    "05": "Comprueba que Maven termina con `BUILD SUCCESS` y que el programa escribe lo que se pide. Después, compara tu proyecto con la solución.",
+    "06": "Comprueba que Maven termina con `BUILD SUCCESS` y que el programa escribe lo que se pide. Después, compara tu proyecto con la solución.",
+    "07": "Comprueba que Maven termina con `BUILD SUCCESS` y que el programa escribe lo que se pide. Después, compara tu proyecto con la solución.",
+    "08": "Comprueba que `mvn clean verify` termina con `BUILD SUCCESS` y que `git status` no enseña cambios en `ExportadorVisitas`. Después, compara tu proyecto con la solución.",
+    "09": "Comprueba que Git rechaza un commit con el formato roto y acepta el commit cuando lo arreglas. Después, compara tu proyecto con la solución.",
+    "10": "Comprueba que Maven termina con `BUILD SUCCESS` y que el programa escribe lo que se pide. Después, compara tu proyecto con la solución."
+  },
   "cambios": {
     "01": [
       [
@@ -38,6 +49,58 @@
       [
         "- [ ] Prepara el proyecto (la orden vale desde cualquier carpeta) y entra en `~/Proyectos/practicas-linting/cap04`:\n\n  ```bash\n  python3 -I ~/Proyectos/forja-skills/herramientas/practica.py linting-java preparar 04\n  ```\n",
         "- [ ] Descarga el [script que monta el proyecto](https://java-cadabra.github.io/practicas/linting-java/cap04.sh), échale un vistazo y lánzalo dentro de una carpeta nueva y vacía:\n\n  ```bash\n  curl -fLO https://java-cadabra.github.io/practicas/linting-java/cap04.sh\n  mkdir cap04 && cd cap04 && bash ../cap04.sh\n  ```\n\n  En Windows, usa Git Bash. Deja el script fuera de `cap04`.\n"
+      ]
+    ],
+    "05": [
+      [
+        "- [ ] Prepara el proyecto (la orden vale desde cualquier carpeta) y entra en `~/Proyectos/practicas-linting/cap05`:\n\n  ```bash\n  python3 -I ~/Proyectos/forja-skills/herramientas/practica.py linting-java preparar 05\n  ```\n",
+        "- [ ] Descarga el [script que monta el proyecto](https://java-cadabra.github.io/practicas/linting-java/cap05.sh), échale un vistazo y lánzalo dentro de una carpeta nueva y vacía:\n\n  ```bash\n  curl -fLO https://java-cadabra.github.io/practicas/linting-java/cap05.sh\n  mkdir cap05 && cd cap05 && bash ../cap05.sh\n  ```\n\n  En Windows, usa Git Bash. Deja el script fuera de `cap05`.\n"
+      ]
+    ],
+    "06": [
+      [
+        "- [ ] Prepara el proyecto (la orden vale desde cualquier carpeta) y entra en `~/Proyectos/practicas-linting/cap06`:\n\n  ```bash\n  python3 -I ~/Proyectos/forja-skills/herramientas/practica.py linting-java preparar 06\n  ```\n",
+        "- [ ] Descarga el [script que monta el proyecto](https://java-cadabra.github.io/practicas/linting-java/cap06.sh), échale un vistazo y lánzalo dentro de una carpeta nueva y vacía:\n\n  ```bash\n  curl -fLO https://java-cadabra.github.io/practicas/linting-java/cap06.sh\n  mkdir cap06 && cd cap06 && bash ../cap06.sh\n  ```\n\n  En Windows, usa Git Bash. Deja el script fuera de `cap06`.\n"
+      ]
+    ],
+    "07": [
+      [
+        "- [ ] Prepara el proyecto (la orden vale desde cualquier carpeta) y entra en `~/Proyectos/practicas-linting/cap07`:\n\n  ```bash\n  python3 -I ~/Proyectos/forja-skills/herramientas/practica.py linting-java preparar 07\n  ```\n",
+        "- [ ] Descarga el [script que monta el proyecto](https://java-cadabra.github.io/practicas/linting-java/cap07.sh), échale un vistazo y lánzalo dentro de una carpeta nueva y vacía:\n\n  ```bash\n  curl -fLO https://java-cadabra.github.io/practicas/linting-java/cap07.sh\n  mkdir cap07 && cd cap07 && bash ../cap07.sh\n  ```\n\n  En Windows, usa Git Bash. Deja el script fuera de `cap07`.\n"
+      ]
+    ],
+    "08": [
+      [
+        "- [ ] Prepara el proyecto (la orden vale desde cualquier carpeta) y entra en `~/Proyectos/practicas-linting/cap08`:\n\n  ```bash\n  python3 -I ~/Proyectos/forja-skills/herramientas/practica.py linting-java preparar 08\n  ```\n",
+        "- [ ] Descarga el [script que monta el proyecto](https://java-cadabra.github.io/practicas/linting-java/cap08.sh), échale un vistazo y lánzalo dentro de una carpeta nueva y vacía:\n\n  ```bash\n  curl -fLO https://java-cadabra.github.io/practicas/linting-java/cap08.sh\n  mkdir cap08 && cd cap08 && bash ../cap08.sh\n  ```\n\n  Hacen falta Git, con tu nombre y tu correo configurados, y conexión a internet. En Windows, usa Git Bash. Deja el script fuera de `cap08`.\n"
+      ],
+      [
+        "El archivo incluye rutas de tu ordenador, como `/home/ana/…`.",
+        "El archivo incluye rutas de tu ordenador, como la de tu carpeta personal."
+      ]
+    ],
+    "09": [
+      [
+        "- [ ] Prepara el proyecto (la orden vale desde cualquier carpeta) y entra en `~/Proyectos/practicas-linting/cap09`:\n\n  ```bash\n  python3 -I ~/Proyectos/forja-skills/herramientas/practica.py linting-java preparar 09\n  ```\n",
+        "- [ ] Descarga el [script que monta el proyecto](https://java-cadabra.github.io/practicas/linting-java/cap09.sh), échale un vistazo y lánzalo dentro de una carpeta nueva y vacía:\n\n  ```bash\n  curl -fLO https://java-cadabra.github.io/practicas/linting-java/cap09.sh\n  mkdir cap09 && cd cap09 && bash ../cap09.sh\n  ```\n\n  Hace falta Git, con tu nombre y tu correo configurados. En Windows, usa Git Bash. Deja el script fuera de `cap09`.\n"
+      ],
+      [
+        " y abre la pestaña **Actions**. El corrector no lo comprueba.",
+        " y abre la pestaña **Actions**."
+      ]
+    ],
+    "10": [
+      [
+        "- [ ] Prepara el proyecto (la orden vale desde cualquier carpeta) y entra en `~/Proyectos/practicas-linting/cap10`:\n\n  ```bash\n  python3 -I ~/Proyectos/forja-skills/herramientas/practica.py linting-java preparar 10\n  ```\n",
+        "- [ ] Descarga el [script que monta el proyecto](https://java-cadabra.github.io/practicas/linting-java/cap10.sh), échale un vistazo y lánzalo dentro de una carpeta nueva y vacía:\n\n  ```bash\n  curl -fLO https://java-cadabra.github.io/practicas/linting-java/cap10.sh\n  mkdir cap10 && cd cap10 && bash ../cap10.sh\n  ```\n\n  Hacen falta Docker y Git, con tu nombre y tu correo configurados. En Windows, usa Git Bash. Deja el script fuera de `cap10`.\n"
+      ],
+      [
+        "- [ ] Apunta los dos resultados en `respuestas.txt`, en la carpeta `cap10`:\n\n  ```text\n  primero: …\n  segundo: …\n  ```\n",
+        "- [ ] Apunta los dos resultados y compáralos con los de la solución.\n"
+      ],
+      [
+        "> Lo que has visto en SonarQube:\n>\n> ```bash\n> printf 'primero: PASSED\\nsegundo: FAILED\\n' > respuestas.txt\n> ```\n",
+        "> Lo que has visto en SonarQube: el primer análisis da `PASSED` y el segundo, `FAILED`.\n"
       ]
     ]
   },
