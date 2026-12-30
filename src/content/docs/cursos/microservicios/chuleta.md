@@ -25,3 +25,7 @@ Todavía no hay capítulos revisados: aquí está la sintaxis de cada capítulo 
 ### [05 · Una sola puerta](/cursos/microservicios/05-una-sola-puerta/)
 
 <img src="/img/cursos/microservicios/comunes/05-chuleta.svg" alt="Chuleta del capítulo 05" width="853" height="326" loading="lazy" />
+
+### [06 · La configuración, en un sitio](/cursos/microservicios/06-la-configuracion-en-un-sitio/)
+
+<img src="/img/cursos/microservicios/comunes/06-chuleta.svg" alt="Chuleta del capítulo 06" width="853" height="326" loading="lazy" />
