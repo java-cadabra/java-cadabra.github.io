@@ -24,18 +24,18 @@
   <polyline points="3.27 6.96 12 12.01 20.73 6.96" />
   <line x1="12" y1="22.08" x2="12" y2="12" /></g>
 <text x="56.0" y="126.4" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#54d88a">CONTENEDOR</text>
-<text x="27.0" y="166.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#54d88a">›</text>
-<text x="43.0" y="166.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">…Context(Config.class)</text>
-<text x="249.4" y="166.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.60" font-weight="400" fill="#c3d0e2">Arranca el contenedor</text>
-<text x="27.0" y="193.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#54d88a">›</text>
-<text x="43.0" y="193.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">getBean(Tipo.class)</text>
-<text x="249.4" y="193.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.60" font-weight="400" fill="#c3d0e2">Pide un bean por tipo</text>
-<text x="27.0" y="220.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#54d88a">›</text>
-<text x="43.0" y="220.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">getBean("nombre")</text>
-<text x="249.4" y="220.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.60" font-weight="400" fill="#c3d0e2">Pide un bean por nombre</text>
-<text x="27.0" y="247.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#54d88a">›</text>
-<text x="43.0" y="247.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">try (var ctx = …)</text>
-<text x="249.4" y="247.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.60" font-weight="400" fill="#c3d0e2">Cierra el contenedor</text>
+<text x="27.0" y="166.6" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.04" font-weight="700" fill="#54d88a">›</text>
+<text x="43.0" y="166.6" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.20" font-weight="700" fill="#f2f5fb">…Context(Config.class)</text>
+<text x="244.1" y="166.6" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Arranca el contenedor</text>
+<text x="27.0" y="193.6" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.04" font-weight="700" fill="#54d88a">›</text>
+<text x="43.0" y="193.6" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.20" font-weight="700" fill="#f2f5fb">getBean(Tipo.class)</text>
+<text x="244.1" y="193.6" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Pide un bean por tipo</text>
+<text x="27.0" y="220.6" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.04" font-weight="700" fill="#54d88a">›</text>
+<text x="43.0" y="220.6" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.20" font-weight="700" fill="#f2f5fb">getBean("nombre")</text>
+<text x="244.1" y="220.6" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Pide un bean por nombre</text>
+<text x="27.0" y="247.6" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.04" font-weight="700" fill="#54d88a">›</text>
+<text x="43.0" y="247.6" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.20" font-weight="700" fill="#f2f5fb">try (var ctx = …)</text>
+<text x="244.1" y="247.6" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Cierra el contenedor</text>
 <rect x="432.0" y="101.0" width="407.0" height="162.0" rx="11" fill="#07111f"/>
 <path d="M432.0 141.0 V112.0 a11 11 0 0 1 11 -11 H828.0 a11 11 0 0 1 11 11 V141.0 Z" fill="url(#g1)"/>
 <path d="M432.0 141.0 H839.0" stroke="#4d9dff" stroke-opacity=".5"/>
@@ -45,75 +45,85 @@
   <polyline points="3.27 6.96 12 12.01 20.73 6.96" />
   <line x1="12" y1="22.08" x2="12" y2="12" /></g>
 <text x="474.0" y="126.4" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#4d9dff">BEANS</text>
-<text x="445.0" y="166.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#4d9dff">›</text>
-<text x="461.0" y="166.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">@Configuration</text>
-<text x="623.4" y="166.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.60" font-weight="400" fill="#c3d0e2">La clase describe beans</text>
-<text x="445.0" y="193.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#4d9dff">›</text>
-<text x="461.0" y="193.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">@Bean</text>
-<text x="623.4" y="193.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.60" font-weight="400" fill="#c3d0e2">El método crea un bean</text>
-<text x="445.0" y="220.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#4d9dff">›</text>
-<text x="461.0" y="220.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">nombreDelMetodo()</text>
-<text x="623.4" y="220.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.60" font-weight="400" fill="#c3d0e2">Es el nombre del bean</text>
-<text x="445.0" y="247.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#4d9dff">›</text>
-<text x="461.0" y="247.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">metodo(Tipo t)</text>
-<text x="623.4" y="247.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.60" font-weight="400" fill="#c3d0e2">Pide otro bean</text>
-<g opacity=".45">
-<rect x="14.0" y="274.0" width="407.0" height="81.0" rx="11" fill="#07111f"/>
+<text x="445.0" y="166.6" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.04" font-weight="700" fill="#4d9dff">›</text>
+<text x="461.0" y="166.6" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.20" font-weight="700" fill="#f2f5fb">@Configuration</text>
+<text x="619.3" y="166.6" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">La clase describe beans</text>
+<text x="445.0" y="193.6" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.04" font-weight="700" fill="#4d9dff">›</text>
+<text x="461.0" y="193.6" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.20" font-weight="700" fill="#f2f5fb">@Bean</text>
+<text x="619.3" y="193.6" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">El método crea un bean</text>
+<text x="445.0" y="220.6" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.04" font-weight="700" fill="#4d9dff">›</text>
+<text x="461.0" y="220.6" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.20" font-weight="700" fill="#f2f5fb">nombreDelMetodo()</text>
+<text x="619.3" y="220.6" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Es el nombre del bean</text>
+<text x="445.0" y="247.6" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.04" font-weight="700" fill="#4d9dff">›</text>
+<text x="461.0" y="247.6" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.20" font-weight="700" fill="#f2f5fb">metodo(Tipo t)</text>
+<text x="619.3" y="247.6" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Pide otro bean</text>
+<rect x="14.0" y="274.0" width="407.0" height="189.0" rx="11" fill="#07111f"/>
 <path d="M14.0 314.0 V285.0 a11 11 0 0 1 11 -11 H410.0 a11 11 0 0 1 11 11 V314.0 Z" fill="url(#g2)"/>
 <path d="M14.0 314.0 H421.0" stroke="#ad78ff" stroke-opacity=".5"/>
-<rect x="14.0" y="274.0" width="407.0" height="81.0" rx="11" fill="none" stroke="#ad78ff" stroke-opacity=".7" stroke-width="1.2"/>
+<rect x="14.0" y="274.0" width="407.0" height="189.0" rx="11" fill="none" stroke="#ad78ff" stroke-opacity=".7" stroke-width="1.2"/>
 <g transform="translate(27.0,284.5) scale(.8)" fill="none" stroke="#ad78ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="3" />
   <circle cx="6" cy="6" r="3" />
   <path d="M6 21V9a9 9 0 0 0 9 9" /></g>
 <text x="56.0" y="299.4" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#ad78ff">INYECCIÓN</text>
-<g transform="translate(28.0,326.5) scale(.667)" fill="none" stroke="#c3d0e2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
-  <path d="M7 11V7a5 5 0 0 1 10 0v4" /></g>
-<text x="56.0" y="339.0" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.60" font-weight="400" fill="#c3d0e2">Capítulo 02</text>
-</g>
+<text x="27.0" y="339.6" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.04" font-weight="700" fill="#ad78ff">›</text>
+<text x="43.0" y="339.6" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.20" font-weight="700" fill="#f2f5fb">Clase(Tipo t)</text>
+<text x="244.1" y="339.6" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Pide lo obligatorio</text>
+<text x="27.0" y="366.6" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.04" font-weight="700" fill="#ad78ff">›</text>
+<text x="43.0" y="366.6" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.20" font-weight="700" fill="#f2f5fb">private final Tipo t;</text>
+<text x="244.1" y="366.6" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Dependencia que no cambia</text>
+<text x="27.0" y="393.6" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.04" font-weight="700" fill="#ad78ff">›</text>
+<text x="43.0" y="393.6" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.20" font-weight="700" fill="#f2f5fb">setTipo(Tipo t)</text>
+<text x="244.1" y="393.6" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Recibe lo opcional</text>
+<text x="27.0" y="420.6" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.04" font-weight="700" fill="#ad78ff">›</text>
+<text x="43.0" y="420.6" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.20" font-weight="700" fill="#f2f5fb">Tipo t = porDefecto;</text>
+<text x="244.1" y="420.6" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Valor si falta el setter</text>
+<text x="27.0" y="447.6" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.04" font-weight="700" fill="#ad78ff">›</text>
+<text x="43.0" y="447.6" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.20" font-weight="700" fill="#f2f5fb">…currently in creation</text>
+<text x="244.1" y="447.6" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Error: hay un ciclo</text>
 <g opacity=".45">
-<rect x="432.0" y="274.0" width="407.0" height="81.0" rx="11" fill="#07111f"/>
+<rect x="432.0" y="274.0" width="407.0" height="189.0" rx="11" fill="#07111f"/>
 <path d="M432.0 314.0 V285.0 a11 11 0 0 1 11 -11 H828.0 a11 11 0 0 1 11 11 V314.0 Z" fill="url(#g3)"/>
 <path d="M432.0 314.0 H839.0" stroke="#f4c84d" stroke-opacity=".5"/>
-<rect x="432.0" y="274.0" width="407.0" height="81.0" rx="11" fill="none" stroke="#f4c84d" stroke-opacity=".7" stroke-width="1.2"/>
+<rect x="432.0" y="274.0" width="407.0" height="189.0" rx="11" fill="none" stroke="#f4c84d" stroke-opacity=".7" stroke-width="1.2"/>
 <g transform="translate(445.0,284.5) scale(.8)" fill="none" stroke="#f4c84d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8" />
   <line x1="21" y1="21" x2="16.65" y2="16.65" /></g>
 <text x="474.0" y="299.4" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f4c84d">COMPONENTES</text>
-<g transform="translate(446.0,326.5) scale(.667)" fill="none" stroke="#c3d0e2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+<g transform="translate(446.0,380.5) scale(.667)" fill="none" stroke="#c3d0e2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
   <path d="M7 11V7a5 5 0 0 1 10 0v4" /></g>
-<text x="474.0" y="339.0" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.60" font-weight="400" fill="#c3d0e2">Capítulo 03</text>
+<text x="474.0" y="392.7" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Capítulo 03</text>
 </g>
 <g opacity=".45">
-<rect x="14.0" y="366.0" width="407.0" height="81.0" rx="11" fill="#07111f"/>
-<path d="M14.0 406.0 V377.0 a11 11 0 0 1 11 -11 H410.0 a11 11 0 0 1 11 11 V406.0 Z" fill="url(#g4)"/>
-<path d="M14.0 406.0 H421.0" stroke="#ff914d" stroke-opacity=".5"/>
-<rect x="14.0" y="366.0" width="407.0" height="81.0" rx="11" fill="none" stroke="#ff914d" stroke-opacity=".7" stroke-width="1.2"/>
-<g transform="translate(27.0,376.5) scale(.8)" fill="none" stroke="#ff914d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 3 21 3 21 8" />
+<rect x="14.0" y="474.0" width="407.0" height="81.0" rx="11" fill="#07111f"/>
+<path d="M14.0 514.0 V485.0 a11 11 0 0 1 11 -11 H410.0 a11 11 0 0 1 11 11 V514.0 Z" fill="url(#g4)"/>
+<path d="M14.0 514.0 H421.0" stroke="#ff914d" stroke-opacity=".5"/>
+<rect x="14.0" y="474.0" width="407.0" height="81.0" rx="11" fill="none" stroke="#ff914d" stroke-opacity=".7" stroke-width="1.2"/>
+<g transform="translate(27.0,484.5) scale(.8)" fill="none" stroke="#ff914d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 3 21 3 21 8" />
   <line x1="4" y1="20" x2="21" y2="3" />
   <polyline points="21 16 21 21 16 21" />
   <line x1="15" y1="15" x2="21" y2="21" />
   <line x1="4" y1="4" x2="9" y2="9" /></g>
-<text x="56.0" y="391.4" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#ff914d">ELEGIR ENTRE VARIOS</text>
-<g transform="translate(28.0,418.5) scale(.667)" fill="none" stroke="#c3d0e2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+<text x="56.0" y="499.4" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#ff914d">ELEGIR ENTRE VARIOS</text>
+<g transform="translate(28.0,526.5) scale(.667)" fill="none" stroke="#c3d0e2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
   <path d="M7 11V7a5 5 0 0 1 10 0v4" /></g>
-<text x="56.0" y="431.0" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.60" font-weight="400" fill="#c3d0e2">Capítulo 04</text>
+<text x="56.0" y="538.7" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Capítulo 04</text>
 </g>
 <g opacity=".45">
-<rect x="432.0" y="366.0" width="407.0" height="81.0" rx="11" fill="#07111f"/>
-<path d="M432.0 406.0 V377.0 a11 11 0 0 1 11 -11 H828.0 a11 11 0 0 1 11 11 V406.0 Z" fill="url(#g5)"/>
-<path d="M432.0 406.0 H839.0" stroke="#45d6e7" stroke-opacity=".5"/>
-<rect x="432.0" y="366.0" width="407.0" height="81.0" rx="11" fill="none" stroke="#45d6e7" stroke-opacity=".7" stroke-width="1.2"/>
-<g transform="translate(445.0,376.5) scale(.8)" fill="none" stroke="#45d6e7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10" />
+<rect x="432.0" y="474.0" width="407.0" height="81.0" rx="11" fill="#07111f"/>
+<path d="M432.0 514.0 V485.0 a11 11 0 0 1 11 -11 H828.0 a11 11 0 0 1 11 11 V514.0 Z" fill="url(#g5)"/>
+<path d="M432.0 514.0 H839.0" stroke="#45d6e7" stroke-opacity=".5"/>
+<rect x="432.0" y="474.0" width="407.0" height="81.0" rx="11" fill="none" stroke="#45d6e7" stroke-opacity=".7" stroke-width="1.2"/>
+<g transform="translate(445.0,484.5) scale(.8)" fill="none" stroke="#45d6e7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10" />
   <polyline points="1 20 1 14 7 14" />
   <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15" /></g>
-<text x="474.0" y="391.4" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#45d6e7">VIDA DE UN BEAN</text>
-<g transform="translate(446.0,418.5) scale(.667)" fill="none" stroke="#c3d0e2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+<text x="474.0" y="499.4" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#45d6e7">VIDA DE UN BEAN</text>
+<g transform="translate(446.0,526.5) scale(.667)" fill="none" stroke="#c3d0e2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
   <path d="M7 11V7a5 5 0 0 1 10 0v4" /></g>
-<text x="474.0" y="431.0" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.60" font-weight="400" fill="#c3d0e2">Capítulo 05</text>
+<text x="474.0" y="538.7" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Capítulo 05</text>
 </g>
-<rect x="14" y="458.0" width="825" height="54" rx="10" fill="#071426" stroke="#385879"/>
-<g transform="translate(28,474.0) scale(.92)" fill="none" stroke="#6db33f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" /></g>
-<text x="54.0" y="480.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="12.00" font-weight="700" fill="#6db33f">TRUCO</text>
-<text x="116.0" y="480.5" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.40" font-weight="400" fill="#dbe5f2">Las tarjetas con candado se abren al publicarse su capítulo.</text>
-<text x="54.0" y="500.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="12.00" font-weight="700" fill="#8ba1bd">CURSO</text>
-<text x="138.2" y="500.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="11.60" font-weight="400" fill="#a9bdd7">java-cadabra.github.io/cursos/spring-framework</text>
+<rect x="14" y="566.0" width="825" height="54" rx="10" fill="#071426" stroke="#385879"/>
+<g transform="translate(28,582.0) scale(.92)" fill="none" stroke="#6db33f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" /></g>
+<text x="54.0" y="588.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="12.00" font-weight="700" fill="#6db33f">TRUCO</text>
+<text x="116.0" y="588.5" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.40" font-weight="400" fill="#dbe5f2">Las tarjetas con candado se abren al publicarse su capítulo.</text>
+<text x="54.0" y="608.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="12.00" font-weight="700" fill="#8ba1bd">CURSO</text>
+<text x="138.2" y="608.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="11.60" font-weight="400" fill="#a9bdd7">java-cadabra.github.io/cursos/spring-framework</text>
 </svg>

@@ -15,7 +15,7 @@ Los capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador�
 | N.º | Capítulo | Qué se aprende |
 |---|---|---|
 | 01 | [Primeros pasos](/cursos/spring-framework/01-primeros-pasos/) <span class="chip chip-borrador">borrador</span> | qué problema resuelve Spring, `@Configuration`, `@Bean` y arrancar el contenedor |
-| 02 | Inyección de dependencias <span class="chip chip-proximamente">próximamente</span> | constructor, setter y dependencias circulares |
+| 02 | [Inyección de dependencias](/cursos/spring-framework/02-inyeccion-de-dependencias/) <span class="chip chip-borrador">borrador</span> | constructor, setter y dependencias circulares |
 | 03 | Detectar componentes <span class="chip chip-proximamente">próximamente</span> | `@Component`, `@ComponentScan` y `@Autowired` |
 | 04 | Elegir entre varios <span class="chip chip-proximamente">próximamente</span> | `@Primary`, `@Fallback`, `@Qualifier`, listas y opcionales |
 | 05 | Vida de un bean <span class="chip chip-proximamente">próximamente</span> | ámbitos, inicio, cierre y carga diferida |
@@ -47,7 +47,7 @@ Los capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador�
 
 ## Tu premio al terminar
 
-Al terminar el curso te llevas su chuleta completa: 16 tarjetas con la sintaxis de cada capítulo (Contenedor, Beans, Inyección, Componentes, Elegir entre varios, Vida de un bean, Configuración, Propiedades, Eventos y recursos, Ampliar, Aspectos, Proxies, Transacciones, Asíncrono y reintentos, Tests, Spring MVC). Ya hay 2 de 16 abiertas; las que llevan candado se abren al publicarse su capítulo. Lo visto hasta ahora, en tablas, está en la [chuleta](/cursos/spring-framework/chuleta/).
+Al terminar el curso te llevas su chuleta completa: 16 tarjetas con la sintaxis de cada capítulo (Contenedor, Beans, Inyección, Componentes, Elegir entre varios, Vida de un bean, Configuración, Propiedades, Eventos y recursos, Ampliar, Aspectos, Proxies, Transacciones, Asíncrono y reintentos, Tests, Spring MVC). Ya hay 3 de 16 abiertas; las que llevan candado se abren al publicarse su capítulo. Lo visto hasta ahora, en tablas, está en la [chuleta](/cursos/spring-framework/chuleta/).
 
 <div class="premio-hojas not-content"><a class="ampliar" href="/img/cursos/spring-framework/premio/premio.svg"><img src="/img/cursos/spring-framework/premio/premio.svg" alt="Chuleta completa de Spring Framework, hoja 1" width="853" height="1080" loading="lazy" /></a><a class="ampliar" href="/img/cursos/spring-framework/premio/premio-2.svg"><img src="/img/cursos/spring-framework/premio/premio-2.svg" alt="Chuleta completa de Spring Framework, hoja 2" width="853" height="1080" loading="lazy" /></a><a class="ampliar" href="/img/cursos/spring-framework/premio/premio-3.svg"><img src="/img/cursos/spring-framework/premio/premio-3.svg" alt="Chuleta completa de Spring Framework, hoja 3" width="853" height="1080" loading="lazy" /></a><a class="ampliar" href="/img/cursos/spring-framework/premio/premio-4.svg"><img src="/img/cursos/spring-framework/premio/premio-4.svg" alt="Chuleta completa de Spring Framework, hoja 4" width="853" height="1080" loading="lazy" /></a></div>
 
