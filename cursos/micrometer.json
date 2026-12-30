@@ -2,8 +2,8 @@
   "titulo": "Tutorial de Micrometer",
   "tema": "Micrometer",
   "itinerario": "observabilidad",
-  "descripcion": "Aprende a medir una aplicación Spring Boot con Micrometer, desde la primera métrica hasta contadores, gauges y temporizadores con sus etiquetas.",
-  "presentacion": "Un curso práctico de **Micrometer 1.18.0**, el que trae Spring Boot 4.2.0, escrito a partir de su [documentación oficial](https://docs.micrometer.io/micrometer/reference/). Cada capítulo explica un tema, propone una práctica con su solución y termina con preguntas de repaso.\n\nLas prácticas se hacen sobre [clinica-veterinaria](https://github.com/vicente-priego-aviles/clinica-veterinaria-tutoriales): una aplicación pequeña de Spring Boot con arquitectura hexagonal que programa visitas y pide analíticas a un laboratorio simulado, que falla una de cada tres veces. Empieza sin ninguna métrica y en cada capítulo se mide algo más. Para hacerlas, clona el repositorio y crea tu rama desde la etiqueta `base-1`: `git switch -c tutorial/micrometer base-1`.\n\nLos capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador» aún no están revisados. Lo que se ve en ellos se recoge en la [chuleta](/cursos/micrometer/chuleta/).",
+  "descripcion": "Aprende a medir una aplicación Spring Boot con Micrometer, desde la primera métrica hasta un panel en Grafana con Prometheus, las observaciones y las trazas en Zipkin.",
+  "presentacion": "Un curso práctico de **Micrometer 1.18.0**, el que trae Spring Boot 4.2.0, escrito a partir de su [documentación oficial](https://docs.micrometer.io/micrometer/reference/). Cada capítulo explica un tema, propone una práctica con su solución y termina con preguntas de repaso.\n\nLas prácticas se hacen sobre [clinica-veterinaria](https://github.com/vicente-priego-aviles/clinica-veterinaria-tutoriales): una aplicación pequeña de Spring Boot con arquitectura hexagonal que programa visitas y pide analíticas a un laboratorio simulado, que falla una de cada tres veces. Empieza sin ninguna métrica y en cada capítulo se mide algo más. Para hacerlas, clona el repositorio y crea tu rama desde la etiqueta `base-1`: `git switch -c tutorial/micrometer base-1`.\n\nDesde el capítulo 06 hace falta también [Docker](https://docs.docker.com/get-started/get-docker/), para arrancar Prometheus, Grafana y Zipkin.\n\nLos capítulos que llevan la etiqueta «Borrador» aún no están revisados. Lo que se ve en ellos se recoge en la [chuleta](/cursos/micrometer/chuleta/).",
   "borradores": true,
   "correccion": "Ejecuta `./mvnw verify`: tiene que compilar y pasar los tests. Después, compara tu código con la solución.",
   "cambios": {
@@ -17,6 +17,12 @@
       [
         "; el corrector usa 2)",
         ")"
+      ]
+    ],
+    "08": [
+      [
+        "El panel ya hecho está en `~/Proyectos/forja-skills/temas/observabilidad/micrometer/tutorial/soluciones/08/grafana/paneles/clinica.json`. Si copias ese archivo a `grafana/paneles/`, Grafana lo carga solo. Es más corto que el tuyo porque está escrito en el formato clásico de Grafana; el que exportas usa el nuevo, y los dos valen.",
+        "No hace falta que tu archivo sea igual a otro: basta con que lleve las cuatro consultas y que Grafana lo cargue. Compara el resultado con la imagen del capítulo."
       ]
     ]
   },
