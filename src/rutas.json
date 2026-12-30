@@ -67,8 +67,8 @@
       "titulo": "Docker",
       "itinerario": "herramientas",
       "tipo": "curso",
-      "href": null,
-      "publicado": false
+      "href": "/cursos/docker/",
+      "publicado": true
     },
     {
       "id": "podman",

@@ -1,0 +1,24 @@
+{
+  "tarjetas": 13,
+  "abiertas": 1,
+  "imagenes": [
+    {
+      "src": "/img/cursos/docker/premio/premio.svg",
+      "width": 853,
+      "height": 1080,
+      "alt": "Chuleta completa de Docker, hoja 1"
+    },
+    {
+      "src": "/img/cursos/docker/premio/premio-2.svg",
+      "width": 853,
+      "height": 1080,
+      "alt": "Chuleta completa de Docker, hoja 2"
+    },
+    {
+      "src": "/img/cursos/docker/premio/premio-3.svg",
+      "width": 853,
+      "height": 1080,
+      "alt": "Chuleta completa de Docker, hoja 3"
+    }
+  ]
+}

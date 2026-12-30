@@ -1,0 +1,39 @@
+{
+  "titulo": "Tutorial de Docker",
+  "tema": "Docker",
+  "itinerario": "herramientas",
+  "descripcion": "Aprende Docker desde el primer contenedor hasta publicar tus imágenes: volúmenes, redes, Dockerfile, Spring Boot y Compose, con prácticas.",
+  "presentacion": "Un curso práctico de **Docker 29**, pensado para quien programa en Java, con texto, ejemplos y diagramas propios, contrastado con la [documentación oficial](https://docs.docker.com/). Cada capítulo explica un tema, propone una práctica con su solución y termina con preguntas de repaso.\n\nNo hace falta saber nada de contenedores. Las prácticas van sobre la web y la aplicación de una clínica veterinaria: un script pequeño monta el punto de partida de cada una, y sus contenedores llevan un prefijo (`cap01-web`) para no mezclarse con los tuyos. Solo hacen falta Docker y una terminal; en Windows, Git Bash para los scripts.\n\nLos capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador» aún no están revisados. Lo que se ve en ellos se recoge en la [chuleta](/cursos/docker/chuleta/).",
+  "borradores": true,
+  "practicas": true,
+  "correccion": {
+    "01": "Comprueba el resultado. `docker ps -a` tiene que enseñar `cap01-web` en marcha, con el puerto `127.0.0.1:8090->80/tcp`, y ya no `cap01-vieja`. En [http://localhost:8090](http://localhost:8090) tiene que salir el horario de la clínica."
+  },
+  "cambios": {
+    "01": [
+      [
+        "- [ ] Prepara la práctica (la orden vale desde cualquier carpeta) y entra en `~/Proyectos/practicas-docker/cap01`:\n\n  ```bash\n  python3 -I ~/Proyectos/forja-skills/herramientas/practica.py docker preparar 01\n  ```\n",
+        "- [ ] Descarga el [script que monta la práctica](https://java-cadabra.github.io/practicas/docker/cap01.sh), échale un vistazo y lánzalo dentro de una carpeta nueva y vacía:\n\n  ```bash\n  curl -fLO https://java-cadabra.github.io/practicas/docker/cap01.sh\n  mkdir cap01 && cd cap01 && bash ../cap01.sh\n  ```\n\n  En Windows, usa Git Bash.\n"
+      ],
+      [
+        "- [ ] Cuando pase, borra",
+        "- [ ] Cuando esté bien, borra"
+      ]
+    ]
+  },
+  "cambios_svg": [
+    [
+      ">ACTUALIZAR<",
+      ">CURSO<"
+    ],
+    [
+      "Aquí solo sale lo estudiado: las tarjetas con candado se abren al estudiar su capítulo.",
+      "Las tarjetas con candado se abren al publicarse su capítulo."
+    ],
+    [
+      "estudio: estudiado → python3 -I herramientas/tutorial.py docker",
+      "java-cadabra.github.io/cursos/docker"
+    ]
+  ],
+  "licencia": "El texto, los ejemplos y los diagramas de este curso son propios. Las fuentes de cada capítulo están enlazadas al final y son de sus autores ([detalle](/licencias/docker.txt)). No es un curso oficial ni tiene relación con Docker, Inc. Docker y su logo son marcas de Docker, Inc."
+}

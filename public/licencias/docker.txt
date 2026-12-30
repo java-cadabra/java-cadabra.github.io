@@ -1,0 +1,13 @@
+Tutorial de Docker - https://java-cadabra.github.io/cursos/docker/
+
+El texto, los ejemplos y los diagramas de este curso son propios. No reproduce ninguna de sus fuentes: las usa para
+comprobar lo que explica y las enlaza al final de cada capítulo.
+
+Fuentes consultadas, con derechos de sus autores:
+
+- Documentación de Docker (https://docs.docker.com, https://github.com/docker/docs): licencia Apache-2.0.
+
+Los mensajes y las salidas de los ejemplos son de ejecutar Docker Engine 29.10.2 y la imagen oficial de nginx 1.30.9.
+
+Docker y su logo son marcas de Docker, Inc. El dibujo del logo es el de Simple Icons (https://simpleicons.org).
+nginx es una marca de F5, Inc. Este curso no es oficial ni tiene relación con Docker, Inc. ni con F5, Inc.
