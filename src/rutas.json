@@ -331,8 +331,8 @@
       "titulo": "Spring Framework",
       "itinerario": "spring",
       "tipo": "curso",
-      "href": null,
-      "publicado": false
+      "href": "/cursos/spring-framework/",
+      "publicado": true
     },
     {
       "id": "spring-security",
@@ -569,6 +569,16 @@
       "de": "spring-framework",
       "a": "spring-boot",
       "tipo": "conviene antes"
+    },
+    {
+      "de": "java-fundamentos",
+      "a": "spring-framework",
+      "tipo": "conviene antes"
+    },
+    {
+      "de": "maven",
+      "a": "spring-framework",
+      "tipo": "ayuda antes"
     },
     {
       "de": "hibernate",

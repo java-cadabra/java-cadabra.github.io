@@ -1,0 +1,30 @@
+{
+  "tarjetas": 16,
+  "abiertas": 2,
+  "imagenes": [
+    {
+      "src": "/img/cursos/spring-framework/premio/premio.svg",
+      "width": 853,
+      "height": 1080,
+      "alt": "Chuleta completa de Spring Framework, hoja 1"
+    },
+    {
+      "src": "/img/cursos/spring-framework/premio/premio-2.svg",
+      "width": 853,
+      "height": 1080,
+      "alt": "Chuleta completa de Spring Framework, hoja 2"
+    },
+    {
+      "src": "/img/cursos/spring-framework/premio/premio-3.svg",
+      "width": 853,
+      "height": 1080,
+      "alt": "Chuleta completa de Spring Framework, hoja 3"
+    },
+    {
+      "src": "/img/cursos/spring-framework/premio/premio-4.svg",
+      "width": 853,
+      "height": 1080,
+      "alt": "Chuleta completa de Spring Framework, hoja 4"
+    }
+  ]
+}

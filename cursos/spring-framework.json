@@ -1,0 +1,44 @@
+{
+  "titulo": "Tutorial de Spring Framework",
+  "tema": "Spring Framework",
+  "itinerario": "spring",
+  "descripcion": "Aprende lo que Spring hace por debajo, sin Spring Boot: el contenedor, los beans, la inyección de dependencias, los proxies y las transacciones.",
+  "presentacion": "Un curso práctico de **Spring Framework 7.1.1**, la versión que usa Spring Boot 4.2.1, escrito a partir de su [documentación oficial](https://docs.spring.io/spring-framework/reference/). Enseña lo que Spring hace por debajo, **sin Spring Boot**: cuando llegues a él, sabrás qué está haciendo por ti. Cada capítulo explica un tema, propone una práctica con su solución y termina con preguntas de repaso.\n\nLas prácticas se hacen sobre una clínica veterinaria mínima, que empieza en Java normal y crece en cada capítulo. El código de partida está en el capítulo 01. Hacen falta el JDK 25 y Maven.\n\nLos capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador» aún no están revisados. Lo que se ve en ellos se recoge en la [chuleta](/cursos/spring-framework/chuleta/).",
+  "borradores": true,
+  "correccion": "Ejecuta `mvn test`: tiene que compilar y pasar los tests. Después, compara tu código con la solución.",
+  "cambios": {
+    "01": [
+      [
+        "- [ ] Abre `~/Proyectos/practicas-spring/spring-framework`.",
+        "- [ ] Crea una carpeta con los archivos de «El código de partida», que está debajo de esta lista."
+      ],
+      [
+        "./mvnw -q compile exec:java",
+        "mvn -q compile exec:java"
+      ],
+      [
+        "con un commit en `practicas-spring`.",
+        "con un commit."
+      ],
+      [
+        "> Es el del proyecto de las prácticas. Si lo montas tú, estos son sus archivos. Falta `mvnw`: donde la práctica dice `./mvnw`, usa `mvn`.",
+        "> Crea cada archivo en la ruta indicada, dentro de una carpeta nueva."
+      ]
+    ]
+  },
+  "cambios_svg": [
+    [
+      ">ACTUALIZAR<",
+      ">CURSO<"
+    ],
+    [
+      "Aquí solo sale lo estudiado: las tarjetas con candado se abren al estudiar su capítulo.",
+      "Las tarjetas con candado se abren al publicarse su capítulo."
+    ],
+    [
+      "estudio: estudiado → python3 -I herramientas/tutorial.py spring-framework",
+      "java-cadabra.github.io/cursos/spring-framework"
+    ]
+  ],
+  "licencia": "Este curso adapta la [documentación oficial de Spring Framework](https://docs.spring.io/spring-framework/reference/), con su [licencia Apache 2.0](/licencias/spring-framework.txt). No es un curso oficial ni tiene relación con el proyecto Spring. Spring es una marca de Broadcom."
+}

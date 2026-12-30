@@ -30,6 +30,7 @@ const LOGOS: Record<string, SimpleIcon | string> = {
   postgresql: si.siPostgresql,
   spring: si.siSpring,
   "spring-boot": si.siSpringboot,
+  "spring-framework": si.siSpring,
   vaadin: si.siVaadin,
 };
 
