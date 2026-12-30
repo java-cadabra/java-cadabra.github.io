@@ -14,61 +14,66 @@
 <text x="92.0" y="76.0" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.50" font-weight="500" fill="#a9bdd7">Chuleta 1 de 3  •  Escribir aserciones  •  Diciembre de 2026</text>
 <rect x="750.3" y="40" width="74.7" height="25" rx="12.5" fill="#ebd8a5" fill-opacity=".13" stroke="#ebd8a5" stroke-opacity=".7"/>
 <text x="787.7" y="57.0" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="12.50" font-weight="700" fill="#ebd8a5" text-anchor="middle">v3.27.7</text>
-<rect x="14.0" y="101.0" width="407.0" height="216.0" rx="11" fill="#07111f"/>
+<rect x="14.0" y="101.0" width="407.0" height="270.0" rx="11" fill="#07111f"/>
 <path d="M14.0 141.0 V112.0 a11 11 0 0 1 11 -11 H410.0 a11 11 0 0 1 11 11 V141.0 Z" fill="url(#g0)"/>
 <path d="M14.0 141.0 H421.0" stroke="#4d9dff" stroke-opacity=".5"/>
-<rect x="14.0" y="101.0" width="407.0" height="216.0" rx="11" fill="none" stroke="#4d9dff" stroke-opacity=".7" stroke-width="1.2"/>
+<rect x="14.0" y="101.0" width="407.0" height="270.0" rx="11" fill="none" stroke="#4d9dff" stroke-opacity=".7" stroke-width="1.2"/>
 <g transform="translate(27.0,111.5) scale(.8)" fill="none" stroke="#4d9dff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3" /></g>
 <text x="56.0" y="126.4" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#4d9dff">EMPEZAR</text>
-<text x="27.0" y="166.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#4d9dff">›</text>
-<text x="43.0" y="166.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">assertThat(real)</text>
-<text x="196.6" y="166.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Recibe el valor real</text>
-<text x="27.0" y="193.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#4d9dff">›</text>
-<text x="43.0" y="193.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">.isEqualTo(esp)</text>
-<text x="196.6" y="193.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Son iguales</text>
-<text x="27.0" y="220.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#4d9dff">›</text>
-<text x="43.0" y="220.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">.isNotEqualTo(x)</text>
-<text x="196.6" y="220.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Son distintos</text>
-<text x="27.0" y="247.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#4d9dff">›</text>
-<text x="43.0" y="247.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">.isNull()</text>
-<text x="196.6" y="247.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Es nulo</text>
-<text x="27.0" y="274.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#4d9dff">›</text>
-<text x="43.0" y="274.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">.isNotNull()</text>
-<text x="196.6" y="274.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">No es nulo</text>
-<text x="27.0" y="301.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#4d9dff">›</text>
-<text x="43.0" y="301.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">.isIn(a, b)</text>
-<text x="196.6" y="301.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Es uno de esos</text>
-<rect x="432.0" y="101.0" width="407.0" height="216.0" rx="11" fill="#07111f"/>
+<text x="27.0" y="166.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.84" font-weight="700" fill="#4d9dff">›</text>
+<text x="43.0" y="166.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.20" font-weight="700" fill="#f2f5fb">assertThat(real)</text>
+<text x="183.1" y="166.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Recibe el valor real</text>
+<text x="27.0" y="193.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.84" font-weight="700" fill="#4d9dff">›</text>
+<text x="43.0" y="193.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.20" font-weight="700" fill="#f2f5fb">.isEqualTo(esp)</text>
+<text x="183.1" y="193.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Son iguales</text>
+<text x="27.0" y="220.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.84" font-weight="700" fill="#4d9dff">›</text>
+<text x="43.0" y="220.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.20" font-weight="700" fill="#f2f5fb">.isNotEqualTo(x)</text>
+<text x="183.1" y="220.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Son distintos</text>
+<text x="27.0" y="247.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.84" font-weight="700" fill="#4d9dff">›</text>
+<text x="43.0" y="247.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.20" font-weight="700" fill="#f2f5fb">.isNull()</text>
+<text x="183.1" y="247.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Es nulo</text>
+<text x="27.0" y="274.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.84" font-weight="700" fill="#4d9dff">›</text>
+<text x="43.0" y="274.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.20" font-weight="700" fill="#f2f5fb">.isNotNull()</text>
+<text x="183.1" y="274.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">No es nulo</text>
+<text x="27.0" y="301.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.84" font-weight="700" fill="#4d9dff">›</text>
+<text x="43.0" y="301.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.20" font-weight="700" fill="#f2f5fb">.isIn(a, b)</text>
+<text x="183.1" y="301.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Es uno de esos</text>
+<rect x="432.0" y="101.0" width="407.0" height="270.0" rx="11" fill="#07111f"/>
 <path d="M432.0 141.0 V112.0 a11 11 0 0 1 11 -11 H828.0 a11 11 0 0 1 11 11 V141.0 Z" fill="url(#g1)"/>
 <path d="M432.0 141.0 H839.0" stroke="#ad78ff" stroke-opacity=".5"/>
-<rect x="432.0" y="101.0" width="407.0" height="216.0" rx="11" fill="none" stroke="#ad78ff" stroke-opacity=".7" stroke-width="1.2"/>
+<rect x="432.0" y="101.0" width="407.0" height="270.0" rx="11" fill="none" stroke="#ad78ff" stroke-opacity=".7" stroke-width="1.2"/>
 <g transform="translate(445.0,111.5) scale(.8)" fill="none" stroke="#ad78ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z" />
   <line x1="7" y1="7" x2="7.01" y2="7" /></g>
 <text x="474.0" y="126.4" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#ad78ff">TEXTO, BOOLEANO Y AS</text>
-<text x="445.0" y="166.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ad78ff">›</text>
-<text x="461.0" y="166.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">.startsWith("a")</text>
-<text x="649.8" y="166.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">El texto empieza así</text>
-<text x="445.0" y="193.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ad78ff">›</text>
-<text x="461.0" y="193.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">.contains("a", "b")</text>
-<text x="649.8" y="193.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Contiene todos</text>
-<text x="445.0" y="220.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ad78ff">›</text>
-<text x="461.0" y="220.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">.doesNotContain("a")</text>
-<text x="649.8" y="220.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">No lo contiene</text>
-<text x="445.0" y="247.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ad78ff">›</text>
-<text x="461.0" y="247.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">.isTrue()</text>
-<text x="649.8" y="247.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Es verdadero</text>
-<text x="445.0" y="274.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ad78ff">›</text>
-<text x="461.0" y="274.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">.isFalse()</text>
-<text x="649.8" y="274.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Es falso</text>
-<text x="445.0" y="301.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ad78ff">›</text>
-<text x="461.0" y="301.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">.as("…").isTrue()</text>
-<text x="649.8" y="301.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Descripción, siempre antes</text>
-<g opacity=".45">
-<rect x="14.0" y="328.0" width="407.0" height="81.0" rx="11" fill="#07111f"/>
-<path d="M14.0 368.0 V339.0 a11 11 0 0 1 11 -11 H410.0 a11 11 0 0 1 11 11 V368.0 Z" fill="url(#g2)"/>
-<path d="M14.0 368.0 H421.0" stroke="#54d88a" stroke-opacity=".5"/>
-<rect x="14.0" y="328.0" width="407.0" height="81.0" rx="11" fill="none" stroke="#54d88a" stroke-opacity=".7" stroke-width="1.2"/>
-<g transform="translate(27.0,338.5) scale(.8)" fill="none" stroke="#54d88a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="21" x2="4" y2="14" />
+<text x="445.0" y="166.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.84" font-weight="700" fill="#ad78ff">›</text>
+<text x="461.0" y="166.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.20" font-weight="700" fill="#f2f5fb">.startsWith("a")</text>
+<text x="632.9" y="166.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">El texto empieza así</text>
+<text x="445.0" y="193.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.84" font-weight="700" fill="#ad78ff">›</text>
+<text x="461.0" y="193.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.20" font-weight="700" fill="#f2f5fb">.contains("a", "b")</text>
+<text x="632.9" y="193.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Contiene todos</text>
+<text x="445.0" y="220.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.84" font-weight="700" fill="#ad78ff">›</text>
+<text x="461.0" y="220.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.20" font-weight="700" fill="#f2f5fb">.doesNotContain("a")</text>
+<text x="632.9" y="220.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">No lo contiene</text>
+<text x="445.0" y="247.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.84" font-weight="700" fill="#ad78ff">›</text>
+<text x="461.0" y="247.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.20" font-weight="700" fill="#f2f5fb">.isTrue()</text>
+<text x="632.9" y="247.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Es verdadero</text>
+<text x="445.0" y="274.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.84" font-weight="700" fill="#ad78ff">›</text>
+<text x="461.0" y="274.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.20" font-weight="700" fill="#f2f5fb">.isFalse()</text>
+<text x="632.9" y="274.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Es falso</text>
+<text x="445.0" y="301.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.84" font-weight="700" fill="#ad78ff">›</text>
+<text x="461.0" y="301.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.20" font-weight="700" fill="#f2f5fb">.as("…").isTrue()</text>
+<text x="632.9" y="301.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Descripción, siempre antes</text>
+<text x="445.0" y="328.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.84" font-weight="700" fill="#ad78ff">›</text>
+<text x="461.0" y="328.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.20" font-weight="700" fill="#f2f5fb">.matches("\\d+")</text>
+<text x="632.9" y="328.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Todo cumple el patrón</text>
+<text x="445.0" y="355.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.84" font-weight="700" fill="#ad78ff">›</text>
+<text x="461.0" y="355.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.20" font-weight="700" fill="#f2f5fb">.isNotBlank()</text>
+<text x="632.9" y="355.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">No solo espacios</text>
+<rect x="14.0" y="382.0" width="407.0" height="324.0" rx="11" fill="#07111f"/>
+<path d="M14.0 422.0 V393.0 a11 11 0 0 1 11 -11 H410.0 a11 11 0 0 1 11 11 V422.0 Z" fill="url(#g2)"/>
+<path d="M14.0 422.0 H421.0" stroke="#54d88a" stroke-opacity=".5"/>
+<rect x="14.0" y="382.0" width="407.0" height="324.0" rx="11" fill="none" stroke="#54d88a" stroke-opacity=".7" stroke-width="1.2"/>
+<g transform="translate(27.0,392.5) scale(.8)" fill="none" stroke="#54d88a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="21" x2="4" y2="14" />
   <line x1="4" y1="10" x2="4" y2="3" />
   <line x1="12" y1="21" x2="12" y2="12" />
   <line x1="12" y1="8" x2="12" y2="3" />
@@ -77,28 +82,54 @@
   <line x1="1" y1="14" x2="7" y2="14" />
   <line x1="9" y1="8" x2="15" y2="8" />
   <line x1="17" y1="16" x2="23" y2="16" /></g>
-<text x="56.0" y="353.4" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#54d88a">NÚMEROS Y FECHAS</text>
-<g transform="translate(28.0,380.5) scale(.667)" fill="none" stroke="#c3d0e2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
-  <path d="M7 11V7a5 5 0 0 1 10 0v4" /></g>
-<text x="56.0" y="393.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Capítulo 02</text>
-</g>
+<text x="56.0" y="407.4" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#54d88a">NÚMEROS, FECHAS, OPTIONAL</text>
+<text x="27.0" y="447.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.84" font-weight="700" fill="#54d88a">›</text>
+<text x="43.0" y="447.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.20" font-weight="700" fill="#f2f5fb">.isPositive()</text>
+<text x="246.7" y="447.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Mayor que cero</text>
+<text x="27.0" y="474.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.84" font-weight="700" fill="#54d88a">›</text>
+<text x="43.0" y="474.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.20" font-weight="700" fill="#f2f5fb">.isGreaterThan(n)</text>
+<text x="246.7" y="474.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Mayor, sin el límite</text>
+<text x="27.0" y="501.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.84" font-weight="700" fill="#54d88a">›</text>
+<text x="43.0" y="501.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.20" font-weight="700" fill="#f2f5fb">.isBetween(a, b)</text>
+<text x="246.7" y="501.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Entre los dos, incluidos</text>
+<text x="27.0" y="528.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.84" font-weight="700" fill="#54d88a">›</text>
+<text x="43.0" y="528.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.20" font-weight="700" fill="#f2f5fb">.isCloseTo(n, within(m))</text>
+<text x="246.7" y="528.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Con margen</text>
+<text x="27.0" y="555.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.84" font-weight="700" fill="#54d88a">›</text>
+<text x="43.0" y="555.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.20" font-weight="700" fill="#f2f5fb">within(5, SECONDS)</text>
+<text x="246.7" y="555.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Margen de tiempo</text>
+<text x="27.0" y="582.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.84" font-weight="700" fill="#54d88a">›</text>
+<text x="43.0" y="582.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.20" font-weight="700" fill="#f2f5fb">.isEqualByComparingTo(n)</text>
+<text x="246.7" y="582.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">BigDecimal, solo la cantidad</text>
+<text x="27.0" y="609.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.84" font-weight="700" fill="#54d88a">›</text>
+<text x="43.0" y="609.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.20" font-weight="700" fill="#f2f5fb">.isEqualTo("2027-01-16")</text>
+<text x="246.7" y="609.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Fecha como texto</text>
+<text x="27.0" y="636.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.84" font-weight="700" fill="#54d88a">›</text>
+<text x="43.0" y="636.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.20" font-weight="700" fill="#f2f5fb">.isBefore(f)</text>
+<text x="246.7" y="636.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Anterior a la fecha</text>
+<text x="27.0" y="663.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.84" font-weight="700" fill="#54d88a">›</text>
+<text x="43.0" y="663.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.20" font-weight="700" fill="#f2f5fb">.contains(x)</text>
+<text x="246.7" y="663.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Valor del Optional</text>
+<text x="27.0" y="690.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.84" font-weight="700" fill="#54d88a">›</text>
+<text x="43.0" y="690.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.20" font-weight="700" fill="#f2f5fb">.isEmpty()</text>
+<text x="246.7" y="690.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Optional vacío</text>
 <g opacity=".45">
-<rect x="432.0" y="328.0" width="407.0" height="81.0" rx="11" fill="#07111f"/>
-<path d="M432.0 368.0 V339.0 a11 11 0 0 1 11 -11 H828.0 a11 11 0 0 1 11 11 V368.0 Z" fill="url(#g3)"/>
-<path d="M432.0 368.0 H839.0" stroke="#f4c84d" stroke-opacity=".5"/>
-<rect x="432.0" y="328.0" width="407.0" height="81.0" rx="11" fill="none" stroke="#f4c84d" stroke-opacity=".7" stroke-width="1.2"/>
-<g transform="translate(445.0,338.5) scale(.8)" fill="none" stroke="#f4c84d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" />
+<rect x="432.0" y="382.0" width="407.0" height="324.0" rx="11" fill="#07111f"/>
+<path d="M432.0 422.0 V393.0 a11 11 0 0 1 11 -11 H828.0 a11 11 0 0 1 11 11 V422.0 Z" fill="url(#g3)"/>
+<path d="M432.0 422.0 H839.0" stroke="#f4c84d" stroke-opacity=".5"/>
+<rect x="432.0" y="382.0" width="407.0" height="324.0" rx="11" fill="none" stroke="#f4c84d" stroke-opacity=".7" stroke-width="1.2"/>
+<g transform="translate(445.0,392.5) scale(.8)" fill="none" stroke="#f4c84d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" />
   <polyline points="3.27 6.96 12 12.01 20.73 6.96" />
   <line x1="12" y1="22.08" x2="12" y2="12" /></g>
-<text x="474.0" y="353.4" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f4c84d">EXCEPCIONES</text>
-<g transform="translate(446.0,380.5) scale(.667)" fill="none" stroke="#c3d0e2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+<text x="474.0" y="407.4" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f4c84d">EXCEPCIONES</text>
+<g transform="translate(446.0,556.0) scale(.667)" fill="none" stroke="#c3d0e2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
   <path d="M7 11V7a5 5 0 0 1 10 0v4" /></g>
-<text x="474.0" y="393.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Capítulo 03</text>
+<text x="474.0" y="568.2" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Capítulo 03</text>
 </g>
-<rect x="14" y="420.0" width="825" height="54" rx="10" fill="#071426" stroke="#385879"/>
-<g transform="translate(28,436.0) scale(.92)" fill="none" stroke="#ebd8a5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" /></g>
-<text x="54.0" y="442.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="12.00" font-weight="700" fill="#ebd8a5">TRUCO</text>
-<text x="116.0" y="442.5" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.40" font-weight="400" fill="#dbe5f2">Las tarjetas con candado se abren al publicarse su capítulo.</text>
-<text x="54.0" y="462.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="12.00" font-weight="700" fill="#8ba1bd">CURSO</text>
-<text x="138.2" y="462.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="11.60" font-weight="400" fill="#a9bdd7">java-cadabra.github.io/cursos/assertj</text>
+<rect x="14" y="717.0" width="825" height="54" rx="10" fill="#071426" stroke="#385879"/>
+<g transform="translate(28,733.0) scale(.92)" fill="none" stroke="#ebd8a5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" /></g>
+<text x="54.0" y="739.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="12.00" font-weight="700" fill="#ebd8a5">TRUCO</text>
+<text x="116.0" y="739.5" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.40" font-weight="400" fill="#dbe5f2">Las tarjetas con candado se abren al publicarse su capítulo.</text>
+<text x="54.0" y="759.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="12.00" font-weight="700" fill="#8ba1bd">CURSO</text>
+<text x="138.2" y="759.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="11.60" font-weight="400" fill="#a9bdd7">java-cadabra.github.io/cursos/assertj</text>
 </svg>

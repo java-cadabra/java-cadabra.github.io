@@ -5,7 +5,10 @@
   "descripcion": "Aprende a escribir aserciones con AssertJ que se leen como una frase y explican por qué falla un test, sobre una aplicación real.",
   "presentacion": "Un curso práctico de **AssertJ Core 3.27.7**, la versión que trae Spring Boot 4.2.0, escrito a partir de su [guía oficial](https://docs.assertj.dev/assertj-core/3.27/). Cada capítulo explica un tema, propone una práctica con su solución y termina con preguntas de repaso. Conviene haber hecho antes el [curso de JUnit](/cursos/junit/), al menos los dos primeros capítulos.\n\nLas prácticas se hacen sobre [clinica-veterinaria](https://github.com/vicente-priego-aviles/clinica-veterinaria-tutoriales): una aplicación pequeña de Spring Boot con arquitectura hexagonal y pocos tests. En cada capítulo escribes algunos de los que faltan. Para hacerlas, clona el repositorio y crea tu rama desde la etiqueta `base-1`: `git switch -c tutorial/assertj base-1`.\n\nLos capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador» aún no están revisados. Lo que se ve en ellos se recoge en la [chuleta](/cursos/assertj/chuleta/).",
   "borradores": true,
-  "correccion": "Ejecuta `./mvnw test`: tus tests tienen que estar en verde. Después, rompe a propósito lo que mira cada uno (otro nombre, el email en lugar del teléfono, una visita que nace cancelada…), comprueba que falla, lee el mensaje y deshaz el cambio. Por último, compara con la solución.",
+  "correccion": {
+    "01": "Ejecuta `./mvnw test`: tus tests tienen que estar en verde. Después, rompe a propósito lo que mira cada uno (otro nombre, el email en lugar del teléfono, una visita que nace cancelada…), comprueba que falla, lee el mensaje y deshaz el cambio. Por último, compara con la solución.",
+    "02": "Ejecuta `./mvnw test`: tus tests tienen que estar en verde. Después, rompe a propósito lo que mira cada uno (una referencia con una letra de más, un repositorio que devuelve otra mascota, la hora sin los minutos, un reloj adelantado un minuto…), comprueba que falla, lee el mensaje y deshaz el cambio. Por último, compara con la solución."
+  },
   "cambios": {
     "01": [
       [
@@ -14,6 +17,16 @@
       ],
       [
         "> [!info] Qué hace el corrector\n> Pasa tus tests con el código bueno y después los repite en copias con un error puesto a propósito: el email en lugar del teléfono, la especie en minúsculas, una visita que nace cancelada… En cada caso tiene que fallar el test que toca, y el de la visita tiene que nombrar al veterinario. Tu proyecto no se toca.\n\n",
+        ""
+      ]
+    ],
+    "02": [
+      [
+        "Abre `~/Proyectos/clinica-veterinaria-assertj`, en la rama `tutorial/assertj`, con la práctica del 01 hecha.",
+        "Abre tu copia de la clínica, en la rama `tutorial/assertj`, con la práctica del 01 hecha."
+      ],
+      [
+        "> [!info] Qué hace el corrector\n> Repite tus tests con errores puestos a propósito: una referencia con letras de más, un laboratorio que siempre da el mismo número, un repositorio que devuelve otra mascota, una hora sin los minutos y un reloj adelantado un minuto. Tu proyecto no se toca.\n\n",
         ""
       ]
     ]

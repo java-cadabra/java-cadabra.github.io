@@ -15,7 +15,7 @@ Los capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador�
 | N.º | Capítulo | Qué se aprende |
 |---|---|---|
 | 01 | [Primeros pasos](/cursos/assertj/01-primeros-pasos/) <span class="chip chip-borrador">borrador</span> | `assertThat`, el autocompletado, encadenar, `as` y el test que no comprueba nada |
-| 02 | Textos, números y fechas <span class="chip chip-proximamente">próximamente</span> | las aserciones de cada tipo, los márgenes y `Optional` |
+| 02 | [Textos, números y fechas](/cursos/assertj/02-textos-numeros-y-fechas/) <span class="chip chip-borrador">borrador</span> | las aserciones de cada tipo, los márgenes y `Optional` |
 | 03 | Excepciones <span class="chip chip-proximamente">próximamente</span> | `assertThatThrownBy`, `assertThatExceptionOfType`, el mensaje y la causa |
 
 ## Parte 2 · Listas y objetos
@@ -42,7 +42,7 @@ Los capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador�
 
 ## Tu premio al terminar
 
-Al terminar el curso te llevas su chuleta completa: 11 tarjetas con la sintaxis de cada capítulo (Empezar, Textos, booleanos y as, Números, fechas y Optional, Excepciones, Listas, Filtrar y extraer, Comparar objetos, Ver todos los fallos, Mensajes a medida, Aserciones propias, De JUnit a AssertJ). Ya hay 2 de 11 abiertas; las que llevan candado se abren al publicarse su capítulo. Lo visto hasta ahora, en tablas, está en la [chuleta](/cursos/assertj/chuleta/).
+Al terminar el curso te llevas su chuleta completa: 11 tarjetas con la sintaxis de cada capítulo (Empezar, Textos, booleanos y as, Números, fechas y Optional, Excepciones, Listas, Filtrar y extraer, Comparar objetos, Ver todos los fallos, Mensajes a medida, Aserciones propias, De JUnit a AssertJ). Ya hay 3 de 11 abiertas; las que llevan candado se abren al publicarse su capítulo. Lo visto hasta ahora, en tablas, está en la [chuleta](/cursos/assertj/chuleta/).
 
 <div class="premio-hojas not-content"><a class="ampliar" href="/img/cursos/assertj/premio/premio.svg"><img src="/img/cursos/assertj/premio/premio.svg" alt="Chuleta completa de AssertJ, hoja 1" width="853" height="1080" loading="lazy" /></a><a class="ampliar" href="/img/cursos/assertj/premio/premio-2.svg"><img src="/img/cursos/assertj/premio/premio-2.svg" alt="Chuleta completa de AssertJ, hoja 2" width="853" height="1080" loading="lazy" /></a><a class="ampliar" href="/img/cursos/assertj/premio/premio-3.svg"><img src="/img/cursos/assertj/premio/premio-3.svg" alt="Chuleta completa de AssertJ, hoja 3" width="853" height="1080" loading="lazy" /></a></div>
 
