@@ -1,0 +1,24 @@
+{
+  "tarjetas": 11,
+  "abiertas": 2,
+  "imagenes": [
+    {
+      "src": "/img/cursos/assertj/premio/premio.svg",
+      "width": 853,
+      "height": 1080,
+      "alt": "Chuleta completa de AssertJ, hoja 1"
+    },
+    {
+      "src": "/img/cursos/assertj/premio/premio-2.svg",
+      "width": 853,
+      "height": 1080,
+      "alt": "Chuleta completa de AssertJ, hoja 2"
+    },
+    {
+      "src": "/img/cursos/assertj/premio/premio-3.svg",
+      "width": 853,
+      "height": 1080,
+      "alt": "Chuleta completa de AssertJ, hoja 3"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "titulo": "Tutorial de AssertJ",
+  "tema": "AssertJ",
+  "itinerario": "testing",
+  "descripcion": "Aprende a escribir aserciones con AssertJ que se leen como una frase y explican por qué falla un test, sobre una aplicación real.",
+  "presentacion": "Un curso práctico de **AssertJ Core 3.27.7**, la versión que trae Spring Boot 4.2.0, escrito a partir de su [guía oficial](https://docs.assertj.dev/assertj-core/3.27/). Cada capítulo explica un tema, propone una práctica con su solución y termina con preguntas de repaso. Conviene haber hecho antes el [curso de JUnit](/cursos/junit/), al menos los dos primeros capítulos.\n\nLas prácticas se hacen sobre [clinica-veterinaria](https://github.com/vicente-priego-aviles/clinica-veterinaria-tutoriales): una aplicación pequeña de Spring Boot con arquitectura hexagonal y pocos tests. En cada capítulo escribes algunos de los que faltan. Para hacerlas, clona el repositorio y crea tu rama desde la etiqueta `base-1`: `git switch -c tutorial/assertj base-1`.\n\nLos capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador» aún no están revisados. Lo que se ve en ellos se recoge en la [chuleta](/cursos/assertj/chuleta/).",
+  "borradores": true,
+  "correccion": "Ejecuta `./mvnw test`: tus tests tienen que estar en verde. Después, rompe a propósito lo que mira cada uno (otro nombre, el email en lugar del teléfono, una visita que nace cancelada…), comprueba que falla, lee el mensaje y deshaz el cambio. Por último, compara con la solución.",
+  "cambios": {
+    "01": [
+      [
+        "Abre `~/Proyectos/clinica-veterinaria-assertj`. Ya está en la rama `tutorial/assertj`.",
+        "Clona [clinica-veterinaria](https://github.com/vicente-priego-aviles/clinica-veterinaria-tutoriales), ábrelo y crea tu rama desde la etiqueta `base-1`: `git switch -c tutorial/assertj base-1`."
+      ],
+      [
+        "> [!info] Qué hace el corrector\n> Pasa tus tests con el código bueno y después los repite en copias con un error puesto a propósito: el email en lugar del teléfono, la especie en minúsculas, una visita que nace cancelada… En cada caso tiene que fallar el test que toca, y el de la visita tiene que nombrar al veterinario. Tu proyecto no se toca.\n\n",
+        ""
+      ]
+    ]
+  },
+  "cambios_svg": [
+    [
+      ">ACTUALIZAR<",
+      ">CURSO<"
+    ],
+    [
+      "Aquí solo sale lo estudiado: las tarjetas con candado se abren al estudiar su capítulo.",
+      "Las tarjetas con candado se abren al publicarse su capítulo."
+    ],
+    [
+      "estudio: estudiado → python3 -I herramientas/tutorial.py assertj",
+      "java-cadabra.github.io/cursos/assertj"
+    ]
+  ],
+  "licencia": "Este curso adapta la [guía oficial de AssertJ](https://docs.assertj.dev/assertj-core/3.27/), con su [licencia Apache 2.0](/licencias/assertj.txt). No es un curso oficial ni tiene relación con el proyecto AssertJ, al que pertenece el logo."
+}

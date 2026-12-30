@@ -123,8 +123,8 @@
       "titulo": "AssertJ",
       "itinerario": "testing",
       "tipo": "curso",
-      "href": null,
-      "publicado": false
+      "href": "/cursos/assertj/",
+      "publicado": true
     },
     {
       "id": "mockito",

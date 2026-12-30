@@ -4,6 +4,7 @@ import type { SimpleIcon } from "simple-icons";
 /** Logos por etiqueta. Un SimpleIcon se dibuja con su color oficial; una ruta es un logo propio de public/logos/tecnologias. */
 const LOGOS: Record<string, SimpleIcon | string> = {
   archunit: "/logos/tecnologias/archunit.svg",
+  assertj: "/logos/tecnologias/assertj.svg", // el oficial (icon.svg de assertj/assertj, Apache 2.0)
   likec4: "/logos/tecnologias/likec4.svg",
   lombok: "/logos/tecnologias/lombok.png",
   micrometer: "/logos/tecnologias/micrometer.svg",
