@@ -123,6 +123,22 @@ Si dejas la `base-url` con `http://`, el cliente va a esa dirección y no mira e
 
 </div>
 
+### Una dependencia que cambia otra cosa
+
+Con Eureka llega de rebote otra biblioteca para hacer peticiones, Apache HttpClient, y Spring la usa en cuanto la ve. Por defecto solo abre **cinco conexiones a la vez con cada instancia**. Las demás peticiones esperan su turno, sin ningún aviso.
+
+Pedir treinta análisis a la vez a un laboratorio tardaba 2,2 segundos. Con Eureka recién añadido, 12,6. Para volver al cliente de Java, que no tiene ese límite, se dice en la configuración de la clínica:
+
+```yaml
+spring:
+  http:
+    clients:
+      imperative:
+        factory: jdk
+```
+
+Merece la pena medir después de añadir una dependencia, aunque no hayas tocado el código.
+
 ### Repartir
 
 Con dos instancias hay que elegir a cuál llamar. Lo hace el balanceador, **Spring Cloud LoadBalancer**, que viene con el cliente de Eureka, y por defecto va por turnos: una vez a cada una. Con 24 análisis seguidos, en la prueba salieron 12 y 12.
@@ -253,7 +269,7 @@ La práctica se hace sobre `clinica-microservicios`, que se publicará con el cu
   3. Pon en su `application.yml`, a la altura de `spring`, el bloque `eureka` de «Apuntarse». No es el del registro.
 
 - [ ] Solo en la clínica:
-  1. Borra la `base-url` y desactiva la caché del balanceador, como has visto arriba.
+  1. Borra la `base-url`, desactiva la caché del balanceador y elige el cliente de Java, como has visto arriba.
   2. En `LaboratorioHttp`, trata también el caso de que no haya ninguna instancia.
 
 - [ ] Arranca el laboratorio en una **tercera terminal**:
@@ -379,6 +395,13 @@ Nada: todo sigue yendo a la primera. Con una dirección `http://` el cliente no 
 </details>
 
 <details class="aviso pregunta">
+<summary>Añades Eureka y, con muchos análisis a la vez, todo va más lento. ¿Por qué?</summary>
+
+Con Eureka llega otro cliente HTTP, que abre cinco conexiones por instancia. Las demás peticiones hacen cola. Se arregla con `spring.http.clients.imperative.factory: jdk`.
+
+</details>
+
+<details class="aviso pregunta">
 <summary>¿Pueden compartir base de datos dos instancias del laboratorio?</summary>
 
 Sí, son el mismo servicio. Lo que no pueden es guardar cosas en memoria y esperar que la otra las vea.
@@ -420,6 +443,6 @@ No: es la autoconservación. Si faltan muchos latidos a la vez, Eureka sospecha 
 - En inglés: [Spring Cloud Netflix](https://docs.spring.io/spring-cloud-netflix/reference/spring-cloud-netflix.html), con el servidor y el cliente de Eureka, sus tiempos y cómo protegerlo.
 - En inglés: [Spring Cloud LoadBalancer](https://docs.spring.io/spring-cloud-commons/reference/spring-cloud-commons/loadbalancer.html), con los clientes HTTP de Spring y la caché que conviene quitar con Eureka.
 - En inglés: [Spring Cloud 2026.0](https://docs.spring.io/spring-cloud-release/reference/2026.0/), con el Spring Boot que le corresponde.
-- Medido o probado con Java 25, Spring Boot 4.2.1, Spring Cloud 2026.0.1 y PostgreSQL 18.7: el reparto, los tiempos de la tabla, la autoconservación y el 500 sin instancias.
+- Medido o probado con Java 25, Spring Boot 4.2.1, Spring Cloud 2026.0.1 y PostgreSQL 18.7: el reparto, el límite de conexiones, los tiempos de la tabla, la autoconservación y el 500 sin instancias.
 
 </details>
