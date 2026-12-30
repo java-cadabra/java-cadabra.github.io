@@ -17,7 +17,7 @@ Los capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador�
 | N.º | Capítulo | Qué se aprende |
 |---|---|---|
 | 01 | [Primeros pasos](/cursos/mockito/01-primeros-pasos/) <span class="chip chip-borrador">borrador</span> | qué es un mock, `when`, `verify` y qué no conviene simular |
-| 02 | Mockito con JUnit <span class="chip chip-proximamente">próximamente</span> | `@Mock`, `@InjectMocks` y las respuestas que sobran |
+| 02 | [Mockito con JUnit](/cursos/mockito/02-mockito-con-junit/) <span class="chip chip-borrador">borrador</span> | `@Mock`, `@InjectMocks` y las respuestas que sobran |
 | 03 | Verificar llamadas <span class="chip chip-proximamente">próximamente</span> | `times`, `never`, el orden y no pasarse verificando |
 | 04 | Los argumentos <span class="chip chip-proximamente">próximamente</span> | los matchers, `ArgumentCaptor` y `assertArg` |
 
@@ -46,7 +46,7 @@ Los capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador�
 
 ## Tu premio al terminar
 
-Al terminar el curso te llevas su chuleta completa: 12 tarjetas con la sintaxis de cada capítulo (Empezar, ¿hace falta un mock?, Mockito con JUnit, Verificar llamadas, Los argumentos, Fallos y respuestas seguidas, Respuestas calculadas, Mock, objeto real o doble propio, Spies, Estáticos, constructores y finales, Tests que se leen y se depuran, Spring boot). Ya hay 2 de 12 abiertas; las que llevan candado se abren al publicarse su capítulo. Lo visto hasta ahora, en tablas, está en la [chuleta](/cursos/mockito/chuleta/).
+Al terminar el curso te llevas su chuleta completa: 12 tarjetas con la sintaxis de cada capítulo (Empezar, ¿hace falta un mock?, Mockito con JUnit, Verificar llamadas, Los argumentos, Fallos y respuestas seguidas, Respuestas calculadas, Mock, objeto real o doble propio, Spies, Estáticos, constructores y finales, Tests que se leen y se depuran, Spring boot). Ya hay 3 de 12 abiertas; las que llevan candado se abren al publicarse su capítulo. Lo visto hasta ahora, en tablas, está en la [chuleta](/cursos/mockito/chuleta/).
 
 <div class="premio-hojas not-content"><a class="ampliar" href="/img/cursos/mockito/premio/premio.svg"><img src="/img/cursos/mockito/premio/premio.svg" alt="Chuleta completa de Mockito, hoja 1" width="853" height="1080" loading="lazy" /></a><a class="ampliar" href="/img/cursos/mockito/premio/premio-2.svg"><img src="/img/cursos/mockito/premio/premio-2.svg" alt="Chuleta completa de Mockito, hoja 2" width="853" height="1080" loading="lazy" /></a><a class="ampliar" href="/img/cursos/mockito/premio/premio-3.svg"><img src="/img/cursos/mockito/premio/premio-3.svg" alt="Chuleta completa de Mockito, hoja 3" width="853" height="1080" loading="lazy" /></a></div>
 

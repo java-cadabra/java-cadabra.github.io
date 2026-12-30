@@ -9,3 +9,7 @@ Todavía no hay capítulos revisados: aquí está la sintaxis de cada capítulo 
 ### [01 · Primeros pasos con Mockito](/cursos/mockito/01-primeros-pasos/)
 
 <img src="/img/cursos/mockito/comunes/01-chuleta.svg" alt="Chuleta del capítulo 01" width="853" height="299" loading="lazy" />
+
+### [02 · Mockito con JUnit](/cursos/mockito/02-mockito-con-junit/)
+
+<img src="/img/cursos/mockito/comunes/02-chuleta.svg" alt="Chuleta del capítulo 02" width="853" height="353" loading="lazy" />

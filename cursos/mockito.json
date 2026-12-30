@@ -6,7 +6,8 @@
   "presentacion": "Un curso práctico de **Mockito 5.25.0**, escrito a partir de su [documentación oficial](https://javadoc.io/doc/org.mockito/mockito-core/5.25.0/org.mockito/org/mockito/Mockito.html) y de su [wiki](https://github.com/mockito/mockito/wiki). Cada capítulo explica un tema, propone una práctica con su solución y termina con preguntas de repaso. También responde a una pregunta que se olvida a menudo: si hace falta un mock.\n\nConviene haber hecho antes el [curso de JUnit](/cursos/junit/), al menos los tres primeros capítulos, y el primero del [de AssertJ](/cursos/assertj/).\n\nLas prácticas se hacen sobre [clinica-veterinaria](https://github.com/vicente-priego-aviles/clinica-veterinaria-tutoriales): una aplicación pequeña de Spring Boot con arquitectura hexagonal y pocos tests. Para hacerlas, clona el repositorio, crea tu rama desde la etiqueta `base-1` con `git switch -c tutorial/mockito base-1` y añade `<mockito.version>5.25.0</mockito.version>` a las `<properties>` del `pom.xml`.\n\nLos capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador» aún no están revisados. Lo que se ve en ellos se recoge en la [chuleta](/cursos/mockito/chuleta/).",
   "borradores": true,
   "correccion": {
-    "01": "Ejecuta `./mvnw test`: tienen que salir 9 tests en verde. Después, rompe a propósito `VisitaServicio` y comprueba que falla el test que toca: haz que `solicitarAnalitica` pida la analítica de `VisitaId.nuevo()`, cambia el `orElseThrow(…)` de `buscar` por `orElse(null)` o quita la línea que cancela la visita. Deshaz cada cambio antes del siguiente. Por último, compara con la solución."
+    "01": "Ejecuta `./mvnw test`: tienen que salir 9 tests en verde. Después, rompe a propósito `VisitaServicio` y comprueba que falla el test que toca: haz que `solicitarAnalitica` pida la analítica de `VisitaId.nuevo()`, cambia el `orElseThrow(…)` de `buscar` por `orElse(null)` o quita la línea que cancela la visita. Deshaz cada cambio antes del siguiente. Por último, compara con la solución.",
+    "02": "Ejecuta `./mvnw test`: tienen que salir 11 tests en verde. Después, rompe a propósito `VisitaServicio` y comprueba que falla el test que toca: haz que `solicitarAnalitica` pida la analítica de `VisitaId.nuevo()`, cambia por `false` la condición que mira si la hora está ocupada y, luego, la que mira si existe la mascota. Deshaz cada cambio antes del siguiente. Por último, compara con la solución."
   },
   "cambios": {
     "01": [
@@ -20,6 +21,16 @@
       ],
       [
         "> [!info] Qué hace el corrector\n> Pasa tus tests con el código bueno y después los repite en copias con un error puesto a propósito: se pide la analítica de otra visita, falta el aviso de que no existe, la visita no se guarda… En cada caso tiene que fallar el test que toca. También mira que `Visita`, `VisitaMapper` y el reloj no sean mocks. Tu proyecto no se toca.\n\n",
+        ""
+      ]
+    ],
+    "02": [
+      [
+        "Abre `~/Proyectos/clinica-veterinaria-mockito`, en la rama",
+        "Abre tu copia de la clínica, en la rama"
+      ],
+      [
+        "> [!info] Qué hace el corrector\n> Mira que los mocks se creen con `@Mock`, que el servicio se cree con `new` y que no hayas desactivado el modo estricto. Después repite tus tests con errores puestos a propósito: no se comprueba si la hora está libre, se mira la de otro veterinario, no se avisa de que la mascota no existe… Tu proyecto no se toca.\n\n",
         ""
       ]
     ]
