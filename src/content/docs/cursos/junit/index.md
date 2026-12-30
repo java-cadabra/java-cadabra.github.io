@@ -1,6 +1,6 @@
 ---
 title: "Tutorial de JUnit"
-description: "Aprende a escribir tests en Java con JUnit 6, desde el primer test hasta organizarlos en grupos, sobre una aplicación real."
+description: "Aprende a escribir tests en Java con JUnit 6, desde el primer test hasta los parametrizados, repetidos y dinámicos, sobre una aplicación real."
 sidebar: {"order": 0, "label": "Presentación", "attrs": {"class": "icono icono-presentacion"}}
 ---
 
@@ -22,9 +22,9 @@ Los capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador�
 
 | N.º | Capítulo | Qué se aprende |
 |---|---|---|
-| 04 | Tests parametrizados <span class="chip chip-proximamente">próximamente</span> | `@ValueSource`, `@EnumSource` y `@CsvSource` |
-| 05 | Parametrizados a fondo <span class="chip chip-proximamente">próximamente</span> | `@MethodSource`, conversión de argumentos y clases parametrizadas |
-| 06 | Repetidos y dinámicos <span class="chip chip-proximamente">próximamente</span> | `@RepeatedTest` y `@TestFactory` |
+| 04 | [Tests parametrizados](/cursos/junit/04-tests-parametrizados/) <span class="chip chip-borrador">borrador</span> | `@ValueSource`, `@EnumSource` y `@CsvSource` |
+| 05 | [Parametrizados a fondo](/cursos/junit/05-parametrizados-a-fondo/) <span class="chip chip-borrador">borrador</span> | `@MethodSource`, conversión de argumentos y clases parametrizadas |
+| 06 | [Repetidos y dinámicos](/cursos/junit/06-repetidos-y-dinamicos/) <span class="chip chip-borrador">borrador</span> | `@RepeatedTest` y `@TestFactory` |
 
 ## Parte 3 · Controlar la ejecución
 
@@ -44,9 +44,9 @@ Los capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador�
 
 ## Tu premio al terminar
 
-Al terminar el curso te llevas su chuleta completa: 12 tarjetas con la sintaxis de cada capítulo (Empezar, Aserciones, Excepciones, Organizar, Parametrizados, Más fuentes de argumentos, Repetidos y dinámicos, Condiciones, Etiquetas, orden y timeouts, Extensiones, Spring boot, En paralelo). Ya hay 4 de 12 abiertas; las que llevan candado se abren al publicarse su capítulo. Lo visto hasta ahora, en tablas, está en la [chuleta](/cursos/junit/chuleta/).
+Al terminar el curso te llevas su chuleta completa: 12 tarjetas con la sintaxis de cada capítulo (Empezar, Aserciones, Excepciones, Organizar, Parametrizados, Más fuentes de argumentos, Repetidos y dinámicos, Condiciones, Etiquetas, orden y timeouts, Extensiones, Spring boot, En paralelo). Ya hay 7 de 12 abiertas; las que llevan candado se abren al publicarse su capítulo. Lo visto hasta ahora, en tablas, está en la [chuleta](/cursos/junit/chuleta/).
 
-<div class="premio-hojas not-content"><a class="ampliar" href="/img/cursos/junit/premio/premio.svg"><img src="/img/cursos/junit/premio/premio.svg" alt="Chuleta completa de JUnit" width="853" height="1080" loading="lazy" /></a></div>
+<div class="premio-hojas not-content"><a class="ampliar" href="/img/cursos/junit/premio/premio.svg"><img src="/img/cursos/junit/premio/premio.svg" alt="Chuleta completa de JUnit, hoja 1" width="853" height="1080" loading="lazy" /></a><a class="ampliar" href="/img/cursos/junit/premio/premio-2.svg"><img src="/img/cursos/junit/premio/premio-2.svg" alt="Chuleta completa de JUnit, hoja 2" width="853" height="1080" loading="lazy" /></a><a class="ampliar" href="/img/cursos/junit/premio/premio-3.svg"><img src="/img/cursos/junit/premio/premio-3.svg" alt="Chuleta completa de JUnit, hoja 3" width="853" height="1080" loading="lazy" /></a></div>
 
 ## Licencia
 

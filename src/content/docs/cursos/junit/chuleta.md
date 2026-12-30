@@ -17,3 +17,15 @@ Todavía no hay capítulos revisados: aquí está la sintaxis de cada capítulo 
 ### [03 · Organizar los tests](/cursos/junit/03-organizar-los-tests/)
 
 <img src="/img/cursos/junit/comunes/03-chuleta.svg" alt="Chuleta del capítulo 03" width="853" height="353" loading="lazy" />
+
+### [04 · Tests parametrizados](/cursos/junit/04-tests-parametrizados/)
+
+<img src="/img/cursos/junit/comunes/04-chuleta.svg" alt="Chuleta del capítulo 04" width="853" height="380" loading="lazy" />
+
+### [05 · Parametrizados a fondo](/cursos/junit/05-parametrizados-a-fondo/)
+
+<img src="/img/cursos/junit/comunes/05-chuleta.svg" alt="Chuleta del capítulo 05" width="853" height="380" loading="lazy" />
+
+### [06 · Repetidos y dinámicos](/cursos/junit/06-repetidos-y-dinamicos/)
+
+<img src="/img/cursos/junit/comunes/06-chuleta.svg" alt="Chuleta del capítulo 06" width="853" height="326" loading="lazy" />

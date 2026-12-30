@@ -1,12 +1,24 @@
 {
   "tarjetas": 12,
-  "abiertas": 4,
+  "abiertas": 7,
   "imagenes": [
     {
       "src": "/img/cursos/junit/premio/premio.svg",
       "width": 853,
       "height": 1080,
-      "alt": "Chuleta completa de JUnit"
+      "alt": "Chuleta completa de JUnit, hoja 1"
+    },
+    {
+      "src": "/img/cursos/junit/premio/premio-2.svg",
+      "width": 853,
+      "height": 1080,
+      "alt": "Chuleta completa de JUnit, hoja 2"
+    },
+    {
+      "src": "/img/cursos/junit/premio/premio-3.svg",
+      "width": 853,
+      "height": 1080,
+      "alt": "Chuleta completa de JUnit, hoja 3"
     }
   ]
 }
