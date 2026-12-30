@@ -1,0 +1,24 @@
+{
+  "tarjetas": 12,
+  "abiertas": 2,
+  "imagenes": [
+    {
+      "src": "/img/cursos/mockito/premio/premio.svg",
+      "width": 853,
+      "height": 1080,
+      "alt": "Chuleta completa de Mockito, hoja 1"
+    },
+    {
+      "src": "/img/cursos/mockito/premio/premio-2.svg",
+      "width": 853,
+      "height": 1080,
+      "alt": "Chuleta completa de Mockito, hoja 2"
+    },
+    {
+      "src": "/img/cursos/mockito/premio/premio-3.svg",
+      "width": 853,
+      "height": 1080,
+      "alt": "Chuleta completa de Mockito, hoja 3"
+    }
+  ]
+}

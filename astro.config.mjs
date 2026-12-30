@@ -48,6 +48,7 @@ export default defineConfig({
         { label: "Microservicios con Spring", collapsed: true, items: [{ autogenerate: { directory: "cursos/microservicios" } }] },
         { label: "JUnit", collapsed: true, items: [{ autogenerate: { directory: "cursos/junit" } }] },
         { label: "AssertJ", collapsed: true, items: [{ autogenerate: { directory: "cursos/assertj" } }] },
+        { label: "Mockito", collapsed: true, items: [{ autogenerate: { directory: "cursos/mockito" } }] },
         { label: "Java: fundamentos", collapsed: true, items: [{ autogenerate: { directory: "cursos/java-fundamentos" } }] },
         { label: "Linting en Java", collapsed: true, items: [{ autogenerate: { directory: "cursos/linting-java" } }] },
         { label: "Lombok", collapsed: true, items: [{ autogenerate: { directory: "cursos/lombok" } }] },

@@ -131,8 +131,8 @@
       "titulo": "Mockito",
       "itinerario": "testing",
       "tipo": "curso",
-      "href": null,
-      "publicado": false
+      "href": "/cursos/mockito/",
+      "publicado": true
     },
     {
       "id": "testcontainers",

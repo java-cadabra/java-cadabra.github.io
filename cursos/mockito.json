@@ -1,0 +1,42 @@
+{
+  "titulo": "Tutorial de Mockito",
+  "tema": "Mockito",
+  "itinerario": "testing",
+  "descripcion": "Aprende a probar una clase de Java sin depender de las demás con Mockito, y a saber cuándo no conviene usar un mock.",
+  "presentacion": "Un curso práctico de **Mockito 5.25.0**, escrito a partir de su [documentación oficial](https://javadoc.io/doc/org.mockito/mockito-core/5.25.0/org.mockito/org/mockito/Mockito.html) y de su [wiki](https://github.com/mockito/mockito/wiki). Cada capítulo explica un tema, propone una práctica con su solución y termina con preguntas de repaso. También responde a una pregunta que se olvida a menudo: si hace falta un mock.\n\nConviene haber hecho antes el [curso de JUnit](/cursos/junit/), al menos los tres primeros capítulos, y el primero del [de AssertJ](/cursos/assertj/).\n\nLas prácticas se hacen sobre [clinica-veterinaria](https://github.com/vicente-priego-aviles/clinica-veterinaria-tutoriales): una aplicación pequeña de Spring Boot con arquitectura hexagonal y pocos tests. Para hacerlas, clona el repositorio, crea tu rama desde la etiqueta `base-1` con `git switch -c tutorial/mockito base-1` y añade `<mockito.version>5.25.0</mockito.version>` a las `<properties>` del `pom.xml`.\n\nLos capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador» aún no están revisados. Lo que se ve en ellos se recoge en la [chuleta](/cursos/mockito/chuleta/).",
+  "borradores": true,
+  "correccion": {
+    "01": "Ejecuta `./mvnw test`: tienen que salir 9 tests en verde. Después, rompe a propósito `VisitaServicio` y comprueba que falla el test que toca: haz que `solicitarAnalitica` pida la analítica de `VisitaId.nuevo()`, cambia el `orElseThrow(…)` de `buscar` por `orElse(null)` o quita la línea que cancela la visita. Deshaz cada cambio antes del siguiente. Por último, compara con la solución."
+  },
+  "cambios": {
+    "01": [
+      [
+        "Abre `~/Proyectos/clinica-veterinaria-mockito`. Ya está en la rama `tutorial/mockito`, con Mockito 5.25.0.",
+        "Clona [clinica-veterinaria](https://github.com/vicente-priego-aviles/clinica-veterinaria-tutoriales), ábrelo y crea tu rama desde la etiqueta `base-1`: `git switch -c tutorial/mockito base-1`. En el `pom.xml`, añade `<mockito.version>5.25.0</mockito.version>` dentro de `<properties>`."
+      ],
+      [
+        "Spring Boot 4.2.0 usa la 5.24.0; esta rama la sube a la 5.25.0 con una propiedad del `pom.xml`:",
+        "Spring Boot 4.2.0 usa la 5.24.0; aquí se sube a la 5.25.0 con una propiedad del `pom.xml`:"
+      ],
+      [
+        "> [!info] Qué hace el corrector\n> Pasa tus tests con el código bueno y después los repite en copias con un error puesto a propósito: se pide la analítica de otra visita, falta el aviso de que no existe, la visita no se guarda… En cada caso tiene que fallar el test que toca. También mira que `Visita`, `VisitaMapper` y el reloj no sean mocks. Tu proyecto no se toca.\n\n",
+        ""
+      ]
+    ]
+  },
+  "cambios_svg": [
+    [
+      ">ACTUALIZAR<",
+      ">CURSO<"
+    ],
+    [
+      "Aquí solo sale lo estudiado: las tarjetas con candado se abren al estudiar su capítulo.",
+      "Las tarjetas con candado se abren al publicarse su capítulo."
+    ],
+    [
+      "estudio: estudiado → python3 -I herramientas/tutorial.py mockito",
+      "java-cadabra.github.io/cursos/mockito"
+    ]
+  ],
+  "licencia": "Este curso adapta la [documentación oficial de Mockito](https://javadoc.io/doc/org.mockito/mockito-core/5.25.0/org.mockito/org/mockito/Mockito.html), con su [licencia MIT](/licencias/mockito.txt). No es un curso oficial ni tiene relación con el proyecto Mockito, al que pertenece el logo."
+}

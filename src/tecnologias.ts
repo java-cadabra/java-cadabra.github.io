@@ -9,6 +9,7 @@ const LOGOS: Record<string, SimpleIcon | string> = {
   lombok: "/logos/tecnologias/lombok.png",
   mapstruct: "/logos/tecnologias/mapstruct.png", // el de la organización mapstruct en GitHub
   micrometer: "/logos/tecnologias/micrometer.svg",
+  mockito: "/logos/tecnologias/mockito.png", // el vaso del logo oficial (mockito/mockito, MIT)
   bpmn: "/logos/tecnologias/bpmn.svg", // propio: BPMN no tiene un logo que se pueda usar
   "linting-java": "/logos/tecnologias/linting-java.svg", // list-checks, de Lucide (ISC): el linting no tiene logo
   camunda: si.siCamunda,
