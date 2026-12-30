@@ -27,29 +27,29 @@ Los capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador�
 | 06 | [Vistas y predicados](/cursos/likec4/06-vistas-y-predicados/) <span class="chip chip-borrador">borrador</span> | vistas de elemento, `include` y `exclude`, `*`, `.*`, `.**` y `where` |
 | 07 | [Estilos, notaciones y Markdown](/cursos/likec4/07-estilos-notaciones-y-markdown/) <span class="chip chip-borrador">borrador</span> | estilos del modelo y de las vistas, iconos, notaciones, descripciones y enlaces |
 | 08 | [Layout y organización](/cursos/likec4/08-layout-y-organizacion/) <span class="chip chip-borrador">borrador</span> | layout automático y manual, grupos y organizar las vistas |
-| 09 | Vistas dinámicas <span class="chip chip-proximamente">próximamente</span> | pasos, respuestas, `parallel`, notas y la variante de secuencia |
-| 10 | Despliegue <span class="chip chip-proximamente">próximamente</span> | nodos, instancias, relaciones físicas y vistas de despliegue |
+| 09 | [Vistas dinámicas](/cursos/likec4/09-vistas-dinamicas/) <span class="chip chip-borrador">borrador</span> | pasos, respuestas, `parallel`, notas y la variante de secuencia |
+| 10 | [Despliegue](/cursos/likec4/10-despliegue/) <span class="chip chip-borrador">borrador</span> | nodos, instancias, relaciones físicas y vistas de despliegue |
 
 ## Parte 3 · El proyecto y las herramientas
 
 | N.º | Capítulo | Qué se aprende |
 |---|---|---|
-| 11 | Configuración y proyectos <span class="chip chip-proximamente">próximamente</span> | archivos de configuración, `include` y `exclude`, varios proyectos e `import` |
-| 12 | La CLI <span class="chip chip-proximamente">próximamente</span> | `validate`, `format`, `export` (PNG, JSON, draw.io) y Docker |
-| 13 | Publicar y CI <span class="chip chip-proximamente">próximamente</span> | `build`, la ruta base, GitHub Pages y la acción de GitHub |
-| 14 | Planificar cambios con diffs <span class="chip chip-proximamente">próximamente</span> | `diff`, añadir y quitar, y aplicar los cambios |
+| 11 | [Configuración y proyectos](/cursos/likec4/11-configuracion-y-proyectos/) <span class="chip chip-borrador">borrador</span> | archivos de configuración, `include` y `exclude`, varios proyectos e `import` |
+| 12 | [La CLI](/cursos/likec4/12-la-cli/) <span class="chip chip-borrador">borrador</span> | `validate`, `format`, `export` (PNG, JSON, draw.io) y Docker |
+| 13 | [Publicar y CI](/cursos/likec4/13-publicar-y-ci/) <span class="chip chip-borrador">borrador</span> | `build`, la ruta base, GitHub Pages y la acción de GitHub |
+| 14 | [Planificar cambios con diffs](/cursos/likec4/14-planificar-cambios-con-diffs/) <span class="chip chip-borrador">borrador</span> | `diff`, añadir y quitar, y aplicar los cambios |
 
 ## Parte 4 · Avanzado (opcional)
 
 | N.º | Capítulo | Qué se aprende |
 |---|---|---|
-| 15 | Incrustar diagramas en una aplicación <span class="chip chip-proximamente">próximamente</span> | Vite, React, web components, configuración de la aplicación y personalización |
-| 16 | El modelo en código <span class="chip chip-proximamente">próximamente</span> | Model API, builder, edición y generación de código |
-| 17 | IA y MCP <span class="chip chip-proximamente">próximamente</span> | el servidor MCP, las skills de agentes y `likec4-forja` |
+| 15 | [Incrustar diagramas en una aplicación](/cursos/likec4/15-incrustar-diagramas/) <span class="chip chip-borrador">borrador</span> | Vite, React, web components, configuración de la aplicación y personalización |
+| 16 | [El modelo en código](/cursos/likec4/16-el-modelo-en-codigo/) <span class="chip chip-borrador">borrador</span> | Model API, builder, edición y generación de código |
+| 17 | [IA y MCP](/cursos/likec4/17-ia-y-mcp/) <span class="chip chip-borrador">borrador</span> | el servidor MCP, las skills de agentes y `likec4-extended` |
 
 ## Tu premio al terminar
 
-Al terminar el curso te llevas su chuleta completa: 17 tarjetas con la sintaxis de cada capítulo (Empezar, Especificación, Modelo, Relaciones, Vistas, Predicados, Estilos, Colocar y ordenar, Vistas dinámicas, Despliegue, Proyecto, La CLI, Publicar y CI, Cambios (diff), Incrustar, Modelo en código, IA y MCP). Ya hay 8 de 17 abiertas; las que llevan candado se abren al publicarse su capítulo. Lo visto hasta ahora, en tablas, está en la [chuleta](/cursos/likec4/chuleta/).
+Al terminar el curso te llevas su chuleta completa: 17 tarjetas con la sintaxis de cada capítulo (Empezar, Especificación, Modelo, Relaciones, Vistas, Predicados, Estilos, Colocar y ordenar, Vistas dinámicas, Despliegue, Proyecto, La CLI, Publicar y CI, Cambios (diff), Incrustar, Modelo en código, IA y MCP). Ya están todas abiertas. Lo visto hasta ahora, en tablas, está en la [chuleta](/cursos/likec4/chuleta/).
 
 <div class="premio-hojas not-content"><a class="ampliar" href="/img/cursos/likec4/premio/premio.svg"><img src="/img/cursos/likec4/premio/premio.svg" alt="Chuleta completa de LikeC4, hoja 1" width="853" height="1080" loading="lazy" /></a><a class="ampliar" href="/img/cursos/likec4/premio/premio-2.svg"><img src="/img/cursos/likec4/premio/premio-2.svg" alt="Chuleta completa de LikeC4, hoja 2" width="853" height="1080" loading="lazy" /></a><a class="ampliar" href="/img/cursos/likec4/premio/premio-3.svg"><img src="/img/cursos/likec4/premio/premio-3.svg" alt="Chuleta completa de LikeC4, hoja 3" width="853" height="1080" loading="lazy" /></a></div>
 

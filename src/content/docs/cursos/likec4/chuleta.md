@@ -75,3 +75,39 @@ La sintaxis de los capítulos revisados. Debajo, la de los que siguen en borrado
 ### [08 · Layout y organización](/cursos/likec4/08-layout-y-organizacion/)
 
 <img src="/img/cursos/likec4/comunes/08-chuleta.svg" alt="Chuleta del capítulo 08" width="853" height="380" loading="lazy" />
+
+### [09 · Vistas dinámicas](/cursos/likec4/09-vistas-dinamicas/)
+
+<img src="/img/cursos/likec4/comunes/09-chuleta.svg" alt="Chuleta del capítulo 09" width="853" height="380" loading="lazy" />
+
+### [10 · Despliegue](/cursos/likec4/10-despliegue/)
+
+<img src="/img/cursos/likec4/comunes/10-chuleta.svg" alt="Chuleta del capítulo 10" width="853" height="326" loading="lazy" />
+
+### [11 · Configuración y proyectos](/cursos/likec4/11-configuracion-y-proyectos/)
+
+<img src="/img/cursos/likec4/comunes/11-chuleta.svg" alt="Chuleta del capítulo 11" width="853" height="380" loading="lazy" />
+
+### [12 · La CLI](/cursos/likec4/12-la-cli/)
+
+<img src="/img/cursos/likec4/comunes/12-chuleta.svg" alt="Chuleta del capítulo 12" width="853" height="380" loading="lazy" />
+
+### [13 · Publicar y CI](/cursos/likec4/13-publicar-y-ci/)
+
+<img src="/img/cursos/likec4/comunes/13-chuleta.svg" alt="Chuleta del capítulo 13" width="853" height="353" loading="lazy" />
+
+### [14 · Planificar cambios con diffs](/cursos/likec4/14-planificar-cambios-con-diffs/)
+
+<img src="/img/cursos/likec4/comunes/14-chuleta.svg" alt="Chuleta del capítulo 14" width="853" height="380" loading="lazy" />
+
+### [15 · Incrustar diagramas en una aplicación](/cursos/likec4/15-incrustar-diagramas/)
+
+<img src="/img/cursos/likec4/comunes/15-chuleta.svg" alt="Chuleta del capítulo 15" width="853" height="380" loading="lazy" />
+
+### [16 · El modelo en código](/cursos/likec4/16-el-modelo-en-codigo/)
+
+<img src="/img/cursos/likec4/comunes/16-chuleta.svg" alt="Chuleta del capítulo 16" width="853" height="380" loading="lazy" />
+
+### [17 · IA y MCP](/cursos/likec4/17-ia-y-mcp/)
+
+<img src="/img/cursos/likec4/comunes/17-chuleta.svg" alt="Chuleta del capítulo 17" width="853" height="326" loading="lazy" />

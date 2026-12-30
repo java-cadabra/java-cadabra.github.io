@@ -17,89 +17,199 @@
 <text x="92.0" y="76.0" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.50" font-weight="500" fill="#a9bdd7">Chuleta 3 de 3  •  El proyecto y las herramientas  •  Diciembre de 2026</text>
 <rect x="750.3" y="40" width="74.7" height="25" rx="12.5" fill="#ad78ff" fill-opacity=".13" stroke="#ad78ff" stroke-opacity=".7"/>
 <text x="787.7" y="57.0" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="12.50" font-weight="700" fill="#ad78ff" text-anchor="middle">v1.61.1</text>
-<g opacity=".45">
-<rect x="14.0" y="101.0" width="407.0" height="81.0" rx="11" fill="#07111f"/>
+<rect x="14.0" y="101.0" width="407.0" height="215.3" rx="11" fill="#07111f"/>
 <path d="M14.0 141.0 V112.0 a11 11 0 0 1 11 -11 H410.0 a11 11 0 0 1 11 11 V141.0 Z" fill="url(#g0)"/>
 <path d="M14.0 141.0 H421.0" stroke="#f4c84d" stroke-opacity=".5"/>
-<rect x="14.0" y="101.0" width="407.0" height="81.0" rx="11" fill="none" stroke="#f4c84d" stroke-opacity=".7" stroke-width="1.2"/>
+<rect x="14.0" y="101.0" width="407.0" height="215.3" rx="11" fill="none" stroke="#f4c84d" stroke-opacity=".7" stroke-width="1.2"/>
 <g transform="translate(27.0,111.5) scale(.8)" fill="none" stroke="#f4c84d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3" />
   <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z" /></g>
 <text x="56.0" y="126.4" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f4c84d">PROYECTO</text>
-<g transform="translate(28.0,153.5) scale(.667)" fill="none" stroke="#c3d0e2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
-  <path d="M7 11V7a5 5 0 0 1 10 0v4" /></g>
-<text x="56.0" y="166.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Capítulo 11</text>
-</g>
-<g opacity=".45">
-<rect x="432.0" y="101.0" width="407.0" height="81.0" rx="11" fill="#07111f"/>
+<text x="27.0" y="162.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.73" font-weight="700" fill="#f4c84d">›</text>
+<text x="43.0" y="162.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.11" font-weight="700" fill="#f2f5fb">likec4.config.json</text>
+<text x="221.7" y="162.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Configura el proyecto</text>
+<text x="27.0" y="183.0" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.73" font-weight="700" fill="#f4c84d">›</text>
+<text x="43.0" y="183.0" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.11" font-weight="700" fill="#f2f5fb">"name": "mi-proyecto"</text>
+<text x="221.7" y="183.0" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Nombre para LikeC4</text>
+<text x="27.0" y="203.1" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.73" font-weight="700" fill="#f4c84d">›</text>
+<text x="43.0" y="203.1" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.11" font-weight="700" fill="#f2f5fb">"title": "Mi título"</text>
+<text x="221.7" y="203.1" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Título para las personas</text>
+<text x="27.0" y="223.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.73" font-weight="700" fill="#f4c84d">›</text>
+<text x="43.0" y="223.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.11" font-weight="700" fill="#f2f5fb">"exclude": ["x/**"]</text>
+<text x="221.7" y="223.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Archivos que no entran</text>
+<text x="27.0" y="243.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.73" font-weight="700" fill="#f4c84d">›</text>
+<text x="43.0" y="243.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.11" font-weight="700" fill="#f2f5fb">"include": { … }</text>
+<text x="221.7" y="243.5" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Carpetas de fuera</text>
+<text x="27.0" y="263.6" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.73" font-weight="700" fill="#f4c84d">›</text>
+<text x="43.0" y="263.6" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.11" font-weight="700" fill="#f2f5fb">"imageAliases": { … }</text>
+<text x="221.7" y="263.6" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Carpetas de imágenes</text>
+<text x="27.0" y="283.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.73" font-weight="700" fill="#f4c84d">›</text>
+<text x="43.0" y="283.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.11" font-weight="700" fill="#f2f5fb">"styles": { … }</text>
+<text x="221.7" y="283.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Colores y estilos</text>
+<text x="27.0" y="304.0" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.73" font-weight="700" fill="#f4c84d">›</text>
+<text x="43.0" y="304.0" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.11" font-weight="700" fill="#f2f5fb">import { a } from 'p'</text>
+<text x="221.7" y="304.0" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Elemento de otro proyecto</text>
+<rect x="432.0" y="101.0" width="407.0" height="215.3" rx="11" fill="#07111f"/>
 <path d="M432.0 141.0 V112.0 a11 11 0 0 1 11 -11 H828.0 a11 11 0 0 1 11 11 V141.0 Z" fill="url(#g1)"/>
 <path d="M432.0 141.0 H839.0" stroke="#ad78ff" stroke-opacity=".5"/>
-<rect x="432.0" y="101.0" width="407.0" height="81.0" rx="11" fill="none" stroke="#ad78ff" stroke-opacity=".7" stroke-width="1.2"/>
+<rect x="432.0" y="101.0" width="407.0" height="215.3" rx="11" fill="none" stroke="#ad78ff" stroke-opacity=".7" stroke-width="1.2"/>
 <g transform="translate(445.0,111.5) scale(.8)" fill="none" stroke="#ad78ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5" />
   <line x1="12" y1="19" x2="20" y2="19" /></g>
 <text x="474.0" y="126.4" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#ad78ff">LA CLI</text>
-<g transform="translate(446.0,153.5) scale(.667)" fill="none" stroke="#c3d0e2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
-  <path d="M7 11V7a5 5 0 0 1 10 0v4" /></g>
-<text x="474.0" y="166.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Capítulo 12</text>
-</g>
-<g opacity=".45">
-<rect x="14.0" y="193.0" width="407.0" height="81.0" rx="11" fill="#07111f"/>
-<path d="M14.0 233.0 V204.0 a11 11 0 0 1 11 -11 H410.0 a11 11 0 0 1 11 11 V233.0 Z" fill="url(#g2)"/>
-<path d="M14.0 233.0 H421.0" stroke="#54d88a" stroke-opacity=".5"/>
-<rect x="14.0" y="193.0" width="407.0" height="81.0" rx="11" fill="none" stroke="#54d88a" stroke-opacity=".7" stroke-width="1.2"/>
-<g transform="translate(27.0,203.5) scale(.8)" fill="none" stroke="#54d88a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 16 12 12 8 16" />
+<text x="445.0" y="162.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.73" font-weight="700" fill="#ad78ff">›</text>
+<text x="461.0" y="162.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.11" font-weight="700" fill="#f2f5fb">npm i -D -E likec4</text>
+<text x="671.3" y="162.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Instala y fija la versión</text>
+<text x="445.0" y="183.0" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.73" font-weight="700" fill="#ad78ff">›</text>
+<text x="461.0" y="183.0" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.11" font-weight="700" fill="#f2f5fb">validate --max-warnings 0</text>
+<text x="671.3" y="183.0" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Falla también con avisos</text>
+<text x="445.0" y="203.1" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.73" font-weight="700" fill="#ad78ff">›</text>
+<text x="461.0" y="203.1" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.11" font-weight="700" fill="#f2f5fb">format --check</text>
+<text x="671.3" y="203.1" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Lista lo no formateado</text>
+<text x="445.0" y="223.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.73" font-weight="700" fill="#ad78ff">›</text>
+<text x="461.0" y="223.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.11" font-weight="700" fill="#f2f5fb">format</text>
+<text x="671.3" y="223.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Formatea los archivos</text>
+<text x="445.0" y="243.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.73" font-weight="700" fill="#ad78ff">›</text>
+<text x="461.0" y="243.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.11" font-weight="700" fill="#f2f5fb">export png --outdir d</text>
+<text x="671.3" y="243.5" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Una imagen por vista</text>
+<text x="445.0" y="263.6" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.73" font-weight="700" fill="#ad78ff">›</text>
+<text x="461.0" y="263.6" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.11" font-weight="700" fill="#f2f5fb">export png --seq</text>
+<text x="671.3" y="263.6" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Dinámicas como secuencia</text>
+<text x="445.0" y="283.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.73" font-weight="700" fill="#ad78ff">›</text>
+<text x="461.0" y="283.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.11" font-weight="700" fill="#f2f5fb">export json · drawio</text>
+<text x="671.3" y="283.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Modelo · vistas en Draw.io</text>
+<text x="445.0" y="304.0" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.73" font-weight="700" fill="#ad78ff">›</text>
+<text x="461.0" y="304.0" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.11" font-weight="700" fill="#f2f5fb">gen mermaid · plantuml</text>
+<text x="671.3" y="304.0" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Un diagrama por vista</text>
+<rect x="14.0" y="327.3" width="407.0" height="215.3" rx="11" fill="#07111f"/>
+<path d="M14.0 367.3 V338.3 a11 11 0 0 1 11 -11 H410.0 a11 11 0 0 1 11 11 V367.3 Z" fill="url(#g2)"/>
+<path d="M14.0 367.3 H421.0" stroke="#54d88a" stroke-opacity=".5"/>
+<rect x="14.0" y="327.3" width="407.0" height="215.3" rx="11" fill="none" stroke="#54d88a" stroke-opacity=".7" stroke-width="1.2"/>
+<g transform="translate(27.0,337.8) scale(.8)" fill="none" stroke="#54d88a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 16 12 12 8 16" />
   <line x1="12" y1="12" x2="12" y2="21" />
   <path d="M20.39 18.39A5 5 0 0 0 18 9h-1.26A8 8 0 1 0 3 16.3" />
   <polyline points="16 16 12 12 8 16" /></g>
-<text x="56.0" y="218.4" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#54d88a">PUBLICAR Y CI</text>
-<g transform="translate(28.0,245.5) scale(.667)" fill="none" stroke="#c3d0e2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
-  <path d="M7 11V7a5 5 0 0 1 10 0v4" /></g>
-<text x="56.0" y="258.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Capítulo 13</text>
-</g>
-<g opacity=".45">
-<rect x="432.0" y="193.0" width="407.0" height="81.0" rx="11" fill="#07111f"/>
-<path d="M432.0 233.0 V204.0 a11 11 0 0 1 11 -11 H828.0 a11 11 0 0 1 11 11 V233.0 Z" fill="url(#g3)"/>
-<path d="M432.0 233.0 H839.0" stroke="#ff914d" stroke-opacity=".5"/>
-<rect x="432.0" y="193.0" width="407.0" height="81.0" rx="11" fill="none" stroke="#ff914d" stroke-opacity=".7" stroke-width="1.2"/>
-<g transform="translate(445.0,203.5) scale(.8)" fill="none" stroke="#ff914d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="3" />
+<text x="56.0" y="352.7" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#54d88a">PUBLICAR Y CI</text>
+<text x="27.0" y="389.1" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.73" font-weight="700" fill="#54d88a">›</text>
+<text x="43.0" y="389.1" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.11" font-weight="700" fill="#f2f5fb">likec4 build -o build</text>
+<text x="253.3" y="389.1" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Crea la web estática</text>
+<text x="27.0" y="409.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.73" font-weight="700" fill="#54d88a">›</text>
+<text x="43.0" y="409.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.11" font-weight="700" fill="#f2f5fb">likec4 preview -o build</text>
+<text x="253.3" y="409.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">La sirve en local</text>
+<text x="27.0" y="429.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.73" font-weight="700" fill="#54d88a">›</text>
+<text x="43.0" y="429.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.11" font-weight="700" fill="#f2f5fb">--base /repo/</text>
+<text x="253.3" y="429.5" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Ruta donde se publica</text>
+<text x="27.0" y="449.6" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.73" font-weight="700" fill="#54d88a">›</text>
+<text x="43.0" y="449.6" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.11" font-weight="700" fill="#f2f5fb">--output-single-file</text>
+<text x="253.3" y="449.6" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Todo en un HTML</text>
+<text x="27.0" y="469.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.73" font-weight="700" fill="#54d88a">›</text>
+<text x="43.0" y="469.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.11" font-weight="700" fill="#f2f5fb">--use-hash-history</text>
+<text x="253.3" y="469.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Vistas sin fallback</text>
+<text x="27.0" y="490.0" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.73" font-weight="700" fill="#54d88a">›</text>
+<text x="43.0" y="490.0" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.11" font-weight="700" fill="#f2f5fb">likec4/actions@v1</text>
+<text x="253.3" y="490.0" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">La acción de GitHub</text>
+<text x="27.0" y="510.1" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.73" font-weight="700" fill="#54d88a">›</text>
+<text x="43.0" y="510.1" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.11" font-weight="700" fill="#f2f5fb">&lt;likec4-view view-id="v"&gt;</text>
+<text x="253.3" y="510.1" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Vista en otra web</text>
+<rect x="432.0" y="327.3" width="407.0" height="215.3" rx="11" fill="#07111f"/>
+<path d="M432.0 367.3 V338.3 a11 11 0 0 1 11 -11 H828.0 a11 11 0 0 1 11 11 V367.3 Z" fill="url(#g3)"/>
+<path d="M432.0 367.3 H839.0" stroke="#ff914d" stroke-opacity=".5"/>
+<rect x="432.0" y="327.3" width="407.0" height="215.3" rx="11" fill="none" stroke="#ff914d" stroke-opacity=".7" stroke-width="1.2"/>
+<g transform="translate(445.0,337.8) scale(.8)" fill="none" stroke="#ff914d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="3" />
   <circle cx="6" cy="6" r="3" />
   <path d="M13 6h3a2 2 0 0 1 2 2v7" />
   <line x1="6" y1="9" x2="6" y2="21" /></g>
-<text x="474.0" y="218.4" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#ff914d">CAMBIOS (DIFF)</text>
-<g transform="translate(446.0,245.5) scale(.667)" fill="none" stroke="#c3d0e2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
-  <path d="M7 11V7a5 5 0 0 1 10 0v4" /></g>
-<text x="474.0" y="258.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Capítulo 14</text>
-</g>
-<g opacity=".45">
-<rect x="14.0" y="285.0" width="407.0" height="81.0" rx="11" fill="#07111f"/>
-<path d="M14.0 325.0 V296.0 a11 11 0 0 1 11 -11 H410.0 a11 11 0 0 1 11 11 V325.0 Z" fill="url(#g4)"/>
-<path d="M14.0 325.0 H421.0" stroke="#45d6e7" stroke-opacity=".5"/>
-<rect x="14.0" y="285.0" width="407.0" height="81.0" rx="11" fill="none" stroke="#45d6e7" stroke-opacity=".7" stroke-width="1.2"/>
-<g transform="translate(27.0,295.5) scale(.8)" fill="none" stroke="#45d6e7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2" />
+<text x="474.0" y="352.7" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#ff914d">CAMBIOS (DIFF)</text>
+<text x="445.0" y="389.1" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.73" font-weight="700" fill="#ff914d">›</text>
+<text x="461.0" y="389.1" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.11" font-weight="700" fill="#f2f5fb">diff d 'Título' { … }</text>
+<text x="647.6" y="389.1" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Propuesta sin aplicar</text>
+<text x="445.0" y="409.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.73" font-weight="700" fill="#ff914d">›</text>
+<text x="461.0" y="409.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.11" font-weight="700" fill="#f2f5fb">remove { a.b }</text>
+<text x="647.6" y="409.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Lo que se quita</text>
+<text x="445.0" y="429.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.73" font-weight="700" fill="#ff914d">›</text>
+<text x="461.0" y="429.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.11" font-weight="700" fill="#f2f5fb">add { extend a { … } }</text>
+<text x="647.6" y="429.5" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Lo que se añade</text>
+<text x="445.0" y="449.6" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.73" font-weight="700" fill="#ff914d">›</text>
+<text x="461.0" y="449.6" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.11" font-weight="700" fill="#f2f5fb">likec4 diff list</text>
+<text x="647.6" y="449.6" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Lista los diffs</text>
+<text x="445.0" y="469.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.73" font-weight="700" fill="#ff914d">›</text>
+<text x="461.0" y="469.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.11" font-weight="700" fill="#f2f5fb">diff apply d --dry-run</text>
+<text x="647.6" y="469.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Enseña los cambios</text>
+<text x="445.0" y="490.0" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.73" font-weight="700" fill="#ff914d">›</text>
+<text x="461.0" y="490.0" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.11" font-weight="700" fill="#f2f5fb">likec4 diff apply d</text>
+<text x="647.6" y="490.0" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Lo aplica al modelo</text>
+<text x="445.0" y="510.1" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.73" font-weight="700" fill="#ff914d">›</text>
+<text x="461.0" y="510.1" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.11" font-weight="700" fill="#f2f5fb">likec4 diff discard d</text>
+<text x="647.6" y="510.1" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Borra la propuesta</text>
+<text x="445.0" y="530.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.73" font-weight="700" fill="#ff914d">›</text>
+<text x="461.0" y="530.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.11" font-weight="700" fill="#f2f5fb">likec4 safe-delete a.b</text>
+<text x="647.6" y="530.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Borra elemento y menciones</text>
+<rect x="14.0" y="553.7" width="407.0" height="215.3" rx="11" fill="#07111f"/>
+<path d="M14.0 593.7 V564.7 a11 11 0 0 1 11 -11 H410.0 a11 11 0 0 1 11 11 V593.7 Z" fill="url(#g4)"/>
+<path d="M14.0 593.7 H421.0" stroke="#45d6e7" stroke-opacity=".5"/>
+<rect x="14.0" y="553.7" width="407.0" height="215.3" rx="11" fill="none" stroke="#45d6e7" stroke-opacity=".7" stroke-width="1.2"/>
+<g transform="translate(27.0,564.2) scale(.8)" fill="none" stroke="#45d6e7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2" />
   <line x1="3" y1="9" x2="21" y2="9" />
   <line x1="9" y1="21" x2="9" y2="9" /></g>
-<text x="56.0" y="310.4" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#45d6e7">INCRUSTAR</text>
-<g transform="translate(28.0,337.5) scale(.667)" fill="none" stroke="#c3d0e2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
-  <path d="M7 11V7a5 5 0 0 1 10 0v4" /></g>
-<text x="56.0" y="350.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Capítulo 15</text>
-</g>
-<g opacity=".45">
-<rect x="432.0" y="285.0" width="407.0" height="81.0" rx="11" fill="#07111f"/>
-<path d="M432.0 325.0 V296.0 a11 11 0 0 1 11 -11 H828.0 a11 11 0 0 1 11 11 V325.0 Z" fill="url(#g5)"/>
-<path d="M432.0 325.0 H839.0" stroke="#ed70b4" stroke-opacity=".5"/>
-<rect x="432.0" y="285.0" width="407.0" height="81.0" rx="11" fill="none" stroke="#ed70b4" stroke-opacity=".7" stroke-width="1.2"/>
-<g transform="translate(445.0,295.5) scale(.8)" fill="none" stroke="#ed70b4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6" />
+<text x="56.0" y="579.1" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#45d6e7">INCRUSTAR</text>
+<text x="27.0" y="615.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.73" font-weight="700" fill="#45d6e7">›</text>
+<text x="43.0" y="615.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.11" font-weight="700" fill="#f2f5fb">gen webcomponent -o f.js</text>
+<text x="253.3" y="615.5" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Web component con todo</text>
+<text x="27.0" y="635.6" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.73" font-weight="700" fill="#45d6e7">›</text>
+<text x="43.0" y="635.6" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.11" font-weight="700" fill="#f2f5fb">&lt;likec4-view view-id="v"&gt;</text>
+<text x="253.3" y="635.6" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Vista en HTML</text>
+<text x="27.0" y="655.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.73" font-weight="700" fill="#45d6e7">›</text>
+<text x="43.0" y="655.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.11" font-weight="700" fill="#f2f5fb">LikeC4VitePlugin({ … })</text>
+<text x="253.3" y="655.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Plugin de Vite</text>
+<text x="27.0" y="676.0" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.73" font-weight="700" fill="#45d6e7">›</text>
+<text x="43.0" y="676.0" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.11" font-weight="700" fill="#f2f5fb">workspace: '../ruta'</text>
+<text x="253.3" y="676.0" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Carpeta del modelo</text>
+<text x="27.0" y="696.1" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.73" font-weight="700" fill="#45d6e7">›</text>
+<text x="43.0" y="696.1" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.11" font-weight="700" fill="#f2f5fb">likec4:react/&lt;proyecto&gt;</text>
+<text x="253.3" y="696.1" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Módulo con tus vistas</text>
+<text x="27.0" y="716.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.73" font-weight="700" fill="#45d6e7">›</text>
+<text x="43.0" y="716.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.11" font-weight="700" fill="#f2f5fb">&lt;LikeC4View viewId="v"/&gt;</text>
+<text x="253.3" y="716.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Vista en React</text>
+<text x="27.0" y="736.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.73" font-weight="700" fill="#45d6e7">›</text>
+<text x="43.0" y="736.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.11" font-weight="700" fill="#f2f5fb">likec4.app.config.js</text>
+<text x="253.3" y="736.5" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Opciones de la CLI</text>
+<text x="27.0" y="756.6" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.73" font-weight="700" fill="#45d6e7">›</text>
+<text x="43.0" y="756.6" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.11" font-weight="700" fill="#f2f5fb">customization: './f.jsx'</text>
+<text x="253.3" y="756.6" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Cambia la interfaz</text>
+<rect x="432.0" y="553.7" width="407.0" height="215.3" rx="11" fill="#07111f"/>
+<path d="M432.0 593.7 V564.7 a11 11 0 0 1 11 -11 H828.0 a11 11 0 0 1 11 11 V593.7 Z" fill="url(#g5)"/>
+<path d="M432.0 593.7 H839.0" stroke="#ed70b4" stroke-opacity=".5"/>
+<rect x="432.0" y="553.7" width="407.0" height="215.3" rx="11" fill="none" stroke="#ed70b4" stroke-opacity=".7" stroke-width="1.2"/>
+<g transform="translate(445.0,564.2) scale(.8)" fill="none" stroke="#ed70b4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6" />
   <polyline points="8 6 2 12 8 18" /></g>
-<text x="474.0" y="310.4" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#ed70b4">MODELO EN CÓDIGO</text>
-<g transform="translate(446.0,337.5) scale(.667)" fill="none" stroke="#c3d0e2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
-  <path d="M7 11V7a5 5 0 0 1 10 0v4" /></g>
-<text x="474.0" y="350.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Capítulo 16</text>
-</g>
-<g opacity=".45">
-<rect x="14.0" y="377.0" width="825.0" height="81.0" rx="11" fill="#07111f"/>
-<path d="M14.0 417.0 V388.0 a11 11 0 0 1 11 -11 H828.0 a11 11 0 0 1 11 11 V417.0 Z" fill="url(#g6)"/>
-<path d="M14.0 417.0 H839.0" stroke="#4d9dff" stroke-opacity=".5"/>
-<rect x="14.0" y="377.0" width="825.0" height="81.0" rx="11" fill="none" stroke="#4d9dff" stroke-opacity=".7" stroke-width="1.2"/>
-<g transform="translate(27.0,387.5) scale(.8)" fill="none" stroke="#4d9dff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2" ry="2" />
+<text x="474.0" y="579.1" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#ed70b4">MODELO EN CÓDIGO</text>
+<text x="445.0" y="615.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.73" font-weight="700" fill="#ed70b4">›</text>
+<text x="461.0" y="615.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.11" font-weight="700" fill="#f2f5fb">LikeC4.fromWorkspace(c)</text>
+<text x="655.5" y="615.5" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Carga el modelo</text>
+<text x="445.0" y="635.6" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.73" font-weight="700" fill="#ed70b4">›</text>
+<text x="461.0" y="635.6" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.11" font-weight="700" fill="#f2f5fb">throwIfInvalid: true</text>
+<text x="655.5" y="635.6" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Falla si hay errores</text>
+<text x="445.0" y="655.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.73" font-weight="700" fill="#ed70b4">›</text>
+<text x="461.0" y="655.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.11" font-weight="700" fill="#f2f5fb">likec4.computedModel()</text>
+<text x="655.5" y="655.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Modelo para consultar</text>
+<text x="445.0" y="676.0" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.73" font-weight="700" fill="#ed70b4">›</text>
+<text x="461.0" y="676.0" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.11" font-weight="700" fill="#f2f5fb">m.elementsOfKind('t')</text>
+<text x="655.5" y="676.0" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Elementos de un tipo</text>
+<text x="445.0" y="696.1" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.73" font-weight="700" fill="#ed70b4">›</text>
+<text x="461.0" y="696.1" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.11" font-weight="700" fill="#f2f5fb">e.getMetadata('k')</text>
+<text x="655.5" y="696.1" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Un metadato</text>
+<text x="445.0" y="716.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.73" font-weight="700" fill="#ed70b4">›</text>
+<text x="461.0" y="716.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.11" font-weight="700" fill="#f2f5fb">e.incomers()</text>
+<text x="655.5" y="716.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Quién lo usa</text>
+<text x="445.0" y="736.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.73" font-weight="700" fill="#ed70b4">›</text>
+<text x="461.0" y="736.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.11" font-weight="700" fill="#f2f5fb">e.outgoers()</text>
+<text x="655.5" y="736.5" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">A quién usa</text>
+<text x="445.0" y="756.6" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.73" font-weight="700" fill="#ed70b4">›</text>
+<text x="461.0" y="756.6" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.11" font-weight="700" fill="#f2f5fb">gen model -o m.ts</text>
+<text x="655.5" y="756.6" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Modelo con tipos</text>
+<rect x="14.0" y="780.0" width="825.0" height="175.0" rx="11" fill="#07111f"/>
+<path d="M14.0 820.0 V791.0 a11 11 0 0 1 11 -11 H828.0 a11 11 0 0 1 11 11 V820.0 Z" fill="url(#g6)"/>
+<path d="M14.0 820.0 H839.0" stroke="#4d9dff" stroke-opacity=".5"/>
+<rect x="14.0" y="780.0" width="825.0" height="175.0" rx="11" fill="none" stroke="#4d9dff" stroke-opacity=".7" stroke-width="1.2"/>
+<g transform="translate(27.0,790.5) scale(.8)" fill="none" stroke="#4d9dff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2" ry="2" />
   <rect x="9" y="9" width="6" height="6" />
   <line x1="9" y1="1" x2="9" y2="4" />
   <line x1="15" y1="1" x2="15" y2="4" />
@@ -109,15 +219,29 @@
   <line x1="20" y1="14" x2="23" y2="14" />
   <line x1="1" y1="9" x2="4" y2="9" />
   <line x1="1" y1="14" x2="4" y2="14" /></g>
-<text x="56.0" y="402.4" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#4d9dff">IA Y MCP</text>
-<g transform="translate(28.0,429.5) scale(.667)" fill="none" stroke="#c3d0e2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
-  <path d="M7 11V7a5 5 0 0 1 10 0v4" /></g>
-<text x="56.0" y="442.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Capítulo 17</text>
-</g>
-<rect x="14" y="469.0" width="825" height="54" rx="10" fill="#071426" stroke="#385879"/>
-<g transform="translate(28,485.0) scale(.92)" fill="none" stroke="#ad78ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" /></g>
-<text x="54.0" y="491.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="12.00" font-weight="700" fill="#ad78ff">TRUCO</text>
-<text x="116.0" y="491.5" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.40" font-weight="400" fill="#dbe5f2">Las tarjetas con candado se abren al publicarse su capítulo.</text>
-<text x="54.0" y="511.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="12.00" font-weight="700" fill="#8ba1bd">CURSO</text>
-<text x="138.2" y="511.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="11.60" font-weight="400" fill="#a9bdd7">java-cadabra.github.io/cursos/likec4</text>
+<text x="56.0" y="805.4" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#4d9dff">IA Y MCP</text>
+<text x="27.0" y="841.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.73" font-weight="700" fill="#4d9dff">›</text>
+<text x="43.0" y="841.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.11" font-weight="700" fill="#f2f5fb">.mcp.json</text>
+<text x="237.5" y="841.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Servidores del proyecto</text>
+<text x="27.0" y="862.0" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.73" font-weight="700" fill="#4d9dff">›</text>
+<text x="43.0" y="862.0" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.11" font-weight="700" fill="#f2f5fb">@likec4/mcp@1.61.1</text>
+<text x="237.5" y="862.0" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Servidor MCP</text>
+<text x="27.0" y="882.1" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.73" font-weight="700" fill="#4d9dff">›</text>
+<text x="43.0" y="882.1" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.11" font-weight="700" fill="#f2f5fb">LIKEC4_WORKSPACE</text>
+<text x="237.5" y="882.1" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Carpeta del modelo</text>
+<text x="27.0" y="902.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.73" font-weight="700" fill="#4d9dff">›</text>
+<text x="43.0" y="902.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.11" font-weight="700" fill="#f2f5fb">likec4 mcp --http</text>
+<text x="237.5" y="902.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Servidor en el 33335</text>
+<text x="27.0" y="922.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.73" font-weight="700" fill="#4d9dff">›</text>
+<text x="43.0" y="922.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.11" font-weight="700" fill="#f2f5fb">/mcp</text>
+<text x="237.5" y="922.5" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Ver si está conectado</text>
+<text x="27.0" y="942.6" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15.73" font-weight="700" fill="#4d9dff">›</text>
+<text x="43.0" y="942.6" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.11" font-weight="700" fill="#f2f5fb">npx skills add &lt;origen&gt;</text>
+<text x="237.5" y="942.6" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Instalar una skill</text>
+<rect x="14" y="966.0" width="825" height="54" rx="10" fill="#071426" stroke="#385879"/>
+<g transform="translate(28,982.0) scale(.92)" fill="none" stroke="#ad78ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" /></g>
+<text x="54.0" y="988.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="12.00" font-weight="700" fill="#ad78ff">TRUCO</text>
+<text x="116.0" y="988.5" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.40" font-weight="400" fill="#dbe5f2">Las tarjetas con candado se abren al publicarse su capítulo.</text>
+<text x="54.0" y="1008.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="12.00" font-weight="700" fill="#8ba1bd">CURSO</text>
+<text x="138.2" y="1008.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="11.60" font-weight="400" fill="#a9bdd7">java-cadabra.github.io/cursos/likec4</text>
 </svg>

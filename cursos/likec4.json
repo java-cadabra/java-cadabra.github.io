@@ -7,6 +7,30 @@
   "borradores": true,
   "correccion": "Desde `arquitectura/`, valida el modelo con `npx likec4 validate` y compáralo con la solución.",
   "cambios": {
+    "11": [
+      [
+        "que después puedes borrar; el corrector no la mira.",
+        "que después puedes borrar."
+      ]
+    ],
+    "17": [
+      [
+        "Las skills de este proyecto las gestiona meta-harness, que ya tiene `likec4-extended` en su catálogo. Por eso la práctica no instala ninguna: solo conecta el servidor.",
+        "La práctica no instala ninguna skill: solo conecta el servidor."
+      ],
+      [
+        "Necesitas Claude Code para la segunda parte; el corrector solo mira la primera.",
+        "Necesitas Claude Code para la segunda parte."
+      ],
+      [
+        "[likec4-extended](../../../../publicacion/skills/likec4-extended.md) · [GitHub](https://github.com/agent-paradise/skills/tree/main/skills/likec4-extended)",
+        "[likec4-extended](https://github.com/agent-paradise/skills/tree/main/skills/likec4-extended)"
+      ],
+      [
+        "\n> - [Resultados de las evals de LikeC4](../skill/1/evals/resultados.md)",
+        ""
+      ]
+    ],
     "01": [
       [
         " y corregir la práctica con `practica.py`.",
