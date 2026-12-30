@@ -8,7 +8,8 @@
   "correccion": {
     "01": "Repite `./carga.sh`: con 30 análisis en marcha, la ficha tiene que responder al momento. Ejecuta también `./mvnw verify` en la carpeta `clinica`: los tests tienen que pasar. Después, compara tu código con la solución.",
     "02": "Comprueba que `./mvnw test` pasa entero en la carpeta `clinica`: los cuatro tests de `FronterasTests` y los seis que ya había. Después, compara tu código con la solución.",
-    "03": "Comprueba lo que has visto: `./carga.sh` funciona, los análisis salen en la terminal del laboratorio y, con el laboratorio parado, la clínica responde un 503 al pedir un análisis y sigue enseñando las mascotas. Ejecuta también `./mvnw verify` en las dos carpetas: los tests tienen que pasar. Después, compara tu código con la solución."
+    "03": "Comprueba lo que has visto: `./carga.sh` funciona, los análisis salen en la terminal del laboratorio y, con el laboratorio parado, la clínica responde un 503 al pedir un análisis y sigue enseñando las mascotas. Ejecuta también `./mvnw verify` en las dos carpetas: los tests tienen que pasar. Después, compara tu código con la solución.",
+    "04": "Comprueba lo que has visto: el registro enseña los dos servicios, con dos laboratorios los análisis se reparten y, al parar uno, la clínica deja de contar con él al cabo de un minuto. Arranca otra vez el registro y espera un minuto; para después el laboratorio que queda y espera otro: pedir un análisis tiene que dar un 503, no un 500. Ejecuta además `./mvnw verify` en las carpetas `clinica` y `laboratorio`: los tests tienen que pasar. Después, compara tu código con la solución."
   },
   "cambios": {
     "01": [
@@ -59,6 +60,32 @@
       [
         "  cd ~/Proyectos/clinica-microservicios/clinica\n",
         "  cd clinica-microservicios/clinica\n"
+      ]
+    ],
+    "04": [
+      [
+        "Necesitas Java 25, Docker, Git, `curl` y Python 3.",
+        "Necesitas Java 25, Docker, Git y `curl`.\n\n> [!info] El proyecto todavía no es público\n> La práctica se hace sobre `clinica-microservicios`, que se publicará con el curso. Hasta entonces, puedes leer los pasos y la solución."
+      ],
+      [
+        "- [ ] Guarda tu trabajo del capítulo anterior, si lo has hecho, y crea la rama de este:\n\n  ```bash\n  cd ~/Proyectos/clinica-microservicios\n",
+        "- [ ] En la carpeta del proyecto, guarda tu trabajo del capítulo anterior, si lo has hecho, y crea la rama de este:\n\n  ```bash\n  cd clinica-microservicios\n"
+      ],
+      [
+        "  cd ~/Proyectos/clinica-microservicios/registro\n",
+        "  cd clinica-microservicios/registro\n"
+      ],
+      [
+        "en una **tercera terminal**:\n\n  ```bash\n  cd ~/Proyectos/clinica-microservicios/laboratorio\n",
+        "en una **tercera terminal**:\n\n  ```bash\n  cd clinica-microservicios/laboratorio\n"
+      ],
+      [
+        "  cd ~/Proyectos/clinica-microservicios/clinica\n",
+        "  cd clinica-microservicios/clinica\n"
+      ],
+      [
+        "usa el 18082:\n\n  ```bash\n  cd ~/Proyectos/clinica-microservicios/laboratorio\n",
+        "usa el 18082:\n\n  ```bash\n  cd clinica-microservicios/laboratorio\n"
       ]
     ]
   },

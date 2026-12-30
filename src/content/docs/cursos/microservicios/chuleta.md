@@ -17,3 +17,7 @@ Todavía no hay capítulos revisados: aquí está la sintaxis de cada capítulo 
 ### [03 · El primer servicio fuera](/cursos/microservicios/03-el-primer-servicio-fuera/)
 
 <img src="/img/cursos/microservicios/comunes/03-chuleta.svg" alt="Chuleta del capítulo 03" width="853" height="353" loading="lazy" />
+
+### [04 · Que se encuentren solos](/cursos/microservicios/04-que-se-encuentren-solos/)
+
+<img src="/img/cursos/microservicios/comunes/04-chuleta.svg" alt="Chuleta del capítulo 04" width="853" height="326" loading="lazy" />
