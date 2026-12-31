@@ -1,23 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="689.28" height="222" viewBox="0 0 689.28 222" role="img">
-<title>docker pull descarga la imagen de Docker Hub a tu equipo; docker run crea un contenedor a partir de la imagen</title>
-<defs><marker id="p475569" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
-<rect x="1" y="1" width="687.28" height="220" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
-<line x1="114.64" y1="82" x2="114.64" y2="198" stroke="#2563eb" stroke-width="2" stroke-dasharray="4 5" opacity="0.6"/>
-<rect x="24" y="24" width="181.28" height="58" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
-<text x="114.64" y="49" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="700" fill="#2563eb" text-anchor="middle">Registro</text>
-<text x="114.64" y="69" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">Docker Hub</text>
-<line x1="344.64" y1="82" x2="344.64" y2="198" stroke="#15803d" stroke-width="2" stroke-dasharray="4 5" opacity="0.6"/>
-<rect x="254" y="24" width="181.28" height="58" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
-<text x="344.64" y="49" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="700" fill="#15803d" text-anchor="middle">Imagen</text>
-<text x="344.64" y="69" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">en tu equipo, no cambia</text>
-<line x1="574.64" y1="82" x2="574.64" y2="198" stroke="#c2410c" stroke-width="2" stroke-dasharray="4 5" opacity="0.6"/>
-<rect x="484" y="24" width="181.28" height="58" rx="8" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
-<text x="574.64" y="49" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="700" fill="#c2410c" text-anchor="middle">Contenedor</text>
-<text x="574.64" y="69" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">en marcha, con su estado</text>
-<line x1="114.64" y1="130" x2="341.64" y2="130" stroke="#475569" stroke-width="2" marker-end="url(#p475569)"/>
-<rect x="177.67" y="105" width="103.94" height="20" fill="#f8fafc"/>
-<text x="229.64" y="120" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="600" fill="#1e293b" text-anchor="middle">docker pull</text>
-<line x1="344.64" y1="178" x2="571.64" y2="178" stroke="#475569" stroke-width="2" marker-end="url(#p475569)"/>
-<rect x="411.94" y="153" width="95.4" height="20" fill="#f8fafc"/>
-<text x="459.64" y="168" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="600" fill="#1e293b" text-anchor="middle">docker run</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="533.84" height="246" viewBox="0 0 533.84 246" role="img">
+<title>De una misma imagen, que lleva el programa, sus bibliotecas y sus archivos, salen tres contenedores: dos en marcha y uno parado</title>
+<defs><marker id="p64748b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#64748b"/></marker></defs>
+<rect x="1" y="1" width="531.84" height="244" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+<rect x="24" y="96" width="245.04" height="54" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="146.52" y="119" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="700" fill="#15803d" text-anchor="middle">Imagen</text>
+<text x="146.52" y="138" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">programa, bibliotecas y archivos</text>
+<line x1="271.04" y1="123" x2="376.04" y2="51" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<rect x="379.04" y="24" width="130.8" height="54" rx="8" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+<text x="444.44" y="47" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="700" fill="#c2410c" text-anchor="middle">Contenedor 1</text>
+<text x="444.44" y="66" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">en marcha</text>
+<line x1="271.04" y1="123" x2="376.04" y2="123" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<rect x="379.04" y="96" width="130.8" height="54" rx="8" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+<text x="444.44" y="119" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="700" fill="#c2410c" text-anchor="middle">Contenedor 2</text>
+<text x="444.44" y="138" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">en marcha</text>
+<line x1="271.04" y1="123" x2="376.04" y2="195" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<rect x="379.04" y="168" width="130.8" height="54" rx="8" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+<text x="444.44" y="191" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="700" fill="#475569" text-anchor="middle">Contenedor 3</text>
+<text x="444.44" y="210" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">parado</text>
 </svg>

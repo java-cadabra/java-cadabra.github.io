@@ -14,32 +14,44 @@
   "cambios": {
     "01": [
       [
-        "- [ ] Prepara la práctica (la orden vale desde cualquier carpeta) y entra en `~/Proyectos/practicas-docker/cap01`:\n\n  ```bash\n  python3 -I ~/Proyectos/forja-skills/herramientas/practica.py docker preparar 01\n  ```\n",
-        "- [ ] Descarga el [script que monta la práctica](https://java-cadabra.github.io/practicas/docker/cap01.sh), échale un vistazo y lánzalo dentro de una carpeta nueva y vacía:\n\n  ```bash\n  curl -fLO https://java-cadabra.github.io/practicas/docker/cap01.sh\n  mkdir cap01 && cd cap01 && bash ../cap01.sh\n  ```\n\n  En Windows, usa Git Bash.\n"
+        "Prepara la práctica (la orden vale desde cualquier carpeta) y entra en `~/Proyectos/practicas-docker/cap01`:\n\n  ```bash\n  python3 -I ~/Proyectos/forja-skills/herramientas/practica.py docker preparar 01\n  ```\n",
+        "Descarga el [script que monta la práctica](https://java-cadabra.github.io/practicas/docker/cap01.sh), échale un vistazo y lánzalo dentro de una carpeta nueva y vacía:\n\n  ```bash\n  curl -fLO https://java-cadabra.github.io/practicas/docker/cap01.sh\n  mkdir cap01 && cd cap01 && bash ../cap01.sh\n  ```\n\n  En Windows, usa Git Bash.\n"
       ],
       [
-        "- [ ] Cuando pase, borra",
-        "- [ ] Cuando esté bien, borra"
+        "Cuando pase, borra",
+        "Cuando esté bien, borra"
+      ],
+      [
+        "*Las entradas de este capítulo, como saldrán en tu chuleta cuando lo marques como estudiado.*",
+        "*Las entradas de este capítulo, como salen en la chuleta del curso.*"
       ]
     ],
     "02": [
       [
-        "- [ ] Prepara la práctica (la orden vale desde cualquier carpeta) y entra en `~/Proyectos/practicas-docker/cap02`:\n\n  ```bash\n  python3 -I ~/Proyectos/forja-skills/herramientas/practica.py docker preparar 02\n  ```\n",
-        "- [ ] Descarga el [script que monta la práctica](https://java-cadabra.github.io/practicas/docker/cap02.sh), échale un vistazo y lánzalo dentro de una carpeta nueva y vacía:\n\n  ```bash\n  curl -fLO https://java-cadabra.github.io/practicas/docker/cap02.sh\n  mkdir cap02 && cd cap02 && bash ../cap02.sh\n  ```\n\n  En Windows, usa Git Bash.\n"
+        "Prepara la práctica (la orden vale desde cualquier carpeta) y entra en `~/Proyectos/practicas-docker/cap02`:\n\n  ```bash\n  python3 -I ~/Proyectos/forja-skills/herramientas/practica.py docker preparar 02\n  ```\n",
+        "Descarga el [script que monta la práctica](https://java-cadabra.github.io/practicas/docker/cap02.sh), échale un vistazo y lánzalo dentro de una carpeta nueva y vacía:\n\n  ```bash\n  curl -fLO https://java-cadabra.github.io/practicas/docker/cap02.sh\n  mkdir cap02 && cd cap02 && bash ../cap02.sh\n  ```\n\n  En Windows, usa Git Bash.\n"
       ],
       [
-        "- [ ] Cuando pase, borra",
-        "- [ ] Cuando esté bien, borra"
+        "Cuando pase, borra",
+        "Cuando esté bien, borra"
+      ],
+      [
+        "*Las entradas de este capítulo, como saldrán en tu chuleta cuando lo marques como estudiado.*",
+        "*Las entradas de este capítulo, como salen en la chuleta del curso.*"
       ]
     ],
     "03": [
       [
-        "- [ ] Prepara la práctica (la orden vale desde cualquier carpeta) y entra en `~/Proyectos/practicas-docker/cap03`:\n\n  ```bash\n  python3 -I ~/Proyectos/forja-skills/herramientas/practica.py docker preparar 03\n  ```\n",
-        "- [ ] Descarga el [script que monta la práctica](https://java-cadabra.github.io/practicas/docker/cap03.sh), échale un vistazo y lánzalo dentro de una carpeta nueva y vacía:\n\n  ```bash\n  curl -fLO https://java-cadabra.github.io/practicas/docker/cap03.sh\n  mkdir cap03 && cd cap03 && bash ../cap03.sh\n  ```\n\n  En Windows, usa Git Bash.\n"
+        "Prepara la práctica (la orden vale desde cualquier carpeta) y entra en `~/Proyectos/practicas-docker/cap03`:\n\n  ```bash\n  python3 -I ~/Proyectos/forja-skills/herramientas/practica.py docker preparar 03\n  ```\n",
+        "Descarga el [script que monta la práctica](https://java-cadabra.github.io/practicas/docker/cap03.sh), échale un vistazo y lánzalo dentro de una carpeta nueva y vacía:\n\n  ```bash\n  curl -fLO https://java-cadabra.github.io/practicas/docker/cap03.sh\n  mkdir cap03 && cd cap03 && bash ../cap03.sh\n  ```\n\n  En Windows, usa Git Bash.\n"
       ],
       [
-        "- [ ] Cuando pase, borra",
-        "- [ ] Cuando esté bien, borra"
+        "Cuando pase, borra",
+        "Cuando esté bien, borra"
+      ],
+      [
+        "*Las entradas de este capítulo, como saldrán en tu chuleta cuando lo marques como estudiado.*",
+        "*Las entradas de este capítulo, como salen en la chuleta del curso.*"
       ]
     ]
   },

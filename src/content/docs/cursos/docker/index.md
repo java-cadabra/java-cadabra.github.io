@@ -14,7 +14,7 @@ Los capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador�
 
 | N.º | Capítulo | Qué se aprende |
 |---|---|---|
-| 01 | [Primeros pasos](/cursos/docker/01-primeros-pasos/) <span class="chip chip-borrador">borrador</span> | imagen y contenedor, diferencia con una máquina virtual, instalar, arrancar, publicar un puerto, parar y borrar |
+| 01 | [Primeros pasos](/cursos/docker/01-primeros-pasos/) | imagen y contenedor, diferencia con una máquina virtual, instalar, arrancar, publicar un puerto, parar y borrar |
 | 02 | [La vida de un contenedor](/cursos/docker/02-la-vida-de-un-contenedor/) <span class="chip chip-borrador">borrador</span> | estados, logs, entrar en uno, variables de entorno, reinicio y códigos de salida |
 | 03 | [Imágenes y registros](/cursos/docker/03-imagenes-y-registros/) <span class="chip chip-borrador">borrador</span> | etiquetas, *digest*, capas, Docker Hub y limpieza |
 | 04 | Datos que no se pierden <span class="chip chip-proximamente">próximamente</span> | volúmenes y carpetas montadas, con PostgreSQL |

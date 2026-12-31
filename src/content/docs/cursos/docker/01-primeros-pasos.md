@@ -1,15 +1,8 @@
 ---
 title: "Primeros pasos"
 description: "Qué son una imagen y un contenedor, en qué se diferencian de una máquina virtual, cómo instalar Docker y cómo arrancar, publicar, parar y borrar un contenedor."
-sidebar: {"order": 1, "label": "01 · Primeros pasos", "badge": {"text": "Borrador", "variant": "caution"}}
+sidebar: {"order": 1, "label": "01 · Primeros pasos"}
 ---
-
-<div class="aviso ojo">
-<p class="aviso-titulo">Capítulo en borrador</p>
-
-Todavía no está revisado: puede tener errores y cambiar.
-
-</div>
 
 <div class="aviso resumen">
 <p class="aviso-titulo">Al terminar sabrás</p>
@@ -37,11 +30,11 @@ Son las dos palabras de todo el curso:
 
 Si vienes de Java, piensa en una clase y sus objetos: de una imagen puedes crear los contenedores que quieras, y cada uno tiene su propio estado.
 
+<img src="/img/cursos/docker/01-primeros-pasos/imagen-y-contenedor.svg" alt="De una misma imagen salen tres contenedores: dos en marcha y uno parado" width="600" height="276" loading="lazy" />
+
+*Lo que cambies en un contenedor no toca la imagen ni los demás contenedores.*
+
 Las imágenes se guardan en un **registro**, un servidor del que se descargan, como Maven Central con las bibliotecas. El que usa Docker por defecto es [Docker Hub](https://hub.docker.com).
-
-<img src="/img/cursos/docker/01-primeros-pasos/imagen-y-contenedor.svg" alt="De Docker Hub se descarga una imagen a tu equipo, y de la imagen se crea el contenedor" width="690" height="222" loading="lazy" />
-
-*`docker pull` solo descarga. `docker run` hace los dos pasos: si la imagen no está en tu equipo, primero la descarga.*
 
 ## No es una máquina virtual
 
@@ -53,6 +46,8 @@ Una máquina virtual imita un ordenador completo, con su propio sistema operativ
 | Red propia | ✅ | ✅ |
 | Núcleo propio | — | ✅ |
 | Arranca un sistema | — | ✅ |
+
+*Diferencias entre un contenedor y una máquina virtual. La principal es el núcleo: la máquina virtual trae el suyo y el contenedor usa uno que ya está en marcha.*
 
 <div class="aviso info">
 <p class="aviso-titulo">Qué es el núcleo</p>
@@ -77,17 +72,38 @@ Los contenedores de este curso son de Linux y necesitan un núcleo de Linux. En 
 | Linux | [Docker Engine](https://docs.docker.com/engine/install/) |
 | Windows y macOS | [Docker Desktop](https://docs.docker.com/desktop/) |
 
+*Las órdenes del curso son las mismas con los dos. Docker Desktop añade una ventana para manejar los contenedores.*
+
 En Ubuntu, Debian o Fedora, sigue los pasos de su página: los paquetes salen del repositorio de Docker. En Arch y Manjaro están en los repositorios de la distribución:
 
 ```bash
 sudo pacman -S docker docker-buildx docker-compose
 ```
 
-Arranca el servicio y deja que se inicie con el equipo:
+Arranca el servicio. Con `enable`, además, se iniciará cada vez que enciendas el equipo, aunque no lo uses:
 
 ```bash
 sudo systemctl enable --now docker
 ```
+
+<div class="aviso consejo">
+<p class="aviso-titulo">Si prefieres que arranque solo cuando lo uses</p>
+
+Sin contenedores en marcha, Docker gasta poco. Aun así, puedes hacer que espere a tu primera orden `docker`, que tardará un poco más. Quita el inicio automático:
+
+```bash
+sudo systemctl disable docker.service
+```
+
+Y deja el sistema a la escucha:
+
+```bash
+sudo systemctl enable --now docker.socket
+```
+
+A cambio, los contenedores que configures para levantarse solos, como verás en el capítulo 02, no volverán al encender el equipo, sino con esa primera orden.
+
+</div>
 
 Para usar `docker` sin `sudo`, añade tu usuario al grupo `docker`. Después, cierra la sesión y vuelve a entrar:
 
@@ -149,6 +165,10 @@ This message shows that your installation appears to be working correctly.
 
 Docker no ha encontrado la imagen en tu equipo, la ha descargado, ha creado un contenedor y lo ha arrancado. El programa ha escrito su mensaje y ha terminado. **Un contenedor vive lo que vive su programa**: cuando acaba, el contenedor se para.
 
+<img src="/img/cursos/docker/01-primeros-pasos/pull-y-run.svg" alt="De Docker Hub se descarga una imagen a tu equipo, y de la imagen se crea el contenedor" width="690" height="224" loading="lazy" />
+
+*`docker run` ha hecho los dos pasos, porque la imagen no estaba en tu equipo. Con `docker pull` solo se descarga.*
+
 Parado no es borrado. `docker ps` enseña los que están en marcha; con `-a`, también los parados:
 
 ```bash
@@ -156,11 +176,26 @@ docker ps -a
 ```
 
 ```text
-CONTAINER ID   IMAGE         COMMAND    CREATED          STATUS                      PORTS     NAMES
-f28ab582b678   hello-world   "/hello"   10 seconds ago   Exited (0) 9 seconds ago              lucid_panini
+IMAGE         STATUS                     NAMES
+hello-world   Exited (0) 9 seconds ago   lucid_panini
 ```
 
+*Solo las columnas que importan ahora. En tu terminal salen también `CONTAINER ID`, `COMMAND`, `CREATED` y `PORTS`.*
+
 Como no le has puesto nombre, Docker se ha inventado uno. El tuyo será otro.
+
+<div class="aviso consejo">
+<p class="aviso-titulo">Si la tabla sale descolocada en tu terminal</p>
+
+`docker ps` escribe líneas muy largas. Si no caben, la terminal las parte y las columnas dejan de cuadrar. Ensancha la ventana o pide solo las columnas que quieras:
+
+```bash
+docker ps -a --format "table {{.Names}}\t{{.Image}}\t{{.Status}}\t{{.Ports}}"
+```
+
+En este curso, las salidas anchas se enseñan recortadas, y debajo se dice qué columnas faltan.
+
+</div>
 
 ## Un servidor web, en una orden
 
@@ -177,6 +212,8 @@ docker run -d --name prueba -p 127.0.0.1:8080:80 nginx:1.30-alpine
 | `-p 127.0.0.1:8080:80` | Publica un puerto |
 | `nginx:1.30-alpine` | La imagen y su etiqueta |
 
+*En el orden en que se escriben: primero las opciones y, al final, la imagen.*
+
 La **etiqueta**, detrás de los dos puntos, dice qué versión de la imagen quieres: aquí, nginx 1.30 sobre Alpine, una distribución de Linux muy pequeña. Sin etiqueta, Docker pide `latest`, que hoy puede ser una versión y mañana otra. Mejor escribirla siempre: `1.30-alpine` recibe las correcciones de la 1.30, pero no salta a otra versión.
 
 La primera vez se descarga la imagen. La última línea, muy larga, es el identificador del contenedor nuevo.
@@ -188,9 +225,11 @@ docker ps
 ```
 
 ```text
-CONTAINER ID   IMAGE               COMMAND                  CREATED         STATUS         PORTS                    NAMES
-3c88fdf029c7   nginx:1.30-alpine   "/docker-entrypoint.…"   5 seconds ago   Up 4 seconds   127.0.0.1:8080->80/tcp   prueba
+IMAGE               STATUS         PORTS                    NAMES
+nginx:1.30-alpine   Up 4 seconds   127.0.0.1:8080->80/tcp   prueba
 ```
+
+*Sin las columnas `CONTAINER ID`, `COMMAND` y `CREATED`.*
 
 <div class="aviso ojo">
 <p class="aviso-titulo">Las opciones van antes de la imagen</p>
@@ -212,7 +251,7 @@ El puerto de la izquierda lo eliges tú. El de la derecha lo decide la imagen; l
 <div class="aviso ojo">
 <p class="aviso-titulo">Con <code>-p 8080:80</code> también entra la red</p>
 
-Sin dirección, Docker publica el puerto en todas las del equipo, y cualquiera que llegue a él por la red puede abrirlo. Además, se salta `ufw`, el cortafuegos que trae Ubuntu, aunque lo tengas configurado para cerrar ese puerto. En `docker ps` se ve como `0.0.0.0:8080->80/tcp, [::]:8080->80/tcp`: todas las direcciones, IPv4 e IPv6. Con `127.0.0.1` delante solo entras tú.
+Sin dirección, Docker publica el puerto en todas las del equipo, y cualquiera que llegue a él por la red puede abrirlo. Además, si usas `ufw`, un cortafuegos habitual en Linux, Docker se lo salta, aunque lo tengas configurado para cerrar ese puerto. En `docker ps` se ve como `0.0.0.0:8080->80/tcp, [::]:8080->80/tcp`: todas las direcciones, IPv4 e IPv6. Con `127.0.0.1` delante solo entras tú.
 
 </div>
 
@@ -239,7 +278,7 @@ Cópiala dentro del contenedor. Los dos puntos separan el nombre del contenedor 
 docker cp index.html prueba:/usr/share/nginx/html/index.html
 ```
 
-Recarga el navegador: ya sale tu página. Si sigue la anterior, recarga con Ctrl + F5.
+Recarga el navegador y verás tu página. Si sigue saliendo la anterior, recarga con Ctrl + F5.
 
 ## Parar, arrancar y borrar
 
@@ -276,6 +315,8 @@ Vuelve a salir la página de nginx. **Tu cambio estaba en el contenedor, no en l
 | `docker stop` | ✅ | ✅ |
 | `docker start` | ✅ | ✅ |
 | `docker rm` | — | — |
+
+*Qué queda del contenedor después de cada orden. Pararlo no pierde nada; borrarlo lo pierde todo.*
 
 Ya no lo necesitas. `docker rm -f` lo para de golpe y lo borra, en un paso:
 
@@ -393,7 +434,9 @@ Sin etiqueta se usa `latest`, que puede saltar a otra versión sin que lo pidas.
 
 ## Para la chuleta
 
-<img src="/img/cursos/docker/comunes/01-chuleta.svg" alt="Lo que añade el capítulo 01 a la chuleta" width="700" height="400" loading="lazy" />
+<img src="/img/cursos/docker/01-primeros-pasos/chuleta.svg" alt="Lo que añade el capítulo 01 a la chuleta" width="700" height="400" loading="lazy" />
+
+*Las entradas de este capítulo, como salen en la chuleta del curso.*
 
 | Entrada | Qué hace |
 |---|---|
@@ -409,6 +452,8 @@ Sin etiqueta se usa `latest`, que puede saltar a otra versión sin que lo pidas.
 | `docker rm -f web` | Lo para y lo borra |
 | `docker cp a.txt web:/` | Copia un archivo dentro |
 | `docker version` | Cliente y servidor |
+
+*Las mismas entradas, en texto. `web` y `a.txt` son nombres de ejemplo: pon los tuyos.*
 
 ## Fuentes
 
