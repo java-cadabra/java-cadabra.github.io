@@ -34,3 +34,7 @@ La sintaxis de los capítulos revisados. Debajo, la de los que siguen en borrado
 ### [03 · Imágenes y registros](/cursos/docker/03-imagenes-y-registros/)
 
 <img src="/img/cursos/docker/comunes/03-chuleta.svg" alt="Chuleta del capítulo 03" width="853" height="434" loading="lazy" />
+
+### [04 · Datos que no se pierden](/cursos/docker/04-datos-que-no-se-pierden/)
+
+<img src="/img/cursos/docker/comunes/04-chuleta.svg" alt="Chuleta del capítulo 04" width="853" height="434" loading="lazy" />

@@ -138,7 +138,6 @@
 <text x="27.0" y="798.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="16.08" font-weight="700" fill="#ad78ff">›</text>
 <text x="43.0" y="798.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.40" font-weight="700" fill="#f2f5fb">docker system df</text>
 <text x="241.5" y="798.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Cuánto ocupa todo</text>
-<g opacity=".45">
 <rect x="432.0" y="490.0" width="407.0" height="324.0" rx="11" fill="#07111f"/>
 <path d="M432.0 530.0 V501.0 a11 11 0 0 1 11 -11 H828.0 a11 11 0 0 1 11 11 V530.0 Z" fill="url(#g3)"/>
 <path d="M432.0 530.0 H839.0" stroke="#f4c84d" stroke-opacity=".5"/>
@@ -149,10 +148,36 @@
   <line x1="16" y1="17" x2="8" y2="17" />
   <polyline points="10 9 9 9 8 9" /></g>
 <text x="474.0" y="515.4" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f4c84d">VOLÚMENES</text>
-<g transform="translate(446.0,664.0) scale(.667)" fill="none" stroke="#c3d0e2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
-  <path d="M7 11V7a5 5 0 0 1 10 0v4" /></g>
-<text x="474.0" y="676.2" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Capítulo 04</text>
-</g>
+<text x="445.0" y="555.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="16.08" font-weight="700" fill="#f4c84d">›</text>
+<text x="461.0" y="555.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.40" font-weight="700" fill="#f2f5fb">-v datos:/ruta</text>
+<text x="651.5" y="555.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Monta un volumen</text>
+<text x="445.0" y="582.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="16.08" font-weight="700" fill="#f4c84d">›</text>
+<text x="461.0" y="582.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.40" font-weight="700" fill="#f2f5fb">-v ./web:/ruta:ro</text>
+<text x="651.5" y="582.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Tu carpeta, solo lectura</text>
+<text x="445.0" y="609.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="16.08" font-weight="700" fill="#f4c84d">›</text>
+<text x="461.0" y="609.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.40" font-weight="700" fill="#f2f5fb">--mount type=bind,…</text>
+<text x="651.5" y="609.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Falla si no existe</text>
+<text x="445.0" y="636.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="16.08" font-weight="700" fill="#f4c84d">›</text>
+<text x="461.0" y="636.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.40" font-weight="700" fill="#f2f5fb">docker volume ls</text>
+<text x="651.5" y="636.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Los que tienes</text>
+<text x="445.0" y="663.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="16.08" font-weight="700" fill="#f4c84d">›</text>
+<text x="461.0" y="663.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.40" font-weight="700" fill="#f2f5fb">docker volume rm datos</text>
+<text x="651.5" y="663.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Borra uno</text>
+<text x="445.0" y="690.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="16.08" font-weight="700" fill="#f4c84d">›</text>
+<text x="461.0" y="690.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.40" font-weight="700" fill="#f2f5fb">docker volume prune</text>
+<text x="651.5" y="690.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Borra los sin nombre</text>
+<text x="445.0" y="717.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="16.08" font-weight="700" fill="#f4c84d">›</text>
+<text x="461.0" y="717.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.40" font-weight="700" fill="#f2f5fb">docker rm -v bd</text>
+<text x="651.5" y="717.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Y sus volúmenes sin nombre</text>
+<text x="445.0" y="744.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="16.08" font-weight="700" fill="#f4c84d">›</text>
+<text x="461.0" y="744.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.40" font-weight="700" fill="#f2f5fb">/var/lib/postgresql</text>
+<text x="651.5" y="744.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Datos de PostgreSQL 19</text>
+<text x="445.0" y="771.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="16.08" font-weight="700" fill="#f4c84d">›</text>
+<text x="461.0" y="771.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.40" font-weight="700" fill="#f2f5fb">pg_dump … &gt; copia.sql</text>
+<text x="651.5" y="771.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Copia la base de datos</text>
+<text x="445.0" y="798.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="16.08" font-weight="700" fill="#f4c84d">›</text>
+<text x="461.0" y="798.3" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="13.40" font-weight="700" fill="#f2f5fb">psql … &lt; copia.sql</text>
+<text x="651.5" y="798.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="11.70" font-weight="400" fill="#c3d0e2">Restaura la copia</text>
 <g opacity=".45">
 <rect x="14.0" y="825.0" width="825.0" height="81.0" rx="11" fill="#07111f"/>
 <path d="M14.0 865.0 V836.0 a11 11 0 0 1 11 -11 H828.0 a11 11 0 0 1 11 11 V865.0 Z" fill="url(#g4)"/>

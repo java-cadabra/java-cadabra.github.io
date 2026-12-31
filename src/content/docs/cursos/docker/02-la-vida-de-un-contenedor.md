@@ -24,6 +24,8 @@ Todavía no está revisado: puede tener errores y cambiar.
 
 ## Los estados
 
+Un contenedor puede estar creado (aún sin arrancar), en marcha o parado, hasta que lo borras:
+
 <img src="/img/cursos/docker/02-la-vida-de-un-contenedor/estados.svg" alt="docker start lleva de creado a en marcha; si el programa acaba o lo paras, pasa a parado, y docker rm lo borra" width="690" height="260" loading="lazy" />
 
 *`docker run` crea el contenedor y lo arranca, en un paso.*
@@ -36,6 +38,8 @@ Todavía no está revisado: puede tener errores y cambiar.
 | `Up 5 minutes` | En marcha |
 | `Exited (0)` | Parado, y su código de salida |
 | `Restarting (1)` | Ha fallado y Docker lo va a arrancar otra vez |
+
+*Los tiempos y los números entre paréntesis son de ejemplo. Qué significa cada código de salida lo verás más adelante, en este capítulo.*
 
 También existe la pausa (`docker pause`), que lo congela sin pararlo. Se usa poco.
 
@@ -54,9 +58,11 @@ docker ps -a
 ```
 
 ```text
-CONTAINER ID   IMAGE                COMMAND                  CREATED         STATUS                     PORTS     NAMES
-67b33010e98f   postgres:18-alpine   "docker-entrypoint.s…"   3 seconds ago   Exited (1) 3 seconds ago             bd
+IMAGE                STATUS                     NAMES
+postgres:18-alpine   Exited (1) 3 seconds ago   bd
 ```
+
+*Sin las columnas `CONTAINER ID`, `COMMAND`, `CREATED` y `PORTS`.*
 
 Con `-d`, el programa trabaja en segundo plano y no ves lo que escribe. Docker lo guarda, también cuando el contenedor ya está parado:
 
@@ -140,7 +146,11 @@ Un contenedor en marcha sigue escribiendo. Estas opciones ayudan a encontrar lo 
 | `docker logs -t bd` | Con la fecha y la hora delante |
 | `docker logs -f bd` | Se queda esperando líneas nuevas |
 
-De `-f` se sale con Ctrl + C, y el contenedor sigue en marcha. Mira las últimas líneas:
+*Se pueden combinar: `docker logs -f --tail 20 bd` enseña las últimas 20 líneas y espera las nuevas.*
+
+De `-f` se sale con Ctrl + C, y el contenedor sigue en marcha.
+
+Mira las últimas líneas:
 
 ```bash
 docker logs --tail 30 bd
@@ -197,6 +207,8 @@ Prueba `ls` y sal con `exit`. El contenedor sigue en marcha, porque solo has cer
 | `-i` | Le llega lo que escribes |
 | `-t` | Se comporta como una terminal |
 
+*Para abrir una terminal hacen falta las dos, `-it`. Para una orden suelta, como `env`, ninguna.*
+
 <div class="aviso ojo">
 <p class="aviso-titulo"><code>&quot;bash&quot;: executable file not found in $PATH</code></p>
 
@@ -235,13 +247,36 @@ Al terminar, un programa deja un número: 0 si ha ido bien y otro si no. Docker 
 |---|---|
 | 0 | Ha terminado bien |
 | 125 | Ha fallado `docker run`, por ejemplo una opción mal escrita |
-| 126 | La orden existe, pero no se puede ejecutar |
-| 127 | La orden no existe en la imagen |
+| 126 | El programa que pides existe en la imagen, pero no se puede ejecutar |
+| 127 | El programa que pides no existe en la imagen |
 | 137 | Lo han matado: `docker kill`, falta de memoria o una parada que tarda |
 | 143 | Ha terminado al recibir `SIGTERM`, la señal de parada |
 | Otro, como 1 o 3 | Error del programa: mira sus logs |
 
-El 125 es de la orden `docker run` y no sale en `docker ps -a`. Con 126 y 127, si lo que falla es la orden que arranca el contenedor, se queda en `Created` y el motivo lo escribe `docker run`.
+*137 y 143 son 128 más el número de la señal: 9 es `SIGKILL` y 15, `SIGTERM`.*
+
+El 125 es de la orden `docker run` y no sale en `docker ps -a`. Con 126 y 127, si lo que falla es el programa que arranca el contenedor, se queda en `Created` y el motivo lo escribe `docker run`.
+
+<div class="aviso info">
+<p class="aviso-titulo">Qué programa es el que pides</p>
+
+El que va detrás de la imagen en `docker run`, o detrás del nombre en `docker exec`. Si no pones ninguno, `docker run` ejecuta el que trae la imagen.
+
+Aquí se pide `gato`, que no existe, y sale 127:
+
+```bash
+docker run --rm alpine:3.25 gato
+```
+
+Y aquí `/etc`, que existe pero es una carpeta, y sale 126:
+
+```bash
+docker run --rm alpine:3.25 /etc
+```
+
+`echo $?`, justo después, enseña el código de la última orden de tu terminal.
+
+</div>
 
 Los programas en Java suelen acabar con 143 cuando los paras: es normal.
 
@@ -263,6 +298,8 @@ Por defecto, un contenedor que se para se queda parado, y al reiniciar el equipo
 | `on-failure` | ✅ | — | Solo si salió con error |
 | `always` | ✅ | ✅ | ✅ |
 | `unless-stopped` | ✅ | ✅ | ✅, salvo si lo paraste tú |
+
+*Cuándo vuelve a arrancar Docker un contenedor, según el valor de `--restart`.*
 
 Si lo paras tú, ninguna lo levanta en ese momento. La diferencia entre las dos últimas se ve al reiniciar Docker, por ejemplo con el equipo: `always` arranca también los que habías parado. Para una base de datos o una web, `unless-stopped` suele ser la buena.
 
@@ -455,6 +492,8 @@ Porque `docker logs` no los ve y se pierden al borrarlo. Lo que se escribe en la
 
 <img src="/img/cursos/docker/comunes/02-chuleta.svg" alt="Lo que añade el capítulo 02 a la chuleta" width="700" height="378" loading="lazy" />
 
+*Las entradas de este capítulo, como salen en la chuleta del curso.*
+
 | Entrada | Qué hace |
 |---|---|
 | `docker logs bd` | Lo que ha escrito |
@@ -468,6 +507,8 @@ Porque `docker logs` no los ve y se pierden al borrarlo. Lo que se escribe en la
 | `--restart unless-stopped` | Se levanta solo |
 | `docker run --rm` | Se borra al terminar |
 | `Exited (137)` | Lo han matado |
+
+*Las mismas entradas, en texto. `bd` y `bd.env` son nombres de ejemplo: pon los tuyos.*
 
 ## Fuentes
 

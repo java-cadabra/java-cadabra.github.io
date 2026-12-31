@@ -22,8 +22,8 @@
 <rect x="135.56" y="105" width="112.48" height="20" fill="#f8fafc"/>
 <text x="191.8" y="120" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="600" fill="#1e293b" text-anchor="middle">docker start</text>
 <line x1="306.8" y1="178" x2="533.8" y2="178" stroke="#475569" stroke-width="2" marker-end="url(#p475569)"/>
-<rect x="365.56" y="153" width="112.48" height="20" fill="#f8fafc"/>
-<text x="421.8" y="168" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="600" fill="#1e293b" text-anchor="middle">acaba o stop</text>
+<rect x="335.67" y="153" width="172.26" height="20" fill="#f8fafc"/>
+<text x="421.8" y="168" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="600" fill="#1e293b" text-anchor="middle">acaba o docker stop</text>
 <line x1="536.8" y1="226" x2="309.8" y2="226" stroke="#475569" stroke-width="2" marker-end="url(#p475569)"/>
 <rect x="365.56" y="201" width="112.48" height="20" fill="#f8fafc"/>
 <text x="421.8" y="216" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14" font-weight="600" fill="#1e293b" text-anchor="middle">docker start</text>

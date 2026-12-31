@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="439.76" height="246" viewBox="0 0 439.76 246" role="img">
+<title>Un contenedor puede escribir en tres sitios: su propia capa, que se borra con él; un volumen, que guarda Docker; o una carpeta de tu equipo</title>
+<defs><marker id="p64748b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#64748b"/></marker></defs>
+<rect x="1" y="1" width="437.76" height="244" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+<rect x="24" y="96" width="137.52" height="54" rx="8" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+<text x="92.76" y="119" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="700" fill="#c2410c" text-anchor="middle">Contenedor</text>
+<text x="92.76" y="138" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">escribe archivos</text>
+<line x1="163.52" y1="123" x2="268.52" y2="51" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<rect x="271.52" y="24" width="144.24" height="54" rx="8" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+<text x="343.64" y="47" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="700" fill="#475569" text-anchor="middle">Su capa</text>
+<text x="343.64" y="66" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">se borra con él</text>
+<line x1="163.52" y1="123" x2="268.52" y2="123" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<rect x="271.52" y="96" width="144.24" height="54" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="343.64" y="119" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="700" fill="#15803d" text-anchor="middle">Un volumen</text>
+<text x="343.64" y="138" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">lo guarda Docker</text>
+<line x1="163.52" y1="123" x2="268.52" y2="195" stroke="#64748b" stroke-width="2" marker-end="url(#p64748b)"/>
+<rect x="271.52" y="168" width="144.24" height="54" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="343.64" y="191" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="700" fill="#2563eb" text-anchor="middle">Una carpeta</text>
+<text x="343.64" y="210" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">está en tu equipo</text>
+</svg>

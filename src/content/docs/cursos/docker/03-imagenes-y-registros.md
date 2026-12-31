@@ -37,6 +37,8 @@ docker.io/library/nginx:1.30-alpine
 | `nginx` | El repositorio: todas las versiones de una imagen | — |
 | `1.30-alpine` | La etiqueta | `latest` |
 
+*En el orden en que se escriben. Lo único obligatorio es el repositorio.*
+
 Con otro registro, el nombre empieza por su dirección. Keycloak, por ejemplo, publica en Quay, el registro de Red Hat: `quay.io/keycloak/keycloak:26.8`. En GitHub, las imágenes empiezan por `ghcr.io`. Las empresas suelen tener el suyo, con sus imágenes privadas.
 
 <div class="aviso ojo">
@@ -63,6 +65,8 @@ En [Docker Hub](https://hub.docker.com) puede publicar cualquiera. Antes de usar
 | Verified Publisher | Una empresa que Docker ha verificado |
 | Sponsored OSS | Un proyecto libre que Docker patrocina |
 
+*Una imagen sin insignia puede ser buena, pero te toca a ti comprobar quién la publica.*
+
 En las oficiales, la página tiene un apartado con las etiquetas que se mantienen. **Las de una misma línea son la misma imagen con varios nombres.** Una etiqueta suele decir dos cosas: la versión del programa y sobre qué está hecha.
 
 | Etiqueta | Qué lleva |
@@ -70,6 +74,8 @@ En las oficiales, la página tiene un apartado con las etiquetas que se mantiene
 | `nginx:1.30` | nginx 1.30 sobre Debian, una distribución de Linux completa |
 | `nginx:1.30-alpine` | Lo mismo sobre Alpine, mucho más pequeña |
 | `nginx:1.30-alpine-slim` | Sobre Alpine y con menos módulos de nginx |
+
+*De la más grande a la más pequeña. Las tres llevan nginx 1.30.*
 
 Las de Alpine descargan menos y traen menos programas dentro. A cambio, usan otra biblioteca básica de C (musl en lugar de glibc), y algún programa preparado para Debian puede fallar. Con nginx y PostgreSQL no lo notarás.
 
@@ -127,6 +133,8 @@ Cuantos más números escribes, menos se mueve:
 | `nginx:1.30` | A las correcciones de la 1.30 |
 | `nginx:1.30.9` | A la misma versión, reconstruida |
 
+*De la que más cambia a la que menos.*
+
 La última también puede cambiar: si se corrige un fallo de Debian o de Alpine, se vuelve a construir con la misma versión de nginx.
 
 <div class="aviso ojo">
@@ -159,9 +167,11 @@ docker ps
 ```
 
 ```text
-CONTAINER ID   IMAGE          COMMAND                  CREATED          STATUS          PORTS     NAMES
-212231fcddf3   83cc137be609   "/docker-entrypoint.…"   10 seconds ago   Up 9 seconds    80/tcp    demo
+IMAGE          STATUS         PORTS     NAMES
+83cc137be609   Up 9 seconds   80/tcp    demo
 ```
+
+*Sin las columnas `CONTAINER ID`, `COMMAND` y `CREATED`.*
 
 En `IMAGE` ya no sale `huellas-web:actual`, porque ese nombre es de otra imagen. Docker enseña el identificador de la que usa el contenedor. Búscalo en la columna `ID`:
 
@@ -256,6 +266,8 @@ Lo que fijas con un digest tampoco recibe las correcciones de seguridad: hay que
 | En un proyecto compartido | La versión completa, `nginx:1.30.9-alpine` |
 | Si tiene que ser idéntica siempre | La versión y su digest |
 
+*Cuanto más abajo, menos cambia la imagen y más te toca a ti actualizarla.*
+
 Kubernetes nombra las imágenes igual, con etiqueta o con digest: lo que has visto aquí te vale allí.
 
 ## Una imagen son capas
@@ -291,12 +303,14 @@ docker history nginx:1.30-alpine
 ```
 
 ```text
-IMAGE          CREATED       CREATED BY                                      SIZE      COMMENT
-83cc137be609   3 weeks ago   RUN /bin/sh -c set -x     && apkArch="$(cat …   51.8MB    buildkit.dockerfile.v0
-<missing>      3 weeks ago   ENV ACME_VERSION=0.4.2                          0B        buildkit.dockerfile.v0
+IMAGE          CREATED BY                                      SIZE
+83cc137be609   RUN /bin/sh -c set -x     && apkArch="$(cat …   51.8MB
+<missing>      ENV ACME_VERSION=0.4.2                          0B
 …
-<missing>      7 weeks ago   ADD alpine-minirootfs-3.24.4-x86_64.tar.gz /…   9.09MB    buildkit.dockerfile.v0
+<missing>      ADD alpine-minirootfs-3.24.4-x86_64.tar.gz /…   9.09MB
 ```
+
+*Sin las columnas `CREATED` y `COMMENT`, y sin las capas intermedias.*
 
 Abajo está Alpine, con 9 MB; arriba, los módulos que no tiene la `slim`, con casi 52 MB. Las líneas con `0B` son ajustes, no archivos. `<missing>` no es un error: ese paso se hizo en otro equipo. En el capítulo 06 escribirás tú esos pasos.
 
@@ -370,6 +384,8 @@ Las órdenes `prune` preguntan antes. Lee lo que van a borrar, porque no todas b
 | `docker image prune -a` | ✅ | ✅ | — |
 | `docker system prune` | ✅ | — | ✅ |
 | `docker system prune -a` | ✅ | ✅ | ✅ |
+
+*Qué borra cada orden de limpieza. La opción `-a` añade las imágenes con nombre que no usa ningún contenedor.*
 
 Una imagen que usa un contenedor, aunque esté parado, no se borra. Pero las dos de `system` borran antes los contenedores parados, así que sus imágenes también pueden caer. Además, se llevan las redes que nadie usa y la caché de construcción.
 
@@ -527,6 +543,8 @@ Las dos respetan las que usa un contenedor. De las demás, la primera borra solo
 
 <img src="/img/cursos/docker/comunes/03-chuleta.svg" alt="Lo que añade el capítulo 03 a la chuleta" width="700" height="356" loading="lazy" />
 
+*Las entradas de este capítulo, como salen en la chuleta del curso.*
+
 | Entrada | Qué hace |
 |---|---|
 | `docker pull nginx:1.30` | Descarga una imagen |
@@ -539,6 +557,8 @@ Las dos respetan las que usa un contenedor. De las demás, la primera borra solo
 | `docker rmi web:1` | Quita etiqueta o imagen |
 | `docker image prune` | Borra las sin nombre |
 | `docker system df` | Cuánto ocupa todo |
+
+*Las mismas entradas, en texto. `web:1` y `web:2` son nombres de ejemplo: pon los tuyos.*
 
 ## Fuentes
 
