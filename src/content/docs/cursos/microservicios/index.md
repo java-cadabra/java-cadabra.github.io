@@ -33,7 +33,7 @@ Los capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador�
 
 | N.º | Capítulo | Qué se aprende |
 |---|---|---|
-| 08 | Cada servicio, sus datos <span class="chip chip-proximamente">próximamente</span> | sacar Mascotas y Visitas, cada uno con su base de datos |
+| 08 | [Cada servicio, sus datos](/cursos/microservicios/08-cada-servicio-sus-datos/) <span class="chip chip-borrador">borrador</span> | sacar Mascotas y Visitas, cada uno con su base de datos |
 | 09 | Cuando algo falla <span class="chip chip-proximamente">próximamente</span> | tiempos de espera, reintentos y circuit breaker |
 | 10 | Avisar sin esperar <span class="chip chip-proximamente">próximamente</span> | crear Avisos con eventos y RabbitMQ |
 
@@ -47,7 +47,7 @@ Los capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador�
 
 ## Tu premio al terminar
 
-Al terminar el curso te llevas su chuleta completa: 13 tarjetas con la sintaxis de cada capítulo (El monolito, Dónde cortar, El primer servicio, Descubrimiento, Gateway, Configuración, Seguridad, Datos, Resiliencia, Eventos, Observar, Kubernetes, Balance). Ya hay 7 de 13 abiertas; las que llevan candado se abren al publicarse su capítulo. Lo visto hasta ahora, en tablas, está en la [chuleta](/cursos/microservicios/chuleta/).
+Al terminar el curso te llevas su chuleta completa: 13 tarjetas con la sintaxis de cada capítulo (El monolito, Dónde cortar, El primer servicio, Descubrimiento, Gateway, Configuración, Seguridad, Datos, Resiliencia, Eventos, Observar, Kubernetes, Balance). Ya hay 8 de 13 abiertas; las que llevan candado se abren al publicarse su capítulo. Lo visto hasta ahora, en tablas, está en la [chuleta](/cursos/microservicios/chuleta/).
 
 <div class="premio-hojas not-content"><a class="ampliar" href="/img/cursos/microservicios/premio/premio.svg"><img src="/img/cursos/microservicios/premio/premio.svg" alt="Chuleta completa de Microservicios con Spring, hoja 1" width="853" height="1080" loading="lazy" /></a><a class="ampliar" href="/img/cursos/microservicios/premio/premio-2.svg"><img src="/img/cursos/microservicios/premio/premio-2.svg" alt="Chuleta completa de Microservicios con Spring, hoja 2" width="853" height="1080" loading="lazy" /></a><a class="ampliar" href="/img/cursos/microservicios/premio/premio-3.svg"><img src="/img/cursos/microservicios/premio/premio-3.svg" alt="Chuleta completa de Microservicios con Spring, hoja 3" width="853" height="1080" loading="lazy" /></a><a class="ampliar" href="/img/cursos/microservicios/premio/premio-4.svg"><img src="/img/cursos/microservicios/premio/premio-4.svg" alt="Chuleta completa de Microservicios con Spring, hoja 4" width="853" height="1080" loading="lazy" /></a></div>
 

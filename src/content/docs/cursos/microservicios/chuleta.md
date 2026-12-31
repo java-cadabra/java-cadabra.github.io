@@ -33,3 +33,7 @@ Todavía no hay capítulos revisados: aquí está la sintaxis de cada capítulo 
 ### [07 · Quién puede entrar](/cursos/microservicios/07-quien-puede-entrar/)
 
 <img src="/img/cursos/microservicios/comunes/07-chuleta.svg" alt="Chuleta del capítulo 07" width="853" height="326" loading="lazy" />
+
+### [08 · Cada servicio, sus datos](/cursos/microservicios/08-cada-servicio-sus-datos/)
+
+<img src="/img/cursos/microservicios/comunes/08-chuleta.svg" alt="Chuleta del capítulo 08" width="853" height="299" loading="lazy" />
