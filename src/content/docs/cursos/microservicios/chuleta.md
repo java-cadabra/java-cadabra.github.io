@@ -37,3 +37,7 @@ Todavía no hay capítulos revisados: aquí está la sintaxis de cada capítulo 
 ### [08 · Cada servicio, sus datos](/cursos/microservicios/08-cada-servicio-sus-datos/)
 
 <img src="/img/cursos/microservicios/comunes/08-chuleta.svg" alt="Chuleta del capítulo 08" width="853" height="299" loading="lazy" />
+
+### [09 · Cuando algo falla](/cursos/microservicios/09-cuando-algo-falla/)
+
+<img src="/img/cursos/microservicios/comunes/09-chuleta.svg" alt="Chuleta del capítulo 09" width="853" height="326" loading="lazy" />
