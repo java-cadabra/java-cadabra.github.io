@@ -13,45 +13,55 @@
 <text x="92.0" y="76.0" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.50" font-weight="500" fill="#a9bdd7">Chuleta 4 de 4  •  Operar  •  Diciembre de 2026</text>
 <rect x="757.8" y="40" width="67.2" height="25" rx="12.5" fill="#6db33f" fill-opacity=".13" stroke="#6db33f" stroke-opacity=".7"/>
 <text x="791.4" y="57.0" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="12.50" font-weight="700" fill="#6db33f" text-anchor="middle">2026.0</text>
-<g opacity=".45">
-<rect x="14.0" y="101.0" width="407.0" height="81.0" rx="11" fill="#07111f"/>
+<rect x="14.0" y="101.0" width="407.0" height="189.0" rx="11" fill="#07111f"/>
 <path d="M14.0 141.0 V112.0 a11 11 0 0 1 11 -11 H410.0 a11 11 0 0 1 11 11 V141.0 Z" fill="url(#g0)"/>
 <path d="M14.0 141.0 H421.0" stroke="#ad78ff" stroke-opacity=".5"/>
-<rect x="14.0" y="101.0" width="407.0" height="81.0" rx="11" fill="none" stroke="#ad78ff" stroke-opacity=".7" stroke-width="1.2"/>
+<rect x="14.0" y="101.0" width="407.0" height="189.0" rx="11" fill="none" stroke="#ad78ff" stroke-opacity=".7" stroke-width="1.2"/>
 <g transform="translate(27.0,111.5) scale(.8)" fill="none" stroke="#ad78ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12" /></g>
 <text x="56.0" y="126.4" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#ad78ff">OBSERVAR</text>
-<g transform="translate(28.0,153.5) scale(.667)" fill="none" stroke="#c3d0e2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
-  <path d="M7 11V7a5 5 0 0 1 10 0v4" /></g>
-<text x="56.0" y="166.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Capítulo 11</text>
-</g>
+<text x="27.0" y="166.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ad78ff">›</text>
+<text x="43.0" y="166.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">traceparent</text>
+<text x="231.8" y="166.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">El número de la traza</text>
+<text x="27.0" y="193.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ad78ff">›</text>
+<text x="43.0" y="193.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">sampling.probability</text>
+<text x="231.8" y="193.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Cuántas se guardan</text>
+<text x="27.0" y="220.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ad78ff">›</text>
+<text x="43.0" y="220.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">observations.enable</text>
+<text x="231.8" y="220.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Apaga lo que estorba</text>
+<text x="27.0" y="247.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ad78ff">›</text>
+<text x="43.0" y="247.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">Gauge</text>
+<text x="231.8" y="247.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Medida que sube y baja</text>
+<text x="27.0" y="274.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="17.52" font-weight="700" fill="#ad78ff">›</text>
+<text x="43.0" y="274.8" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f2f5fb">{ status = error }</text>
+<text x="231.8" y="274.8" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Trazas con fallos</text>
 <g opacity=".45">
-<rect x="432.0" y="101.0" width="407.0" height="81.0" rx="11" fill="#07111f"/>
+<rect x="432.0" y="101.0" width="407.0" height="189.0" rx="11" fill="#07111f"/>
 <path d="M432.0 141.0 V112.0 a11 11 0 0 1 11 -11 H828.0 a11 11 0 0 1 11 11 V141.0 Z" fill="url(#g1)"/>
 <path d="M432.0 141.0 H839.0" stroke="#4d9dff" stroke-opacity=".5"/>
-<rect x="432.0" y="101.0" width="407.0" height="81.0" rx="11" fill="none" stroke="#4d9dff" stroke-opacity=".7" stroke-width="1.2"/>
+<rect x="432.0" y="101.0" width="407.0" height="189.0" rx="11" fill="none" stroke="#4d9dff" stroke-opacity=".7" stroke-width="1.2"/>
 <g transform="translate(445.0,111.5) scale(.8)" fill="none" stroke="#4d9dff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2" />
   <polyline points="2 17 12 22 22 17" />
   <polyline points="2 12 12 17 22 12" /></g>
 <text x="474.0" y="126.4" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#4d9dff">KUBERNETES</text>
-<g transform="translate(446.0,153.5) scale(.667)" fill="none" stroke="#c3d0e2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+<g transform="translate(446.0,207.5) scale(.667)" fill="none" stroke="#c3d0e2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
   <path d="M7 11V7a5 5 0 0 1 10 0v4" /></g>
-<text x="474.0" y="166.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Capítulo 12</text>
+<text x="474.0" y="220.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Capítulo 12</text>
 </g>
 <g opacity=".45">
-<rect x="14.0" y="193.0" width="825.0" height="81.0" rx="11" fill="#07111f"/>
-<path d="M14.0 233.0 V204.0 a11 11 0 0 1 11 -11 H828.0 a11 11 0 0 1 11 11 V233.0 Z" fill="url(#g2)"/>
-<path d="M14.0 233.0 H839.0" stroke="#f4c84d" stroke-opacity=".5"/>
-<rect x="14.0" y="193.0" width="825.0" height="81.0" rx="11" fill="none" stroke="#f4c84d" stroke-opacity=".7" stroke-width="1.2"/>
-<g transform="translate(27.0,203.5) scale(.8)" fill="none" stroke="#f4c84d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></g>
-<text x="56.0" y="218.4" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f4c84d">BALANCE</text>
-<g transform="translate(28.0,245.5) scale(.667)" fill="none" stroke="#c3d0e2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+<rect x="14.0" y="301.0" width="825.0" height="81.0" rx="11" fill="#07111f"/>
+<path d="M14.0 341.0 V312.0 a11 11 0 0 1 11 -11 H828.0 a11 11 0 0 1 11 11 V341.0 Z" fill="url(#g2)"/>
+<path d="M14.0 341.0 H839.0" stroke="#f4c84d" stroke-opacity=".5"/>
+<rect x="14.0" y="301.0" width="825.0" height="81.0" rx="11" fill="none" stroke="#f4c84d" stroke-opacity=".7" stroke-width="1.2"/>
+<g transform="translate(27.0,311.5) scale(.8)" fill="none" stroke="#f4c84d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></g>
+<text x="56.0" y="326.4" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="14.60" font-weight="700" fill="#f4c84d">BALANCE</text>
+<g transform="translate(28.0,353.5) scale(.667)" fill="none" stroke="#c3d0e2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
   <path d="M7 11V7a5 5 0 0 1 10 0v4" /></g>
-<text x="56.0" y="258.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Capítulo 13</text>
+<text x="56.0" y="366.3" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13.40" font-weight="400" fill="#c3d0e2">Capítulo 13</text>
 </g>
-<rect x="14" y="285.0" width="825" height="54" rx="10" fill="#071426" stroke="#385879"/>
-<g transform="translate(28,301.0) scale(.92)" fill="none" stroke="#6db33f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" /></g>
-<text x="54.0" y="307.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="12.00" font-weight="700" fill="#6db33f">TRUCO</text>
-<text x="116.0" y="307.5" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.40" font-weight="400" fill="#dbe5f2">Las tarjetas con candado se abren al publicarse su capítulo.</text>
-<text x="54.0" y="327.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="12.00" font-weight="700" fill="#8ba1bd">CURSO</text>
-<text x="138.2" y="327.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="11.60" font-weight="400" fill="#a9bdd7">java-cadabra.github.io/cursos/microservicios</text>
+<rect x="14" y="393.0" width="825" height="54" rx="10" fill="#071426" stroke="#385879"/>
+<g transform="translate(28,409.0) scale(.92)" fill="none" stroke="#6db33f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" /></g>
+<text x="54.0" y="415.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="12.00" font-weight="700" fill="#6db33f">TRUCO</text>
+<text x="116.0" y="415.5" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="12.40" font-weight="400" fill="#dbe5f2">Las tarjetas con candado se abren al publicarse su capítulo.</text>
+<text x="54.0" y="435.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="12.00" font-weight="700" fill="#8ba1bd">CURSO</text>
+<text x="138.2" y="435.5" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="11.60" font-weight="400" fill="#a9bdd7">java-cadabra.github.io/cursos/microservicios</text>
 </svg>
