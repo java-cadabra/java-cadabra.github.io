@@ -42,6 +42,24 @@
         "con un commit en `practicas-spring`.",
         "con un commit."
       ]
+    ],
+    "03": [
+      [
+        "- [ ] Abre `~/Proyectos/practicas-spring/spring-framework`, con la práctica",
+        "- [ ] Abre el proyecto, con la práctica"
+      ],
+      [
+        "./mvnw -q compile exec:java",
+        "mvn -q compile exec:java"
+      ],
+      [
+        "./mvnw -q test",
+        "mvn -q test"
+      ],
+      [
+        "con un commit en `practicas-spring`.",
+        "con un commit."
+      ]
     ]
   },
   "cambios_svg": [

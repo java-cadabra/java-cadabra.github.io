@@ -13,3 +13,7 @@ Todavía no hay capítulos revisados: aquí está la sintaxis de cada capítulo 
 ### [02 · Inyección de dependencias](/cursos/spring-framework/02-inyeccion-de-dependencias/)
 
 <img src="/img/cursos/spring-framework/comunes/02-chuleta.svg" alt="Chuleta del capítulo 02" width="853" height="299" loading="lazy" />
+
+### [03 · Detectar componentes](/cursos/spring-framework/03-detectar-componentes/)
+
+<img src="/img/cursos/spring-framework/comunes/03-chuleta.svg" alt="Chuleta del capítulo 03" width="853" height="326" loading="lazy" />
