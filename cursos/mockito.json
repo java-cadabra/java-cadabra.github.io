@@ -7,7 +7,8 @@
   "borradores": true,
   "correccion": {
     "01": "Ejecuta `./mvnw test`: tienen que salir 9 tests en verde. Después, rompe a propósito `VisitaServicio` y comprueba que falla el test que toca: haz que `solicitarAnalitica` pida la analítica de `VisitaId.nuevo()`, cambia el `orElseThrow(…)` de `buscar` por `orElse(null)` o quita la línea que cancela la visita. Deshaz cada cambio antes del siguiente. Por último, compara con la solución.",
-    "02": "Ejecuta `./mvnw test`: tienen que salir 11 tests en verde. Después, rompe a propósito `VisitaServicio` y comprueba que falla el test que toca: haz que `solicitarAnalitica` pida la analítica de `VisitaId.nuevo()`, cambia por `false` la condición que mira si la hora está ocupada y, luego, la que mira si existe la mascota. Deshaz cada cambio antes del siguiente. Por último, compara con la solución."
+    "02": "Ejecuta `./mvnw test`: tienen que salir 11 tests en verde. Después, rompe a propósito `VisitaServicio` y comprueba que falla el test que toca: haz que `solicitarAnalitica` pida la analítica de `VisitaId.nuevo()`, cambia por `false` la condición que mira si la hora está ocupada y, luego, la que mira si existe la mascota. Deshaz cada cambio antes del siguiente. Por último, compara con la solución.",
+    "03": "Ejecuta `./mvnw test`: tienen que salir 15 tests en verde. Después, rompe a propósito el código y comprueba que falla el test que toca: en `AnulacionServicio`, cambia `INTENTOS` por 2 y luego por 4, o quita `visitas.guardar(visita);`; en `programar`, de `VisitaServicio`, guarda la visita antes de mirar si la hora está ocupada. Deshaz cada cambio antes del siguiente. Por último, compara con la solución."
   },
   "cambios": {
     "01": [
@@ -31,6 +32,16 @@
       ],
       [
         "> [!info] Qué hace el corrector\n> Mira que los mocks se creen con `@Mock`, que el servicio se cree con `new` y que no hayas desactivado el modo estricto. Después repite tus tests con errores puestos a propósito: no se comprueba si la hora está libre, se mira la de otro veterinario, no se avisa de que la mascota no existe… Tu proyecto no se toca.\n\n",
+        ""
+      ]
+    ],
+    "03": [
+      [
+        "Abre `~/Proyectos/clinica-veterinaria-mockito`, en la rama",
+        "Abre tu copia de la clínica, en la rama"
+      ],
+      [
+        "> [!info] Qué hace el corrector\n> Repite tus tests con errores puestos a propósito: se avisa tres veces aunque el primer aviso llegue, se intenta dos o cuatro veces, se avisa antes de guardar, se guarda una visita rechazada… También mira que no verifiques las consultas ni uses `verifyNoMoreInteractions`. Tu proyecto no se toca.\n\n",
         ""
       ]
     ]

@@ -13,3 +13,7 @@ Todavía no hay capítulos revisados: aquí está la sintaxis de cada capítulo 
 ### [02 · Mockito con JUnit](/cursos/mockito/02-mockito-con-junit/)
 
 <img src="/img/cursos/mockito/comunes/02-chuleta.svg" alt="Chuleta del capítulo 02" width="853" height="353" loading="lazy" />
+
+### [03 · Verificar llamadas](/cursos/mockito/03-verificar-llamadas/)
+
+<img src="/img/cursos/mockito/comunes/03-chuleta.svg" alt="Chuleta del capítulo 03" width="853" height="380" loading="lazy" />
