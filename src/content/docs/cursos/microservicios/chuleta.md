@@ -41,3 +41,7 @@ Todavía no hay capítulos revisados: aquí está la sintaxis de cada capítulo 
 ### [09 · Cuando algo falla](/cursos/microservicios/09-cuando-algo-falla/)
 
 <img src="/img/cursos/microservicios/comunes/09-chuleta.svg" alt="Chuleta del capítulo 09" width="853" height="326" loading="lazy" />
+
+### [10 · Avisar sin esperar](/cursos/microservicios/10-avisar-sin-esperar/)
+
+<img src="/img/cursos/microservicios/comunes/10-chuleta.svg" alt="Chuleta del capítulo 10" width="853" height="326" loading="lazy" />
