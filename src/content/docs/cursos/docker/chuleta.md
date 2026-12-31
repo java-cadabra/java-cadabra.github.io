@@ -13,3 +13,7 @@ Todavía no hay capítulos revisados: aquí está la sintaxis de cada capítulo 
 ### [02 · La vida de un contenedor](/cursos/docker/02-la-vida-de-un-contenedor/)
 
 <img src="/img/cursos/docker/comunes/02-chuleta.svg" alt="Chuleta del capítulo 02" width="853" height="461" loading="lazy" />
+
+### [03 · Imágenes y registros](/cursos/docker/03-imagenes-y-registros/)
+
+<img src="/img/cursos/docker/comunes/03-chuleta.svg" alt="Chuleta del capítulo 03" width="853" height="434" loading="lazy" />

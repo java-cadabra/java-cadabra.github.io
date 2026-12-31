@@ -8,7 +8,8 @@
   "practicas": true,
   "correccion": {
     "01": "Comprueba el resultado. `docker ps -a` tiene que enseñar `cap01-web` en marcha, con el puerto `127.0.0.1:8090->80/tcp`, y ya no `cap01-vieja`. En [http://localhost:8090](http://localhost:8090) tiene que salir el horario de la clínica.",
-    "02": "Comprueba el resultado. En `docker ps`, `cap02-bd` tiene que salir en marcha. `docker inspect -f '{{.HostConfig.RestartPolicy.Name}}' cap02-bd` tiene que responder `unless-stopped`, y `docker exec cap02-bd psql -U postgres -d huellas -c \"select * from citas\"`, enseñar tres citas. Lo que has apuntado en `respuestas.txt` está en la solución."
+    "02": "Comprueba el resultado. En `docker ps`, `cap02-bd` tiene que salir en marcha. `docker inspect -f '{{.HostConfig.RestartPolicy.Name}}' cap02-bd` tiene que responder `unless-stopped`, y `docker exec cap02-bd psql -U postgres -d huellas -c \"select * from citas\"`, enseñar tres citas. Lo que has apuntado en `respuestas.txt` está en la solución.",
+    "03": "Comprueba el resultado. En `docker ps`, `cap03-web` tiene que salir con la imagen `cap03-web:1.1` y el puerto `127.0.0.1:8093->80/tcp`, y en [http://localhost:8093](http://localhost:8093), el horario de invierno. `docker images -a cap03-web` tiene que enseñar solo la 1.1. `docker inspect -f '{{.Config.Image}}' cap03-sala` tiene que acabar en `@sha256:` y el digest que da `docker pull nginx:1.30-alpine`. Lo que has apuntado en `respuestas.txt` está en la solución."
   },
   "cambios": {
     "01": [
@@ -25,6 +26,16 @@
       [
         "- [ ] Prepara la práctica (la orden vale desde cualquier carpeta) y entra en `~/Proyectos/practicas-docker/cap02`:\n\n  ```bash\n  python3 -I ~/Proyectos/forja-skills/herramientas/practica.py docker preparar 02\n  ```\n",
         "- [ ] Descarga el [script que monta la práctica](https://java-cadabra.github.io/practicas/docker/cap02.sh), échale un vistazo y lánzalo dentro de una carpeta nueva y vacía:\n\n  ```bash\n  curl -fLO https://java-cadabra.github.io/practicas/docker/cap02.sh\n  mkdir cap02 && cd cap02 && bash ../cap02.sh\n  ```\n\n  En Windows, usa Git Bash.\n"
+      ],
+      [
+        "- [ ] Cuando pase, borra",
+        "- [ ] Cuando esté bien, borra"
+      ]
+    ],
+    "03": [
+      [
+        "- [ ] Prepara la práctica (la orden vale desde cualquier carpeta) y entra en `~/Proyectos/practicas-docker/cap03`:\n\n  ```bash\n  python3 -I ~/Proyectos/forja-skills/herramientas/practica.py docker preparar 03\n  ```\n",
+        "- [ ] Descarga el [script que monta la práctica](https://java-cadabra.github.io/practicas/docker/cap03.sh), échale un vistazo y lánzalo dentro de una carpeta nueva y vacía:\n\n  ```bash\n  curl -fLO https://java-cadabra.github.io/practicas/docker/cap03.sh\n  mkdir cap03 && cd cap03 && bash ../cap03.sh\n  ```\n\n  En Windows, usa Git Bash.\n"
       ],
       [
         "- [ ] Cuando pase, borra",

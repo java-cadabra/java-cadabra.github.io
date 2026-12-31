@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="829.9" height="260" viewBox="0 0 829.9 260" role="img">
+<title>nginx:1.30-alpine-slim tiene las capas de Alpine y nginx. nginx:1.30-alpine tiene las mismas y una más con módulos. Un contenedor tiene las de su imagen y una propia donde escribe</title>
+
+<rect x="1" y="1" width="827.9" height="258" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+<rect x="24" y="24" width="781.9" height="212" rx="10" fill="#fff" stroke="#64748b" stroke-width="2"/>
+<text x="44" y="54" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="16" font-weight="700" fill="#1e293b" text-anchor="start">De abajo arriba, cada capa sobre la anterior</text>
+<rect x="44" y="70" width="231.3" height="146" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="59" y="98" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15" font-weight="700" fill="#2563eb" text-anchor="start">nginx:1.30-alpine-slim</text>
+<text x="59" y="124" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start"></text>
+<text x="59" y="148" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start"></text>
+<text x="59" y="172" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">nginx</text>
+<text x="59" y="196" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">Alpine</text>
+<rect x="299.3" y="70" width="231.3" height="146" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="314.3" y="98" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15" font-weight="700" fill="#15803d" text-anchor="start">nginx:1.30-alpine</text>
+<text x="314.3" y="124" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start"></text>
+<text x="314.3" y="148" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">+ más módulos</text>
+<text x="314.3" y="172" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">nginx</text>
+<text x="314.3" y="196" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">Alpine</text>
+<rect x="554.6" y="70" width="231.3" height="146" rx="8" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+<text x="569.6" y="98" font-family="Hack,'JetBrains Mono',Consolas,monospace" font-size="15" font-weight="700" fill="#c2410c" text-anchor="start">un contenedor</text>
+<text x="569.6" y="124" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">+ lo que escribe</text>
+<text x="569.6" y="148" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">más módulos</text>
+<text x="569.6" y="172" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">nginx</text>
+<text x="569.6" y="196" font-family="'Noto Sans',Inter,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#1e293b" text-anchor="start">Alpine</text>
+</svg>

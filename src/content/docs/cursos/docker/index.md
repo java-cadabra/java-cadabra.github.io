@@ -16,7 +16,7 @@ Los capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador�
 |---|---|---|
 | 01 | [Primeros pasos](/cursos/docker/01-primeros-pasos/) <span class="chip chip-borrador">borrador</span> | imagen y contenedor, diferencia con una máquina virtual, instalar, arrancar, publicar un puerto, parar y borrar |
 | 02 | [La vida de un contenedor](/cursos/docker/02-la-vida-de-un-contenedor/) <span class="chip chip-borrador">borrador</span> | estados, logs, entrar en uno, variables de entorno, reinicio y códigos de salida |
-| 03 | Imágenes y registros <span class="chip chip-proximamente">próximamente</span> | etiquetas, *digest*, capas, Docker Hub y limpieza |
+| 03 | [Imágenes y registros](/cursos/docker/03-imagenes-y-registros/) <span class="chip chip-borrador">borrador</span> | etiquetas, *digest*, capas, Docker Hub y limpieza |
 | 04 | Datos que no se pierden <span class="chip chip-proximamente">próximamente</span> | volúmenes y carpetas montadas, con PostgreSQL |
 | 05 | Redes <span class="chip chip-proximamente">próximamente</span> | que dos contenedores se encuentren por su nombre y qué puertos quedan expuestos |
 
@@ -46,7 +46,7 @@ Los capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador�
 
 ## Tu premio al terminar
 
-Al terminar el curso te llevas su chuleta completa: 13 tarjetas con la sintaxis de cada capítulo (Contenedores, Logs y estado, Imágenes, Volúmenes, Redes, Dockerfile, Builds rápidos, Spring boot, Seguridad, Compose, Compose a fondo, Diagnóstico, Publicar). Ya hay 2 de 13 abiertas; las que llevan candado se abren al publicarse su capítulo. Lo visto hasta ahora, en tablas, está en la [chuleta](/cursos/docker/chuleta/).
+Al terminar el curso te llevas su chuleta completa: 13 tarjetas con la sintaxis de cada capítulo (Contenedores, Logs y estado, Imágenes, Volúmenes, Redes, Dockerfile, Builds rápidos, Spring boot, Seguridad, Compose, Compose a fondo, Diagnóstico, Publicar). Ya hay 3 de 13 abiertas; las que llevan candado se abren al publicarse su capítulo. Lo visto hasta ahora, en tablas, está en la [chuleta](/cursos/docker/chuleta/).
 
 <div class="premio-hojas not-content"><a class="ampliar" href="/img/cursos/docker/premio/premio.svg"><img src="/img/cursos/docker/premio/premio.svg" alt="Chuleta completa de Docker, hoja 1" width="853" height="1080" loading="lazy" /></a><a class="ampliar" href="/img/cursos/docker/premio/premio-2.svg"><img src="/img/cursos/docker/premio/premio-2.svg" alt="Chuleta completa de Docker, hoja 2" width="853" height="1080" loading="lazy" /></a><a class="ampliar" href="/img/cursos/docker/premio/premio-3.svg"><img src="/img/cursos/docker/premio/premio-3.svg" alt="Chuleta completa de Docker, hoja 3" width="853" height="1080" loading="lazy" /></a></div>
 
