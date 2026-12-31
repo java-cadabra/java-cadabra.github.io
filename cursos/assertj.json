@@ -3,13 +3,31 @@
   "tema": "AssertJ",
   "itinerario": "testing",
   "descripcion": "Aprende a escribir aserciones con AssertJ que se leen como una frase y explican por qué falla un test, sobre una aplicación real.",
-  "presentacion": "Un curso práctico de **AssertJ Core 3.27.7**, la versión que trae Spring Boot 4.2.0, escrito a partir de su [guía oficial](https://docs.assertj.dev/assertj-core/3.27/). Cada capítulo explica un tema, propone una práctica con su solución y termina con preguntas de repaso. Conviene haber hecho antes el [curso de JUnit](/cursos/junit/), al menos los dos primeros capítulos.\n\nLas prácticas se hacen sobre [clinica-veterinaria](https://github.com/vicente-priego-aviles/clinica-veterinaria-tutoriales): una aplicación pequeña de Spring Boot con arquitectura hexagonal y pocos tests. En cada capítulo escribes algunos de los que faltan. Para hacerlas, clona el repositorio y crea tu rama desde la etiqueta `base-1`: `git switch -c tutorial/assertj base-1`.\n\nLos capítulos se publican poco a poco, y los que llevan la etiqueta «Borrador» aún no están revisados. Lo que se ve en ellos se recoge en la [chuleta](/cursos/assertj/chuleta/).",
+  "presentacion": "Un curso práctico de **AssertJ Core 3.27.7**, la versión que trae Spring Boot 4.2.0, escrito a partir de su [guía oficial](https://docs.assertj.dev/assertj-core/3.27/). Cada capítulo explica un tema, propone una práctica con su solución y termina con preguntas de repaso. Conviene haber hecho antes el [curso de JUnit](/cursos/junit/), al menos los dos primeros capítulos.\n\nLas prácticas se hacen sobre [clinica-veterinaria](https://github.com/vicente-priego-aviles/clinica-veterinaria-tutoriales): una aplicación pequeña de Spring Boot con arquitectura hexagonal y pocos tests. En cada capítulo escribes algunos de los que faltan. Para hacerlas, clona el repositorio y crea tu rama desde la etiqueta `base-1`: `git switch -c tutorial/assertj base-1`.\n\nEl curso está completo, y los capítulos que llevan la etiqueta «Borrador» aún no están revisados. Lo que se ve en ellos se recoge en la [chuleta](/cursos/assertj/chuleta/).",
   "borradores": true,
   "correccion": {
+    "10": "Ejecuta `./mvnw test`: tus tests tienen que estar en verde. Después, rompe a propósito lo que mira cada uno (una agenda que no ordena, otra hora, otro mensaje en las excepciones…), comprueba que falla, lee el mensaje y deshaz el cambio. Por último, compara con la solución.",
     "01": "Ejecuta `./mvnw test`: tus tests tienen que estar en verde. Después, rompe a propósito lo que mira cada uno (otro nombre, el email en lugar del teléfono, una visita que nace cancelada…), comprueba que falla, lee el mensaje y deshaz el cambio. Por último, compara con la solución.",
-    "02": "Ejecuta `./mvnw test`: tus tests tienen que estar en verde. Después, rompe a propósito lo que mira cada uno (una referencia con una letra de más, un repositorio que devuelve otra mascota, la hora sin los minutos, un reloj adelantado un minuto…), comprueba que falla, lee el mensaje y deshaz el cambio. Por último, compara con la solución."
+    "02": "Ejecuta `./mvnw test`: tus tests tienen que estar en verde. Después, rompe a propósito lo que mira cada uno (una referencia con una letra de más, un repositorio que devuelve otra mascota, la hora sin los minutos, un reloj adelantado un minuto…), comprueba que falla, lee el mensaje y deshaz el cambio. Por último, compara con la solución.",
+    "03": "Ejecuta `./mvnw test`: tus tests tienen que estar en verde. Después, rompe a propósito lo que mira cada uno (otro mensaje, un veterinario en blanco que se acepta, una visita que queda cancelada aunque se rechace…), comprueba que falla, lee el mensaje y deshaz el cambio. Por último, compara con la solución.",
+    "04": "Ejecuta `./mvnw test`: tus tests tienen que estar en verde. Después, rompe a propósito lo que mira cada uno (una agenda que no ordena, que incluye las canceladas o las de otro día, que ofrece una hora de más…), comprueba que falla, lee el mensaje y deshaz el cambio. Por último, compara con la solución.",
+    "05": "Ejecuta `./mvnw test`: tus tests tienen que estar en verde. Después, rompe a propósito lo que mira cada uno (un motivo que se pierde, una agenda que incluye las canceladas o que sale vacía…), comprueba que falla, lee el mensaje y deshaz el cambio. Por último, compara con la solución.",
+    "06": "Ejecuta `./mvnw test`: tus tests tienen que estar en verde. Después, rompe a propósito lo que mira cada uno (un mapper que pierde la fecha de nacimiento o que cambia el teléfono por el email…), comprueba que falla, lee el mensaje y deshaz el cambio. Por último, compara con la solución.",
+    "07": "Ejecuta `./mvnw test`: tus tests tienen que estar en verde. Después, rompe a propósito lo que mira cada uno (el veterinario y el motivo cruzados, o el teléfono y el email: tienen que salir los dos fallos…), comprueba que falla, lee el mensaje y deshaz el cambio. Por último, compara con la solución.",
+    "08": "Ejecuta `./mvnw test`: tus tests tienen que estar en verde. Después, rompe a propósito lo que mira cada uno (una agenda que no ordena, un repositorio que cuenta las visitas canceladas: los mensajes tienen que ser los tuyos…), comprueba que falla, lee el mensaje y deshaz el cambio. Por último, compara con la solución.",
+    "09": "Ejecuta `./mvnw test`: tus tests tienen que estar en verde. Después, rompe a propósito lo que mira cada uno (una visita que no se cancela o que es de otra persona: tu mensaje tiene que decirlo…), comprueba que falla, lee el mensaje y deshaz el cambio. Por último, compara con la solución."
   },
   "cambios": {
+    "10": [
+      [
+        "Abre `~/Proyectos/clinica-veterinaria-assertj` con la práctica del 09 hecha.",
+        "Abre tu copia de la clínica, en la rama `tutorial/assertj`, con la práctica del 09 hecha."
+      ],
+      [
+        "> [!info] Qué hace el corrector\n> Mira que no queden aserciones de JUnit ni la variable de la excepción. Después repite tus tests con una agenda desordenada o que no quita las canceladas, otra hora y otros mensajes, y comprueba que los fallos se leen bien. Tu proyecto no se toca.\n\n",
+        ""
+      ]
+    ],
     "01": [
       [
         "Abre `~/Proyectos/clinica-veterinaria-assertj`. Ya está en la rama `tutorial/assertj`.",
@@ -27,6 +45,80 @@
       ],
       [
         "> [!info] Qué hace el corrector\n> Repite tus tests con errores puestos a propósito: una referencia con letras de más, un laboratorio que siempre da el mismo número, un repositorio que devuelve otra mascota, una hora sin los minutos y un reloj adelantado un minuto. Tu proyecto no se toca.\n\n",
+        ""
+      ]
+    ],
+    "03": [
+      [
+        "Abre `~/Proyectos/clinica-veterinaria-assertj`, en la rama `tutorial/assertj`, con la práctica del 02 hecha.",
+        "Abre tu copia de la clínica, en la rama `tutorial/assertj`, con la práctica del 02 hecha."
+      ],
+      [
+        "> [!info] Qué hace el corrector\n> Repite tus tests con errores puestos a propósito: mensajes cambiados, un veterinario en blanco que se acepta, una visita que queda cancelada aunque se rechace, una cancelación que no avisa y un servicio que confunde a dos veterinarios. Tu proyecto no se toca.\n\n",
+        ""
+      ]
+    ],
+    "04": [
+      [
+        "Abre `~/Proyectos/clinica-veterinaria-assertj` con la práctica del 03 hecha.",
+        "Abre tu copia de la clínica, en la rama `tutorial/assertj`, con la práctica del 03 hecha."
+      ],
+      [
+        "> [!info] Qué hace el corrector\n> Repite tus tests con una agenda que no ordena, que incluye las canceladas o las de otro día, que ofrece una hora de más o que se deja a un veterinario. Tu proyecto no se toca.\n\n",
+        ""
+      ],
+      [
+        "**Cópiala tal cual**: el corrector busca en ella el texto exacto para meter los errores.",
+        "Cópiala tal cual."
+      ]
+    ],
+    "05": [
+      [
+        "Abre `~/Proyectos/clinica-veterinaria-assertj` con la práctica del 04 hecha.",
+        "Abre tu copia de la clínica, en la rama `tutorial/assertj`, con la práctica del 04 hecha."
+      ],
+      [
+        "> [!info] Qué hace el corrector\n> Repite tus tests con visitas que pierden el motivo o cambian de veterinario, y con una agenda que no ordena, que repite las visitas, que incluye las canceladas o que sale vacía. Tu proyecto no se toca.\n\n",
+        ""
+      ]
+    ],
+    "06": [
+      [
+        "Abre `~/Proyectos/clinica-veterinaria-assertj` con la práctica del 05 hecha.",
+        "Abre tu copia de la clínica, en la rama `tutorial/assertj`, con la práctica del 05 hecha."
+      ],
+      [
+        "> [!info] Qué hace el corrector\n> Repite tus tests con un mapper que pierde la fecha de nacimiento, que cambia el teléfono por el email, que pone otra especie o que da el nombre de la mascota como propietario. Tu proyecto no se toca.\n\n",
+        ""
+      ]
+    ],
+    "07": [
+      [
+        "Abre `~/Proyectos/clinica-veterinaria-assertj` con la práctica del 06 hecha.",
+        "Abre tu copia de la clínica, en la rama `tutorial/assertj`, con la práctica del 06 hecha."
+      ],
+      [
+        "> [!info] Qué hace el corrector\n> Repite tus tests con un estado equivocado, con el veterinario y el motivo cruzados, y con el teléfono y el email cruzados. En los cruces, el mensaje tiene que enseñar los dos fallos. Tu proyecto no se toca.\n\n",
+        ""
+      ]
+    ],
+    "08": [
+      [
+        "Abre `~/Proyectos/clinica-veterinaria-assertj` con la práctica del 07 hecha.",
+        "Abre tu copia de la clínica, en la rama `tutorial/assertj`, con la práctica del 07 hecha."
+      ],
+      [
+        "> [!info] Qué hace el corrector\n> Desordena la agenda y busca en el fallo el texto de tu representación. Después hace que el repositorio cuente las visitas canceladas y busca tu mensaje. También mira que `Visita` conserve su `toString()`. Tu proyecto no se toca.\n\n",
+        ""
+      ]
+    ],
+    "09": [
+      [
+        "Abre `~/Proyectos/clinica-veterinaria-assertj` con la práctica del 08 hecha.",
+        "Abre tu copia de la clínica, en la rama `tutorial/assertj`, con la práctica del 08 hecha."
+      ],
+      [
+        "> [!info] Qué hace el corrector\n> Repite tus tests con visitas que no se cancelan o que son de otra persona, y busca en el fallo los datos que tiene que decir tu mensaje. Después quita visitas a la Dra. Ruiz, y le da de más. Tu proyecto no se toca.\n\n",
         ""
       ]
     ]
